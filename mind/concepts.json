@@ -14,10 +14,9 @@
    ],
    "vec": "self",
    "links": {
-    "assoc>conversation": 0.6499999999999997,
-    "assoc>greeting": 0.5999999999999994,
-    "assoc>identity": 0.6499999999999997,
-    "assoc>sentence": 0.009999999999999247
+    "assoc>conversation": 0.6399999999999997,
+    "assoc>greeting": 0.5899999999999994,
+    "assoc>identity": 0.6399999999999997
    },
    "created": 1793222057.1172688,
    "touched": 1793276875.0073538
@@ -55,7 +54,7 @@
    ],
    "vec": "teacher",
    "links": {
-    "assoc>question": 0.6499999999999997,
+    "assoc>question": 0.6399999999999997,
     "is-a>role_cat": 0.99
    },
    "created": 1793222057.1172733,
@@ -82,12 +81,12 @@
     "assoc>grammar": 0.99,
     "assoc>sentence": 0.99,
     "assoc>taxonomy": 0.99,
-    "assoc>maths": 0.98,
+    "assoc>maths": 0.99,
     "assoc>chem": 0.99,
     "encoded-in>gene": 0.99
    },
    "created": 1793222057.1172748,
-   "touched": 1796256165.0452101
+   "touched": 1796353007.9055274
   },
   "success": {
    "id": "success",
@@ -102,18 +101,18 @@
     "assoc>code": 0.99,
     "assoc>list": 0.99,
     "assoc>sequence": 0.99,
-    "assoc>chat": 0.6399999999999997,
-    "assoc>identity": 0.6399999999999997,
+    "assoc>chat": 0.6299999999999997,
+    "assoc>identity": 0.6299999999999997,
     "assoc>grammar": 0.99,
     "assoc>sentence": 0.99,
     "assoc>taxonomy": 0.99,
-    "assoc>maths": 0.98,
+    "assoc>maths": 0.99,
     "assoc>chem": 0.99,
-    "assoc>memory": 0.6399999999999997,
-    "assoc>brain": 0.6399999999999997
+    "assoc>memory": 0.6299999999999997,
+    "assoc>brain": 0.6299999999999997
    },
    "created": 1793222057.117276,
-   "touched": 1796256165.0452104
+   "touched": 1796353007.9055276
   },
   "failure": {
    "id": "failure",
@@ -122,19 +121,19 @@
    "words": [],
    "vec": "failure",
    "links": {
-    "assoc>code": 0.98,
-    "assoc>chat": 0.6399999999999997,
-    "assoc>list": 0.5999999999999996,
-    "assoc>sequence": 0.8999999999999999,
-    "assoc>sentence": 0.6499999999999997,
-    "assoc>taxonomy": 0.8799999999999999,
-    "assoc>chem": 0.6199999999999997,
-    "assoc>brain": 0.6399999999999997,
-    "assoc>memory": 0.019999999999999525,
-    "assoc>grammar": 0.98
+    "assoc>code": 0.99,
+    "assoc>chat": 0.6299999999999997,
+    "assoc>list": 0.5899999999999996,
+    "assoc>sequence": 0.8899999999999999,
+    "assoc>sentence": 0.6399999999999997,
+    "assoc>taxonomy": 0.8699999999999999,
+    "assoc>chem": 0.6099999999999997,
+    "assoc>brain": 0.6299999999999997,
+    "assoc>memory": 0.009999999999999525,
+    "assoc>grammar": 0.99
    },
    "created": 1793222057.117277,
-   "touched": 1796256165.0451097
+   "touched": 1796353007.9054005
   },
   "question": {
    "id": "question",
@@ -153,7 +152,7 @@
    ],
    "vec": "question",
    "links": {
-    "assoc>teacher": 0.6499999999999997,
+    "assoc>teacher": 0.6399999999999997,
     "is-a>grammar": 0.99,
     "pairs-with>statement": 0.99
    },
@@ -194,7 +193,7 @@
     "assoc>success": 0.99
    },
    "created": 1793222057.1172805,
-   "touched": 1796256165.0451837
+   "touched": 1796353007.905471
   },
   "string": {
    "id": "string",
@@ -207,7 +206,7 @@
     "assoc>success": 0.99
    },
    "created": 1793222057.1172814,
-   "touched": 1796256165.045175
+   "touched": 1796353007.9054403
   },
   "list": {
    "id": "list",
@@ -218,10 +217,10 @@
    "links": {
     "assoc>skill": 0.99,
     "assoc>success": 0.99,
-    "assoc>failure": 0.5999999999999996
+    "assoc>failure": 0.5899999999999996
    },
    "created": 1793222057.1172824,
-   "touched": 1796256165.0451486
+   "touched": 1796353007.9055274
   },
   "sequence": {
    "id": "sequence",
@@ -238,10 +237,10 @@
    "links": {
     "assoc>skill": 0.99,
     "assoc>success": 0.99,
-    "assoc>failure": 0.8999999999999999
+    "assoc>failure": 0.8899999999999999
    },
    "created": 1793222057.1172833,
-   "touched": 1796256165.049467
+   "touched": 1796353007.9054792
   },
   "code": {
    "id": "code",
@@ -259,10 +258,10 @@
    "links": {
     "assoc>skill": 0.99,
     "assoc>success": 0.99,
-    "assoc>failure": 0.98
+    "assoc>failure": 0.99
    },
    "created": 1793222057.117284,
-   "touched": 1796256165.0451708
+   "touched": 1796353007.9054873
   },
   "energy": {
    "id": "energy",
@@ -328,7 +327,7 @@
     "is-unit-of>life": 0.99
    },
    "created": 1793222057.2190661,
-   "touched": 1796256162.6124537
+   "touched": 1796353004.2431374
   },
   "dna": {
    "id": "dna",
@@ -348,7 +347,7 @@
     "is-inside>cell": 0.99
    },
    "created": 1793222057.2190807,
-   "touched": 1796256162.612469
+   "touched": 1796353004.2431738
   },
   "evolution": {
    "id": "evolution",
@@ -387,7 +386,7 @@
     "is-a>organism": 0.99
    },
    "created": 1793222057.2191107,
-   "touched": 1796256163.988112
+   "touched": 1796353006.6233382
   },
   "animal": {
    "id": "animal",
@@ -407,7 +406,7 @@
     "is-a>organism": 0.99
    },
    "created": 1793222057.2191257,
-   "touched": 1796256163.976455
+   "touched": 1796353006.607034
   },
   "human": {
    "id": "human",
@@ -425,7 +424,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793222057.2191403,
-   "touched": 1796256162.612531
+   "touched": 1796353004.2441213
   },
   "brain": {
    "id": "brain",
@@ -444,13 +443,13 @@
    "links": {
     "is-a>body_part": 0.99,
     "is-a>organ": 0.99,
-    "assoc>chat": 0.6399999999999997,
-    "assoc>failure": 0.6399999999999997,
-    "assoc>success": 0.6399999999999997,
+    "assoc>chat": 0.6299999999999997,
+    "assoc>failure": 0.6299999999999997,
+    "assoc>success": 0.6299999999999997,
     "is-inside>human": 0.99
    },
    "created": 1793222057.2191548,
-   "touched": 1796256162.612546
+   "touched": 1796353004.2441595
   },
   "memory": {
    "id": "memory",
@@ -467,12 +466,12 @@
    "vec": "memory",
    "links": {
     "is-a-function-of>brain": 0.99,
-    "assoc>chat": 0.6399999999999997,
-    "assoc>success": 0.6399999999999997,
-    "assoc>failure": 0.019999999999999525
+    "assoc>chat": 0.6299999999999997,
+    "assoc>success": 0.6299999999999997,
+    "assoc>failure": 0.009999999999999525
    },
    "created": 1793222057.2191694,
-   "touched": 1796256165.049627
+   "touched": 1796353007.9136865
   },
   "learning": {
    "id": "learning",
@@ -587,7 +586,7 @@
     "values>honesty": 0.99
    },
    "created": 1793222066.6202273,
-   "touched": 1796256162.5004249
+   "touched": 1796353004.048866
   },
   "organism": {
    "id": "organism",
@@ -608,7 +607,7 @@
     "is-a>living": 0.99
    },
    "created": 1793222092.8629682,
-   "touched": 1796256164.181114
+   "touched": 1796353006.8229096
   },
   "sleep": {
    "id": "sleep",
@@ -679,7 +678,7 @@
     "is-a>vertebrate": 0.99
    },
    "created": 1793222092.916846,
-   "touched": 1796256163.986602
+   "touched": 1796353006.619922
   },
   "tree": {
    "id": "tree",
@@ -708,12 +707,12 @@
    ],
    "vec": "conversation",
    "links": {
-    "assoc>self": 0.6499999999999997,
-    "assoc>greeting": 0.5999999999999994,
-    "assoc>identity": 0.6499999999999997
+    "assoc>self": 0.6399999999999997,
+    "assoc>greeting": 0.5899999999999994,
+    "assoc>identity": 0.6399999999999997
    },
    "created": 1793252078.7041075,
-   "touched": 1796256162.8337188
+   "touched": 1796353004.6391904
   },
   "chat": {
    "id": "chat",
@@ -722,12 +721,12 @@
    "words": [],
    "vec": "chat",
    "links": {
-    "assoc>success": 0.6399999999999997,
-    "assoc>skill": 0.6299999999999997,
-    "assoc>identity": 0.6399999999999997,
-    "assoc>failure": 0.6399999999999997,
-    "assoc>brain": 0.6399999999999997,
-    "assoc>memory": 0.6399999999999997
+    "assoc>success": 0.6299999999999997,
+    "assoc>skill": 0.6199999999999997,
+    "assoc>identity": 0.6299999999999997,
+    "assoc>failure": 0.6299999999999997,
+    "assoc>brain": 0.6299999999999997,
+    "assoc>memory": 0.6299999999999997
    },
    "created": 1793252078.7041113,
    "touched": 1793276577.62488
@@ -746,8 +745,8 @@
    ],
    "vec": "greeting",
    "links": {
-    "assoc>self": 0.5999999999999994,
-    "assoc>conversation": 0.5999999999999994
+    "assoc>self": 0.5899999999999994,
+    "assoc>conversation": 0.5899999999999994
    },
    "created": 1793252078.7043407,
    "touched": 1793276875.0073488
@@ -763,10 +762,10 @@
    ],
    "vec": "identity",
    "links": {
-    "assoc>chat": 0.6399999999999997,
-    "assoc>success": 0.6399999999999997,
-    "assoc>self": 0.6499999999999997,
-    "assoc>conversation": 0.6499999999999997
+    "assoc>chat": 0.6299999999999997,
+    "assoc>success": 0.6299999999999997,
+    "assoc>self": 0.6399999999999997,
+    "assoc>conversation": 0.6399999999999997
    },
    "created": 1793252078.704426,
    "touched": 1793276875.0073416
@@ -789,7 +788,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793253526.7227883,
-   "touched": 1796256163.983709
+   "touched": 1796353006.6163359
   },
   "octopus": {
    "id": "octopus",
@@ -868,7 +867,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793253526.7230012,
-   "touched": 1796256162.111556
+   "touched": 1796353003.457202
   },
   "frog": {
    "id": "frog",
@@ -894,7 +893,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793253526.7231088,
-   "touched": 1796256163.9871826
+   "touched": 1796353006.6212957
   },
   "lizard": {
    "id": "lizard",
@@ -920,7 +919,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793253526.723141,
-   "touched": 1796256163.9870734
+   "touched": 1796353006.6210613
   },
   "insect": {
    "id": "insect",
@@ -942,7 +941,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793253526.723172,
-   "touched": 1796256163.9874916
+   "touched": 1796353006.6219609
   },
   "whale": {
    "id": "whale",
@@ -1153,7 +1152,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793253526.7233703,
-   "touched": 1796256164.18123
+   "touched": 1796353006.8231874
   },
   "ocean": {
    "id": "ocean",
@@ -1177,7 +1176,7 @@
     "is-a>landform": 0.99
    },
    "created": 1793253526.7951047,
-   "touched": 1796256163.525585
+   "touched": 1796353005.8234484
   },
   "glacier": {
    "id": "glacier",
@@ -1214,10 +1213,10 @@
    "links": {
     "assoc>skill": 0.99,
     "assoc>success": 0.99,
-    "assoc>failure": 0.98
+    "assoc>failure": 0.99
    },
    "created": 1793256285.2109525,
-   "touched": 1796256165.0451272
+   "touched": 1796353007.9053535
   },
   "future_tense": {
    "id": "future_tense",
@@ -1598,7 +1597,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.6611176,
-   "touched": 1796256165.044815
+   "touched": 1796353007.9048295
   },
   "verb_hope": {
    "id": "verb_hope",
@@ -1653,7 +1652,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.661234,
-   "touched": 1796256165.0448134
+   "touched": 1796353007.904826
   },
   "verb_go": {
    "id": "verb_go",
@@ -1672,7 +1671,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.661251,
-   "touched": 1796256165.0449414
+   "touched": 1796353007.9050748
   },
   "verb_be": {
    "id": "verb_be",
@@ -1691,7 +1690,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.6612704,
-   "touched": 1796256165.044943
+   "touched": 1796353007.9050784
   },
   "verb_have": {
    "id": "verb_have",
@@ -1710,7 +1709,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.6612883,
-   "touched": 1796256165.0449452
+   "touched": 1796353007.9050825
   },
   "verb_do": {
    "id": "verb_do",
@@ -1729,7 +1728,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.6613061,
-   "touched": 1796256165.0449471
+   "touched": 1796353007.905086
   },
   "verb_say": {
    "id": "verb_say",
@@ -1820,7 +1819,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.6613903,
-   "touched": 1796256165.0449495
+   "touched": 1796353007.9050899
   },
   "verb_get": {
    "id": "verb_get",
@@ -1839,7 +1838,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.6614077,
-   "touched": 1796256165.0449514
+   "touched": 1796353007.9050934
   },
   "verb_make": {
    "id": "verb_make",
@@ -1912,7 +1911,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793256317.6614826,
-   "touched": 1796256165.0449536
+   "touched": 1796353007.905097
   },
   "verb_think": {
    "id": "verb_think",
@@ -8999,7 +8998,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2899077,
-   "touched": 1796256165.0447073
+   "touched": 1796353007.9046295
   },
   "verb_shimmer": {
    "id": "verb_shimmer",
@@ -9018,7 +9017,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2899225,
-   "touched": 1796256165.0447123
+   "touched": 1796353007.9046378
   },
   "verb_beam": {
    "id": "verb_beam",
@@ -9037,7 +9036,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2899384,
-   "touched": 1796256165.0447152
+   "touched": 1796353007.9046433
   },
   "verb_radiate": {
    "id": "verb_radiate",
@@ -9056,7 +9055,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2899528,
-   "touched": 1796256165.0447176
+   "touched": 1796353007.9046476
   },
   "verb_reflect": {
    "id": "verb_reflect",
@@ -9075,7 +9074,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2899692,
-   "touched": 1796256165.0447202
+   "touched": 1796353007.9046519
   },
   "verb_absorb": {
    "id": "verb_absorb",
@@ -9094,7 +9093,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2899852,
-   "touched": 1796256165.0447218
+   "touched": 1796353007.9046555
   },
   "verb_filter": {
    "id": "verb_filter",
@@ -9113,7 +9112,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.29,
-   "touched": 1796256165.044724
+   "touched": 1796353007.9046593
   },
   "verb_dim": {
    "id": "verb_dim",
@@ -9132,7 +9131,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.290019,
-   "touched": 1796256165.0447257
+   "touched": 1796353007.9046626
   },
   "verb_brighten": {
    "id": "verb_brighten",
@@ -9151,7 +9150,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2900352,
-   "touched": 1796256165.044728
+   "touched": 1796353007.9046662
   },
   "verb_darken": {
    "id": "verb_darken",
@@ -9170,7 +9169,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.290051,
-   "touched": 1796256165.0447302
+   "touched": 1796353007.9046721
   },
   "verb_color": {
    "id": "verb_color",
@@ -9189,7 +9188,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2900677,
-   "touched": 1796256165.0447319
+   "touched": 1796353007.9046764
   },
   "verb_dye": {
    "id": "verb_dye",
@@ -9208,7 +9207,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2900841,
-   "touched": 1796256165.044734
+   "touched": 1796353007.9046807
   },
   "verb_bleach": {
    "id": "verb_bleach",
@@ -9227,7 +9226,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2901003,
-   "touched": 1796256165.044736
+   "touched": 1796353007.9046845
   },
   "verb_fade": {
    "id": "verb_fade",
@@ -9246,7 +9245,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2901146,
-   "touched": 1796256165.044738
+   "touched": 1796353007.9046884
   },
   "verb_stain": {
    "id": "verb_stain",
@@ -9265,7 +9264,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2901304,
-   "touched": 1796256165.0447402
+   "touched": 1796353007.904692
   },
   "verb_sketch": {
    "id": "verb_sketch",
@@ -9284,7 +9283,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2901468,
-   "touched": 1796256165.044742
+   "touched": 1796353007.9046955
   },
   "verb_doodle": {
    "id": "verb_doodle",
@@ -9303,7 +9302,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2901711,
-   "touched": 1796256165.044744
+   "touched": 1796353007.904699
   },
   "verb_trace": {
    "id": "verb_trace",
@@ -9322,7 +9321,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2901857,
-   "touched": 1796256165.044746
+   "touched": 1796353007.9047024
   },
   "verb_outline": {
    "id": "verb_outline",
@@ -9341,7 +9340,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2902021,
-   "touched": 1796256165.044748
+   "touched": 1796353007.9047062
   },
   "verb_shade": {
    "id": "verb_shade",
@@ -9360,7 +9359,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2902184,
-   "touched": 1796256165.04475
+   "touched": 1796353007.9047098
   },
   "verb_highlight": {
    "id": "verb_highlight",
@@ -9379,7 +9378,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2902346,
-   "touched": 1796256165.0447521
+   "touched": 1796353007.9047136
   },
   "verb_erase": {
    "id": "verb_erase",
@@ -9398,7 +9397,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2902513,
-   "touched": 1796256165.0447543
+   "touched": 1796353007.9047172
   },
   "verb_correct": {
    "id": "verb_correct",
@@ -9417,7 +9416,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.290266,
-   "touched": 1796256165.044756
+   "touched": 1796353007.9047208
   },
   "verb_edit": {
    "id": "verb_edit",
@@ -9436,7 +9435,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2902849,
-   "touched": 1796256165.044758
+   "touched": 1796353007.9047248
   },
   "verb_revise": {
    "id": "verb_revise",
@@ -9455,7 +9454,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2902997,
-   "touched": 1796256165.0447598
+   "touched": 1796353007.9047284
   },
   "verb_refine": {
    "id": "verb_refine",
@@ -9474,7 +9473,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2903147,
-   "touched": 1796256165.044762
+   "touched": 1796353007.904732
   },
   "verb_improve": {
    "id": "verb_improve",
@@ -9493,7 +9492,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2903326,
-   "touched": 1796256165.0447645
+   "touched": 1796353007.9047358
   },
   "verb_worsen": {
    "id": "verb_worsen",
@@ -9512,7 +9511,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2903492,
-   "touched": 1796256165.0447664
+   "touched": 1796353007.9047394
   },
   "verb_damage": {
    "id": "verb_damage",
@@ -9531,7 +9530,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2903745,
-   "touched": 1796256165.0447686
+   "touched": 1796353007.904743
   },
   "verb_harm": {
    "id": "verb_harm",
@@ -9550,7 +9549,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.29039,
-   "touched": 1796256165.0447705
+   "touched": 1796353007.9047465
   },
   "verb_hurt": {
    "id": "verb_hurt",
@@ -9569,7 +9568,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2904074,
-   "touched": 1796256165.0447724
+   "touched": 1796353007.90475
   },
   "verb_heal": {
    "id": "verb_heal",
@@ -9588,7 +9587,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2904239,
-   "touched": 1796256165.0447743
+   "touched": 1796353007.9047534
   },
   "verb_cure": {
    "id": "verb_cure",
@@ -9607,7 +9606,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.29044,
-   "touched": 1796256165.0447762
+   "touched": 1796353007.904757
   },
   "verb_treat": {
    "id": "verb_treat",
@@ -9626,7 +9625,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2904549,
-   "touched": 1796256165.0447783
+   "touched": 1796353007.9047604
   },
   "verb_soothe": {
    "id": "verb_soothe",
@@ -9645,7 +9644,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2904708,
-   "touched": 1796256165.04478
+   "touched": 1796353007.904764
   },
   "verb_comfort": {
    "id": "verb_comfort",
@@ -9664,7 +9663,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2904863,
-   "touched": 1796256165.044782
+   "touched": 1796353007.9047678
   },
   "verb_console": {
    "id": "verb_console",
@@ -9683,7 +9682,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.290504,
-   "touched": 1796256165.0447838
+   "touched": 1796353007.9047713
   },
   "verb_encourage": {
    "id": "verb_encourage",
@@ -9702,7 +9701,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2905197,
-   "touched": 1796256165.044786
+   "touched": 1796353007.9047747
   },
   "verb_inspire": {
    "id": "verb_inspire",
@@ -9721,7 +9720,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.290535,
-   "touched": 1796256165.0447876
+   "touched": 1796353007.9047782
   },
   "verb_motivate": {
    "id": "verb_motivate",
@@ -9740,7 +9739,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.290551,
-   "touched": 1796256165.0447896
+   "touched": 1796353007.9047823
   },
   "verb_praise": {
    "id": "verb_praise",
@@ -9759,7 +9758,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2905693,
-   "touched": 1796256165.0447915
+   "touched": 1796353007.9047859
   },
   "verb_scold": {
    "id": "verb_scold",
@@ -9778,7 +9777,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2906113,
-   "touched": 1796256165.0447934
+   "touched": 1796353007.9047894
   },
   "verb_punish": {
    "id": "verb_punish",
@@ -9797,7 +9796,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2916455,
-   "touched": 1796256165.044795
+   "touched": 1796353007.9047928
   },
   "verb_reward": {
    "id": "verb_reward",
@@ -9816,7 +9815,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2917023,
-   "touched": 1796256165.0447972
+   "touched": 1796353007.9047964
   },
   "verb_forgive": {
    "id": "verb_forgive",
@@ -9835,7 +9834,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2917242,
-   "touched": 1796256165.0447993
+   "touched": 1796353007.9048002
   },
   "verb_trust": {
    "id": "verb_trust",
@@ -9854,7 +9853,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2917414,
-   "touched": 1796256165.044801
+   "touched": 1796353007.9048038
   },
   "verb_doubt": {
    "id": "verb_doubt",
@@ -9873,7 +9872,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2917583,
-   "touched": 1796256165.0448034
+   "touched": 1796353007.904807
   },
   "verb_suspect": {
    "id": "verb_suspect",
@@ -9892,7 +9891,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2917747,
-   "touched": 1796256165.044805
+   "touched": 1796353007.9048107
   },
   "verb_admire": {
    "id": "verb_admire",
@@ -9911,7 +9910,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2917924,
-   "touched": 1796256165.0448072
+   "touched": 1796353007.9048142
   },
   "verb_respect": {
    "id": "verb_respect",
@@ -9930,7 +9929,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2918086,
-   "touched": 1796256165.044809
+   "touched": 1796353007.904818
   },
   "verb_adore": {
    "id": "verb_adore",
@@ -9949,7 +9948,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.291824,
-   "touched": 1796256165.0448112
+   "touched": 1796353007.904822
   },
   "verb_enjoy": {
    "id": "verb_enjoy",
@@ -9968,7 +9967,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2918997,
-   "touched": 1796256165.0448172
+   "touched": 1796353007.9048333
   },
   "verb_hate": {
    "id": "verb_hate",
@@ -9987,7 +9986,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2919173,
-   "touched": 1796256165.044819
+   "touched": 1796353007.904837
   },
   "verb_dislike": {
    "id": "verb_dislike",
@@ -10006,7 +10005,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2919385,
-   "touched": 1796256165.0448213
+   "touched": 1796353007.9048402
   },
   "verb_despise": {
    "id": "verb_despise",
@@ -10025,7 +10024,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2919557,
-   "touched": 1796256165.0448234
+   "touched": 1796353007.9048438
   },
   "verb_resent": {
    "id": "verb_resent",
@@ -10044,7 +10043,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2919714,
-   "touched": 1796256165.0448253
+   "touched": 1796353007.9048476
   },
   "verb_envy": {
    "id": "verb_envy",
@@ -10063,7 +10062,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.291988,
-   "touched": 1796256165.0448272
+   "touched": 1796353007.9048512
   },
   "verb_miss": {
    "id": "verb_miss",
@@ -10082,7 +10081,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2920032,
-   "touched": 1796256165.044829
+   "touched": 1796353007.9048545
   },
   "verb_long": {
    "id": "verb_long",
@@ -10101,7 +10100,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2920182,
-   "touched": 1796256165.044831
+   "touched": 1796353007.9048584
   },
   "verb_desire": {
    "id": "verb_desire",
@@ -10120,7 +10119,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2920399,
-   "touched": 1796256165.0448327
+   "touched": 1796353007.9048617
   },
   "verb_crave": {
    "id": "verb_crave",
@@ -10139,7 +10138,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2920563,
-   "touched": 1796256165.0448349
+   "touched": 1796353007.904865
   },
   "verb_select": {
    "id": "verb_select",
@@ -10158,7 +10157,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2920723,
-   "touched": 1796256165.0448365
+   "touched": 1796353007.9048686
   },
   "verb_elect": {
    "id": "verb_elect",
@@ -10177,7 +10176,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2920895,
-   "touched": 1796256165.0448387
+   "touched": 1796353007.9048722
   },
   "verb_appoint": {
    "id": "verb_appoint",
@@ -10196,7 +10195,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292105,
-   "touched": 1796256165.0448403
+   "touched": 1796353007.9048758
   },
   "verb_rank": {
    "id": "verb_rank",
@@ -10215,7 +10214,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292122,
-   "touched": 1796256165.0448422
+   "touched": 1796353007.9048793
   },
   "verb_rate": {
    "id": "verb_rate",
@@ -10234,7 +10233,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292137,
-   "touched": 1796256165.0448444
+   "touched": 1796353007.9048827
   },
   "verb_score": {
    "id": "verb_score",
@@ -10253,7 +10252,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2921531,
-   "touched": 1796256165.0448463
+   "touched": 1796353007.9048862
   },
   "verb_grade": {
    "id": "verb_grade",
@@ -10272,7 +10271,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2921677,
-   "touched": 1796256165.0448484
+   "touched": 1796353007.90489
   },
   "verb_judge": {
    "id": "verb_judge",
@@ -10291,7 +10290,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292182,
-   "touched": 1796256165.04485
+   "touched": 1796353007.9048939
   },
   "verb_evaluate": {
    "id": "verb_evaluate",
@@ -10310,7 +10309,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2921984,
-   "touched": 1796256165.0448523
+   "touched": 1796353007.9048977
   },
   "verb_assess": {
    "id": "verb_assess",
@@ -10329,7 +10328,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2922132,
-   "touched": 1796256165.044854
+   "touched": 1796353007.9049017
   },
   "verb_estimate": {
    "id": "verb_estimate",
@@ -10348,7 +10347,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292229,
-   "touched": 1796256165.0448558
+   "touched": 1796353007.9049075
   },
   "verb_predict": {
    "id": "verb_predict",
@@ -10367,7 +10366,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2922468,
-   "touched": 1796256165.0448575
+   "touched": 1796353007.904911
   },
   "verb_forecast": {
    "id": "verb_forecast",
@@ -10386,7 +10385,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2922652,
-   "touched": 1796256165.0448596
+   "touched": 1796353007.9049146
   },
   "verb_calculate": {
    "id": "verb_calculate",
@@ -10405,7 +10404,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2922828,
-   "touched": 1796256165.0448618
+   "touched": 1796353007.9049184
   },
   "verb_compute": {
    "id": "verb_compute",
@@ -10424,7 +10423,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292302,
-   "touched": 1796256165.0448637
+   "touched": 1796353007.9049227
   },
   "verb_solve": {
    "id": "verb_solve",
@@ -10443,7 +10442,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2923167,
-   "touched": 1796256165.0448658
+   "touched": 1796353007.9049263
   },
   "verb_figure": {
    "id": "verb_figure",
@@ -10462,7 +10461,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2923317,
-   "touched": 1796256165.0448678
+   "touched": 1796353007.904942
   },
   "verb_derive": {
    "id": "verb_derive",
@@ -10481,7 +10480,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2923467,
-   "touched": 1796256165.0448697
+   "touched": 1796353007.9049459
   },
   "verb_conclude": {
    "id": "verb_conclude",
@@ -10500,7 +10499,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292363,
-   "touched": 1796256165.0448716
+   "touched": 1796353007.9049494
   },
   "verb_infer": {
    "id": "verb_infer",
@@ -10519,7 +10518,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2923777,
-   "touched": 1796256165.0448735
+   "touched": 1796353007.904953
   },
   "verb_deduce": {
    "id": "verb_deduce",
@@ -10538,7 +10537,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2923946,
-   "touched": 1796256165.0448756
+   "touched": 1796353007.9049566
   },
   "verb_reason": {
    "id": "verb_reason",
@@ -10557,7 +10556,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2924135,
-   "touched": 1796256165.0448775
+   "touched": 1796353007.9049602
   },
   "verb_logic": {
    "id": "verb_logic",
@@ -10576,7 +10575,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2924292,
-   "touched": 1796256165.0448794
+   "touched": 1796353007.9049637
   },
   "verb_justify": {
    "id": "verb_justify",
@@ -10595,7 +10594,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2924445,
-   "touched": 1796256165.0448813
+   "touched": 1796353007.9049673
   },
   "verb_prove": {
    "id": "verb_prove",
@@ -10614,7 +10613,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292462,
-   "touched": 1796256165.0448835
+   "touched": 1796353007.9049711
   },
   "verb_verify": {
    "id": "verb_verify",
@@ -10633,7 +10632,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2924795,
-   "touched": 1796256165.0448854
+   "touched": 1796353007.9049747
   },
   "verb_check": {
    "id": "verb_check",
@@ -10652,7 +10651,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292496,
-   "touched": 1796256165.0448873
+   "touched": 1796353007.9049783
   },
   "verb_test": {
    "id": "verb_test",
@@ -10671,7 +10670,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2925124,
-   "touched": 1796256165.0448895
+   "touched": 1796353007.9049819
   },
   "verb_inspect": {
    "id": "verb_inspect",
@@ -10690,7 +10689,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2925296,
-   "touched": 1796256165.0448914
+   "touched": 1796353007.9049854
   },
   "verb_examine": {
    "id": "verb_examine",
@@ -10709,7 +10708,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292545,
-   "touched": 1796256165.0448933
+   "touched": 1796353007.9049888
   },
   "verb_observe": {
    "id": "verb_observe",
@@ -10728,7 +10727,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2925599,
-   "touched": 1796256165.0448954
+   "touched": 1796353007.904992
   },
   "verb_notice": {
    "id": "verb_notice",
@@ -10747,7 +10746,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2925766,
-   "touched": 1796256165.0448976
+   "touched": 1796353007.9049957
   },
   "verb_spot": {
    "id": "verb_spot",
@@ -10766,7 +10765,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2925916,
-   "touched": 1796256165.0448997
+   "touched": 1796353007.9049993
   },
   "verb_detect": {
    "id": "verb_detect",
@@ -10785,7 +10784,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292616,
-   "touched": 1796256165.0449016
+   "touched": 1796353007.9050026
   },
   "verb_discover": {
    "id": "verb_discover",
@@ -10804,7 +10803,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2926333,
-   "touched": 1796256165.0449038
+   "touched": 1796353007.9050062
   },
   "verb_invent": {
    "id": "verb_invent",
@@ -10823,7 +10822,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2926505,
-   "touched": 1796256165.0449057
+   "touched": 1796353007.9050097
   },
   "verb_design": {
    "id": "verb_design",
@@ -10842,7 +10841,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292667,
-   "touched": 1796256165.0449078
+   "touched": 1796353007.9050133
   },
   "verb_construct": {
    "id": "verb_construct",
@@ -10861,7 +10860,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2926848,
-   "touched": 1796256165.0449095
+   "touched": 1796353007.905017
   },
   "verb_assemble": {
    "id": "verb_assemble",
@@ -10880,7 +10879,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2927005,
-   "touched": 1796256165.0449116
+   "touched": 1796353007.9050205
   },
   "verb_disassemble": {
    "id": "verb_disassemble",
@@ -10899,7 +10898,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2927148,
-   "touched": 1796256165.044914
+   "touched": 1796353007.9050243
   },
   "verb_install": {
    "id": "verb_install",
@@ -10918,7 +10917,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2927318,
-   "touched": 1796256165.044916
+   "touched": 1796353007.905028
   },
   "verb_remove": {
    "id": "verb_remove",
@@ -10937,7 +10936,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2927468,
-   "touched": 1796256165.0449178
+   "touched": 1796353007.9050317
   },
   "verb_replace": {
    "id": "verb_replace",
@@ -10956,7 +10955,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292762,
-   "touched": 1796256165.0449197
+   "touched": 1796353007.9050353
   },
   "verb_upgrade": {
    "id": "verb_upgrade",
@@ -10975,7 +10974,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2927797,
-   "touched": 1796256165.0449219
+   "touched": 1796353007.9050388
   },
   "verb_downgrade": {
    "id": "verb_downgrade",
@@ -10994,7 +10993,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2927957,
-   "touched": 1796256165.0449235
+   "touched": 1796353007.9050426
   },
   "verb_adjust": {
    "id": "verb_adjust",
@@ -11013,7 +11012,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.292812,
-   "touched": 1796256165.0449257
+   "touched": 1796353007.9050462
   },
   "verb_tune": {
    "id": "verb_tune",
@@ -11032,7 +11031,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2928274,
-   "touched": 1796256165.0449276
+   "touched": 1796353007.9050498
   },
   "verb_calibrate": {
    "id": "verb_calibrate",
@@ -11051,7 +11050,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2929187,
-   "touched": 1796256165.0449295
+   "touched": 1796353007.9050534
   },
   "verb_align": {
    "id": "verb_align",
@@ -11070,7 +11069,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2929366,
-   "touched": 1796256165.0449314
+   "touched": 1796353007.9050567
   },
   "verb_level": {
    "id": "verb_level",
@@ -11089,7 +11088,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2929516,
-   "touched": 1796256165.0449333
+   "touched": 1796353007.9050603
   },
   "verb_plumb": {
    "id": "verb_plumb",
@@ -11108,7 +11107,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2929661,
-   "touched": 1796256165.0449352
+   "touched": 1796353007.9050639
   },
   "verb_square": {
    "id": "verb_square",
@@ -11127,7 +11126,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2929873,
-   "touched": 1796256165.0449371
+   "touched": 1796353007.9050674
   },
   "verb_center": {
    "id": "verb_center",
@@ -11146,7 +11145,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2930028,
-   "touched": 1796256165.044939
+   "touched": 1796353007.905071
   },
   "verb_put": {
    "id": "verb_put",
@@ -11165,7 +11164,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.293132,
-   "touched": 1796256165.0449557
+   "touched": 1796353007.9051008
   },
   "verb_bring": {
    "id": "verb_bring",
@@ -11184,7 +11183,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2931488,
-   "touched": 1796256165.0449576
+   "touched": 1796353007.9051044
   },
   "verb_sit": {
    "id": "verb_sit",
@@ -11203,7 +11202,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2931652,
-   "touched": 1796256165.0449598
+   "touched": 1796353007.9051082
   },
   "verb_stand": {
    "id": "verb_stand",
@@ -11222,7 +11221,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.293182,
-   "touched": 1796256165.0449615
+   "touched": 1796353007.9051118
   },
   "verb_meet": {
    "id": "verb_meet",
@@ -11241,7 +11240,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2931974,
-   "touched": 1796256165.0449636
+   "touched": 1796353007.9051154
   },
   "verb_send": {
    "id": "verb_send",
@@ -11260,7 +11259,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2932136,
-   "touched": 1796256165.0449653
+   "touched": 1796353007.9051187
   },
   "verb_fall": {
    "id": "verb_fall",
@@ -11279,7 +11278,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2932286,
-   "touched": 1796256165.0449672
+   "touched": 1796353007.9051225
   },
   "verb_reach": {
    "id": "verb_reach",
@@ -11298,7 +11297,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2932436,
-   "touched": 1796256165.0449693
+   "touched": 1796353007.905126
   },
   "verb_wear": {
    "id": "verb_wear",
@@ -11317,7 +11316,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2932599,
-   "touched": 1796256165.044971
+   "touched": 1796353007.9051297
   },
   "verb_ring": {
    "id": "verb_ring",
@@ -11336,7 +11335,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2932756,
-   "touched": 1796256165.0449731
+   "touched": 1796353007.9051335
   },
   "verb_fight": {
    "id": "verb_fight",
@@ -11355,7 +11354,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2932906,
-   "touched": 1796256165.044975
+   "touched": 1796353007.905137
   },
   "verb_creep": {
    "id": "verb_creep",
@@ -11374,7 +11373,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2933066,
-   "touched": 1796256165.044977
+   "touched": 1796353007.9051406
   },
   "verb_deal": {
    "id": "verb_deal",
@@ -11393,7 +11392,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2933214,
-   "touched": 1796256165.0449789
+   "touched": 1796353007.9051447
   },
   "verb_lay": {
    "id": "verb_lay",
@@ -11412,7 +11411,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2933388,
-   "touched": 1796256165.044981
+   "touched": 1796353007.9051485
   },
   "verb_lie": {
    "id": "verb_lie",
@@ -11431,7 +11430,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2933547,
-   "touched": 1796256165.0449831
+   "touched": 1796353007.905152
   },
   "verb_rise": {
    "id": "verb_rise",
@@ -11450,7 +11449,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2933712,
-   "touched": 1796256165.044985
+   "touched": 1796353007.905156
   },
   "verb_hide": {
    "id": "verb_hide",
@@ -11469,7 +11468,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.293387,
-   "touched": 1796256165.044987
+   "touched": 1796353007.9051595
   },
   "verb_stick": {
    "id": "verb_stick",
@@ -11488,7 +11487,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.293403,
-   "touched": 1796256165.0449924
+   "touched": 1796353007.905163
   },
   "verb_strike": {
    "id": "verb_strike",
@@ -11507,7 +11506,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2934182,
-   "touched": 1796256165.0449946
+   "touched": 1796353007.9051666
   },
   "verb_spread": {
    "id": "verb_spread",
@@ -11526,7 +11525,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2934344,
-   "touched": 1796256165.0449984
+   "touched": 1796353007.9051702
   },
   "verb_swell": {
    "id": "verb_swell",
@@ -11545,7 +11544,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.293449,
-   "touched": 1796256165.0450006
+   "touched": 1796353007.9051738
   },
   "verb_seek": {
    "id": "verb_seek",
@@ -11564,7 +11563,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2934637,
-   "touched": 1796256165.0450025
+   "touched": 1796353007.9051776
   },
   "verb_weave": {
    "id": "verb_weave",
@@ -11583,7 +11582,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2934797,
-   "touched": 1796256165.0450046
+   "touched": 1796353007.9051812
   },
   "verb_wind": {
    "id": "verb_wind",
@@ -11602,7 +11601,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2934957,
-   "touched": 1796256165.0450065
+   "touched": 1796353007.9051847
   },
   "verb_grind": {
    "id": "verb_grind",
@@ -11621,7 +11620,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2935119,
-   "touched": 1796256165.04501
+   "touched": 1796353007.9051883
   },
   "verb_shoot": {
    "id": "verb_shoot",
@@ -11640,7 +11639,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2935278,
-   "touched": 1796256165.045012
+   "touched": 1796353007.905192
   },
   "verb_steal": {
    "id": "verb_steal",
@@ -11659,7 +11658,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2935443,
-   "touched": 1796256165.045014
+   "touched": 1796353007.9051955
   },
   "verb_swear": {
    "id": "verb_swear",
@@ -11678,7 +11677,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2935586,
-   "touched": 1796256165.045016
+   "touched": 1796353007.905199
   },
   "verb_swing": {
    "id": "verb_swing",
@@ -11697,7 +11696,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2935743,
-   "touched": 1796256165.045018
+   "touched": 1796353007.9052026
   },
   "verb_bleed": {
    "id": "verb_bleed",
@@ -11716,7 +11715,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2935889,
-   "touched": 1796256165.0450199
+   "touched": 1796353007.9052062
   },
   "verb_breed": {
    "id": "verb_breed",
@@ -11735,7 +11734,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2936144,
-   "touched": 1796256165.0450218
+   "touched": 1796353007.90521
   },
   "verb_cast": {
    "id": "verb_cast",
@@ -11754,7 +11753,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2936332,
-   "touched": 1796256165.0450237
+   "touched": 1796353007.9052136
   },
   "verb_fit": {
    "id": "verb_fit",
@@ -11773,7 +11772,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.293649,
-   "touched": 1796256165.0450258
+   "touched": 1796353007.9052176
   },
   "verb_let": {
    "id": "verb_let",
@@ -11792,7 +11791,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.293664,
-   "touched": 1796256165.0450277
+   "touched": 1796353007.9052212
   },
   "verb_shut": {
    "id": "verb_shut",
@@ -11811,7 +11810,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2936807,
-   "touched": 1796256165.0450296
+   "touched": 1796353007.9052248
   },
   "verb_split": {
    "id": "verb_split",
@@ -11830,7 +11829,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2936969,
-   "touched": 1796256165.0450318
+   "touched": 1796353007.9052284
   },
   "verb_spit": {
    "id": "verb_spit",
@@ -11849,7 +11848,7 @@
     "assoc>verb": 0.99
    },
    "created": 1793261751.2937129,
-   "touched": 1796256165.0450335
+   "touched": 1796353007.9052317
   },
   "noun_afternoon": {
    "id": "noun_afternoon",
@@ -18219,7 +18218,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793261751.6220534,
-   "touched": 1796256163.9763968
+   "touched": 1796353006.6068869
   },
   "vertebrate": {
    "id": "vertebrate",
@@ -18235,7 +18234,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793261751.6221566,
-   "touched": 1796256163.9765384
+   "touched": 1796353006.6072202
   },
   "invertebrate": {
    "id": "invertebrate",
@@ -18251,7 +18250,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793261751.6221776,
-   "touched": 1796256163.9877348
+   "touched": 1796353006.6224973
   },
   "fish_cat": {
    "id": "fish_cat",
@@ -18267,7 +18266,7 @@
     "is-a>vertebrate": 0.99
    },
    "created": 1793261751.6222413,
-   "touched": 1796256163.9869218
+   "touched": 1796353006.6206815
   },
   "reptile": {
    "id": "reptile",
@@ -18283,7 +18282,7 @@
     "is-a>vertebrate": 0.99
    },
    "created": 1793261751.6222594,
-   "touched": 1796256163.9871044
+   "touched": 1796353006.62113
   },
   "amphibian": {
    "id": "amphibian",
@@ -18299,7 +18298,7 @@
     "is-a>vertebrate": 0.99
    },
    "created": 1793261751.6222794,
-   "touched": 1796256163.9871979
+   "touched": 1796353006.621328
   },
   "arachnid": {
    "id": "arachnid",
@@ -18315,7 +18314,7 @@
     "is-a>invertebrate": 0.99
    },
    "created": 1793261751.6223197,
-   "touched": 1796256163.9875371
+   "touched": 1796353006.6220634
   },
   "crustacean": {
    "id": "crustacean",
@@ -18331,7 +18330,7 @@
     "is-a>invertebrate": 0.99
    },
    "created": 1793261751.6223385,
-   "touched": 1796256163.9875822
+   "touched": 1796353006.6221676
   },
   "mollusk": {
    "id": "mollusk",
@@ -18347,7 +18346,7 @@
     "is-a>invertebrate": 0.99
    },
    "created": 1793261751.622359,
-   "touched": 1796256163.9876888
+   "touched": 1796353006.6223984
   },
   "tree_cat": {
    "id": "tree_cat",
@@ -18363,7 +18362,7 @@
     "is-a>plant": 0.99
    },
    "created": 1793261751.6223977,
-   "touched": 1796256163.9878867
+   "touched": 1796353006.6228285
   },
   "flower_cat": {
    "id": "flower_cat",
@@ -18380,7 +18379,7 @@
     "is-a>plant": 0.99
    },
    "created": 1793261751.6224148,
-   "touched": 1796256163.9880514
+   "touched": 1796353006.6232076
   },
   "fungus": {
    "id": "fungus",
@@ -18430,7 +18429,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793261751.622475,
-   "touched": 1796256163.9886212
+   "touched": 1796353006.6242123
   },
   "canid": {
    "id": "canid",
@@ -18447,7 +18446,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.622494,
-   "touched": 1796256163.983273
+   "touched": 1796353006.6146436
   },
   "felid": {
    "id": "felid",
@@ -18464,7 +18463,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6225216,
-   "touched": 1796256163.984585
+   "touched": 1796353006.6171587
   },
   "ursid": {
    "id": "ursid",
@@ -18481,7 +18480,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6225414,
-   "touched": 1796256163.9834256
+   "touched": 1796353006.6158893
   },
   "equine": {
    "id": "equine",
@@ -18498,7 +18497,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.622559,
-   "touched": 1796256163.9834557
+   "touched": 1796353006.6160119
   },
   "bovine": {
    "id": "bovine",
@@ -18515,7 +18514,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6225762,
-   "touched": 1796256163.9857836
+   "touched": 1796353006.6184092
   },
   "rodent": {
    "id": "rodent",
@@ -18531,7 +18530,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6225958,
-   "touched": 1796256163.9857533
+   "touched": 1796353006.618343
   },
   "primate": {
    "id": "primate",
@@ -18547,7 +18546,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6226292,
-   "touched": 1796256163.9852593
+   "touched": 1796353006.6176164
   },
   "marsupial": {
    "id": "marsupial",
@@ -18563,7 +18562,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6226473,
-   "touched": 1796256163.9851208
+   "touched": 1796353006.6174872
   },
   "cetacean": {
    "id": "cetacean",
@@ -18580,7 +18579,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6226692,
-   "touched": 1796256163.9856162
+   "touched": 1796353006.6180353
   },
   "ungulate": {
    "id": "ungulate",
@@ -18597,7 +18596,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6226883,
-   "touched": 1796256165.0496285
+   "touched": 1796353006.617912
   },
   "proboscidean": {
    "id": "proboscidean",
@@ -18613,7 +18612,7 @@
     "is-a>ungulate": 0.99
    },
    "created": 1793261751.622725,
-   "touched": 1796256163.983288
+   "touched": 1796353006.6146789
   },
   "lagomorph": {
    "id": "lagomorph",
@@ -18629,7 +18628,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6227543,
-   "touched": 1796256163.98361
+   "touched": 1796353006.6161597
   },
   "cervid": {
    "id": "cervid",
@@ -18645,7 +18644,7 @@
     "is-a>ungulate": 0.99
    },
    "created": 1793261751.622776,
-   "touched": 1796256163.9858613
+   "touched": 1796353006.618575
   },
   "procyonid": {
    "id": "procyonid",
@@ -18661,7 +18660,7 @@
     "is-a>carnivoran": 0.99
    },
    "created": 1793261751.6227944,
-   "touched": 1796256163.9836755
+   "touched": 1796353006.6162655
   },
   "carnivoran": {
    "id": "carnivoran",
@@ -18677,7 +18676,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6227963,
-   "touched": 1796256163.9846845
+   "touched": 1796353006.6172585
   },
   "mephitid": {
    "id": "mephitid",
@@ -18693,7 +18692,7 @@
     "is-a>carnivoran": 0.99
    },
    "created": 1793261751.622814,
-   "touched": 1796256163.9836905
+   "touched": 1796353006.6163013
   },
   "mustelid": {
    "id": "mustelid",
@@ -18709,7 +18708,7 @@
     "is-a>carnivoran": 0.99
    },
    "created": 1793261751.6228333,
-   "touched": 1796256163.9842439
+   "touched": 1796353006.61691
   },
   "hyaenid": {
    "id": "hyaenid",
@@ -18725,7 +18724,7 @@
     "is-a>carnivoran": 0.99
    },
    "created": 1793261751.6228826,
-   "touched": 1796256163.9846537
+   "touched": 1796353006.617192
   },
   "mongoose": {
    "id": "mongoose",
@@ -18746,7 +18745,7 @@
     "is-a>carnivoran": 0.99
    },
    "created": 1793261751.6229026,
-   "touched": 1796256163.984669
+   "touched": 1796353006.6172252
   },
   "erinaceid": {
    "id": "erinaceid",
@@ -18762,7 +18761,7 @@
     "is-a>insectivore": 0.99
    },
    "created": 1793261751.6229243,
-   "touched": 1796256163.983827
+   "touched": 1796353006.61655
   },
   "insectivore": {
    "id": "insectivore",
@@ -18778,7 +18777,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.622926,
-   "touched": 1796256163.9799387
+   "touched": 1796353006.611576
   },
   "talpid": {
    "id": "talpid",
@@ -18794,7 +18793,7 @@
     "is-a>insectivore": 0.99
    },
    "created": 1793261751.6231222,
-   "touched": 1796256163.9856617
+   "touched": 1796353006.6181345
   },
   "soricid": {
    "id": "soricid",
@@ -18810,7 +18809,7 @@
     "is-a>insectivore": 0.99
    },
    "created": 1793261751.6231542,
-   "touched": 1796256163.985677
+   "touched": 1796353006.6181734
   },
   "bat": {
    "id": "bat",
@@ -18847,7 +18846,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6232133,
-   "touched": 1796256163.9840837
+   "touched": 1796353006.6167552
   },
   "cingulata": {
    "id": "cingulata",
@@ -18863,7 +18862,7 @@
     "is-a>mammal": 0.99
    },
    "created": 1793261751.6232314,
-   "touched": 1796256163.9840684
+   "touched": 1796353006.616721
   },
   "sirenian": {
    "id": "sirenian",
@@ -18879,7 +18878,7 @@
     "is-a>cetacean": 0.99
    },
    "created": 1793261751.6232524,
-   "touched": 1796256163.9856312
+   "touched": 1796353006.6180685
   },
   "pinniped": {
    "id": "pinniped",
@@ -18895,7 +18894,7 @@
     "is-a>carnivoran": 0.99
    },
    "created": 1793261751.623279,
-   "touched": 1796256163.9856462
+   "touched": 1796353006.6181014
   },
   "raptor": {
    "id": "raptor",
@@ -18911,7 +18910,7 @@
     "is-a>bird": 0.99
    },
    "created": 1793261751.6233006,
-   "touched": 1796256163.9859064
+   "touched": 1796353006.618673
   },
   "owl": {
    "id": "owl",
@@ -18953,7 +18952,7 @@
     "is-a>bird": 0.99
    },
    "created": 1793261751.623346,
-   "touched": 1796256163.9859824
+   "touched": 1796353006.6188369
   },
   "corvid": {
    "id": "corvid",
@@ -18969,7 +18968,7 @@
     "is-a>songbird": 0.99
    },
    "created": 1793261751.6233644,
-   "touched": 1796256163.9866326
+   "touched": 1796353007.9135616
   },
   "songbird": {
    "id": "songbird",
@@ -18985,7 +18984,7 @@
     "is-a>bird": 0.99
    },
    "created": 1793261751.6233664,
-   "touched": 1796256163.986663
+   "touched": 1796353006.6201096
   },
   "dove": {
    "id": "dove",
@@ -19006,7 +19005,7 @@
     "is-a>bird": 0.99
    },
    "created": 1793261751.6234016,
-   "touched": 1796256163.986103
+   "touched": 1796353006.619123
   },
   "gull": {
    "id": "gull",
@@ -19022,7 +19021,7 @@
     "is-a>seabird": 0.99
    },
    "created": 1793261751.6234193,
-   "touched": 1796256163.9861333
+   "touched": 1796353006.6191888
   },
   "seabird": {
    "id": "seabird",
@@ -19038,7 +19037,7 @@
     "is-a>bird": 0.99
    },
    "created": 1793261751.6234214,
-   "touched": 1796256163.9863265
+   "touched": 1796353006.61942
   },
   "penguin": {
    "id": "penguin",
@@ -19075,7 +19074,7 @@
     "is-a>bird": 0.99
    },
    "created": 1793261751.6234741,
-   "touched": 1796256163.9862704
+   "touched": 1796353006.619322
   },
   "emu": {
    "id": "emu",
@@ -19180,7 +19179,7 @@
     "is-a>fowl": 0.99
    },
    "created": 1793261751.6235685,
-   "touched": 1796256163.9863763
+   "touched": 1796353006.6195261
   },
   "fowl": {
    "id": "fowl",
@@ -19196,7 +19195,7 @@
     "is-a>bird": 0.99
    },
    "created": 1793261751.6235707,
-   "touched": 1796256163.9864533
+   "touched": 1796353006.6196585
   },
   "auk": {
    "id": "auk",
@@ -19212,7 +19211,7 @@
     "is-a>seabird": 0.99
    },
    "created": 1793261751.6236155,
-   "touched": 1796256163.9866173
+   "touched": 1796353006.620001
   },
   "salmonid": {
    "id": "salmonid",
@@ -19228,7 +19227,7 @@
     "is-a>fish_cat": 0.99
    },
    "created": 1793261751.6236358,
-   "touched": 1796256163.9867089
+   "touched": 1796353006.6202106
   },
   "tuna": {
    "id": "tuna",
@@ -19307,7 +19306,7 @@
     "is-a>fish_cat": 0.99
    },
    "created": 1793261751.623713,
-   "touched": 1796256163.9867544
+   "touched": 1796353006.6203098
   },
   "eel": {
    "id": "eel",
@@ -19344,7 +19343,7 @@
     "is-a>fish_cat": 0.99
    },
    "created": 1793261751.623749,
-   "touched": 1796256163.9867845
+   "touched": 1796353006.6203876
   },
   "damselfish": {
    "id": "damselfish",
@@ -19360,7 +19359,7 @@
     "is-a>fish_cat": 0.99
    },
    "created": 1793261751.6237671,
-   "touched": 1796256163.9868
+   "touched": 1796353006.6204207
   },
   "carp": {
    "id": "carp",
@@ -19376,7 +19375,7 @@
     "is-a>fish_cat": 0.99
    },
    "created": 1793261751.6237848,
-   "touched": 1796256163.986815
+   "touched": 1796353006.6204531
   },
   "puffer": {
    "id": "puffer",
@@ -19392,7 +19391,7 @@
     "is-a>fish_cat": 0.99
    },
    "created": 1793261751.6238036,
-   "touched": 1796256163.9868302
+   "touched": 1796353006.6204853
   },
   "billfish": {
    "id": "billfish",
@@ -19408,7 +19407,7 @@
     "is-a>fish_cat": 0.99
    },
    "created": 1793261751.6238205,
-   "touched": 1796256163.9868457
+   "touched": 1796353006.6205184
   },
   "piranha": {
    "id": "piranha",
@@ -19466,7 +19465,7 @@
     "is-a>fish_cat": 0.99
    },
    "created": 1793261751.6238966,
-   "touched": 1796256163.9869065
+   "touched": 1796353006.6206489
   },
   "mackerel": {
    "id": "mackerel",
@@ -19503,7 +19502,7 @@
     "is-a>snake": 0.99
    },
    "created": 1793261751.6239371,
-   "touched": 1796256163.9869523
+   "touched": 1796353006.620747
   },
   "snake": {
    "id": "snake",
@@ -19524,7 +19523,7 @@
     "is-a>reptile": 0.99
    },
    "created": 1793261751.623939,
-   "touched": 1796256163.9869976
+   "touched": 1796353007.9134636
   },
   "python": {
    "id": "python",
@@ -19562,7 +19561,7 @@
     "is-a>snake": 0.99
    },
    "created": 1793261751.6239748,
-   "touched": 1796256163.9869823
+   "touched": 1796353006.6208186
   },
   "boa": {
    "id": "boa",
@@ -19583,7 +19582,7 @@
     "is-a>snake": 0.99
    },
    "created": 1793261751.6239922,
-   "touched": 1796256163.9870129
+   "touched": 1796353006.6208866
   },
   "gecko": {
    "id": "gecko",
@@ -19662,7 +19661,7 @@
     "is-a>lizard": 0.99
    },
    "created": 1793261751.6240833,
-   "touched": 1796256163.987089
+   "touched": 1796353006.6210957
   },
   "turtle": {
    "id": "turtle",
@@ -19683,7 +19682,7 @@
     "is-a>reptile": 0.99
    },
    "created": 1793261751.6241202,
-   "touched": 1796256163.98712
+   "touched": 1796353006.6211634
   },
   "croc": {
    "id": "croc",
@@ -19699,7 +19698,7 @@
     "is-a>reptile": 0.99
    },
    "created": 1793261751.6241403,
-   "touched": 1796256163.9871504
+   "touched": 1796353006.62123
   },
   "salamander": {
    "id": "salamander",
@@ -19720,7 +19719,7 @@
     "is-a>amphibian": 0.99
    },
    "created": 1793261751.6241772,
-   "touched": 1796256163.9872282
+   "touched": 1796353006.6213932
   },
   "ant": {
    "id": "ant",
@@ -19783,7 +19782,7 @@
     "is-a>insect": 0.99
    },
    "created": 1793261751.6242325,
-   "touched": 1796256163.9872885
+   "touched": 1796353006.6215234
   },
   "lepidoptera": {
    "id": "lepidoptera",
@@ -19799,7 +19798,7 @@
     "is-a>insect": 0.99
    },
    "created": 1793261751.6242511,
-   "touched": 1796256163.9873188
+   "touched": 1796353006.6215885
   },
   "beetle": {
    "id": "beetle",
@@ -19820,7 +19819,7 @@
     "is-a>insect": 0.99
    },
    "created": 1793261751.6242692,
-   "touched": 1796256163.9873643
+   "touched": 1796353006.6216857
   },
   "dragonfly": {
    "id": "dragonfly",
@@ -19900,7 +19899,7 @@
     "is-a>insect": 0.99
    },
    "created": 1793261751.6243489,
-   "touched": 1796256163.987431
+   "touched": 1796353006.6218147
   },
   "roach": {
    "id": "roach",
@@ -19916,7 +19915,7 @@
     "is-a>insect": 0.99
    },
    "created": 1793261751.624367,
-   "touched": 1796256163.9874463
+   "touched": 1796353006.6218474
   },
   "termite": {
    "id": "termite",
@@ -20000,7 +19999,7 @@
     "is-a>arachnid": 0.99
    },
    "created": 1793261751.624432,
-   "touched": 1796256163.9875221
+   "touched": 1796353006.6220305
   },
   "scorpion": {
    "id": "scorpion",
@@ -20042,7 +20041,7 @@
     "is-a>crustacean": 0.99
    },
    "created": 1793261751.6244736,
-   "touched": 1796256163.9875975
+   "touched": 1796353006.6222005
   },
   "lobster": {
    "id": "lobster",
@@ -20105,7 +20104,7 @@
     "is-a>mollusk": 0.99
    },
    "created": 1793261751.6245313,
-   "touched": 1796256163.9876277
+   "touched": 1796353006.6222663
   },
   "bivalve": {
    "id": "bivalve",
@@ -20121,7 +20120,7 @@
     "is-a>mollusk": 0.99
    },
    "created": 1793261751.624552,
-   "touched": 1796256163.987658
+   "touched": 1796353006.6223316
   },
   "octopod": {
    "id": "octopod",
@@ -20137,7 +20136,7 @@
     "is-a>mollusk": 0.99
    },
    "created": 1793261751.6245701,
-   "touched": 1796256163.9876733
+   "touched": 1796353006.6223652
   },
   "jellyfish": {
    "id": "jellyfish",
@@ -20216,7 +20215,7 @@
     "is-a>invertebrate": 0.99
    },
    "created": 1793261751.6246703,
-   "touched": 1796256163.987752
+   "touched": 1796353006.6225305
   },
   "desert plant": {
    "id": "desert plant",
@@ -20232,7 +20231,7 @@
     "is-a>plant": 0.99
    },
    "created": 1793261751.6246893,
-   "touched": 1796256163.9880662
+   "touched": 1796353006.6232405
   },
   "grass_cat": {
    "id": "grass_cat",
@@ -20248,7 +20247,7 @@
     "is-a>plant": 0.99
    },
    "created": 1793261751.6247125,
-   "touched": 1796256163.988157
+   "touched": 1796353006.6234436
   },
   "horse": {
    "id": "horse",
@@ -21905,7 +21904,7 @@
     "is-a>bovine": 0.99
    },
    "created": 1793261751.6289515,
-   "touched": 1796256163.9858139
+   "touched": 1796353006.6184752
   },
   "gazelle": {
    "id": "gazelle",
@@ -24175,7 +24174,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793261751.7626376,
-   "touched": 1796256164.1812453
+   "touched": 1796353006.823222
   },
   "tool": {
    "id": "tool",
@@ -24191,7 +24190,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7628157,
-   "touched": 1796256164.1847425
+   "touched": 1796353006.8303366
   },
   "machine": {
    "id": "machine",
@@ -24207,7 +24206,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.762881,
-   "touched": 1796256164.1826663
+   "touched": 1796353006.826464
   },
   "device": {
    "id": "device",
@@ -24224,7 +24223,7 @@
     "is-a>machine": 0.99
    },
    "created": 1793261751.7629132,
-   "touched": 1796256164.185001
+   "touched": 1796353006.830913
   },
   "vehicle": {
    "id": "vehicle",
@@ -24240,7 +24239,7 @@
     "is-a>machine": 0.99
    },
    "created": 1793261751.762937,
-   "touched": 1796256164.1830409
+   "touched": 1796353006.8273368
   },
   "furniture": {
    "id": "furniture",
@@ -24256,7 +24255,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7629578,
-   "touched": 1796256164.1834993
+   "touched": 1796353006.8283935
   },
   "clothing": {
    "id": "clothing",
@@ -24274,7 +24273,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7629786,
-   "touched": 1796256164.1840198
+   "touched": 1796353006.8295004
   },
   "container": {
    "id": "container",
@@ -24291,7 +24290,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7630012,
-   "touched": 1796256164.1847255
+   "touched": 1796353006.8303034
   },
   "instrument": {
    "id": "instrument",
@@ -24308,7 +24307,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7630203,
-   "touched": 1796256164.1849558
+   "touched": 1796353006.8308053
   },
   "weapon": {
    "id": "weapon",
@@ -24324,7 +24323,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7630384,
-   "touched": 1796256164.1850924
+   "touched": 1796353006.8311327
   },
   "toy": {
    "id": "toy",
@@ -24340,7 +24339,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7630575,
-   "touched": 1796256164.1853774
+   "touched": 1796353006.831751
   },
   "structure": {
    "id": "structure",
@@ -24356,7 +24355,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7630758,
-   "touched": 1796256164.1859822
+   "touched": 1796353006.833145
   },
   "building": {
    "id": "building",
@@ -24372,7 +24371,7 @@
     "is-a>structure": 0.99
    },
    "created": 1793261751.7630951,
-   "touched": 1796256164.1858027
+   "touched": 1796353006.8326979
   },
   "place_cat": {
    "id": "place_cat",
@@ -24390,7 +24389,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793261751.7631152,
-   "touched": 1796256164.1810203
+   "touched": 1796353006.8226945
   },
   "room_cat": {
    "id": "room_cat",
@@ -24406,7 +24405,7 @@
     "is-a>place_cat": 0.99
    },
    "created": 1793261751.7631335,
-   "touched": 1796256164.1862395
+   "touched": 1796353006.833715
   },
   "landmark": {
    "id": "landmark",
@@ -24422,7 +24421,7 @@
     "is-a>place_cat": 0.99
    },
    "created": 1793261751.7631521,
-   "touched": 1796256164.1866963
+   "touched": 1796353006.8347404
   },
   "landform": {
    "id": "landform",
@@ -24438,7 +24437,7 @@
     "is-a>place_cat": 0.99
    },
    "created": 1793261751.7631707,
-   "touched": 1796256164.1871634
+   "touched": 1796353006.8357892
   },
   "matter": {
    "id": "matter",
@@ -24456,7 +24455,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793261751.7631881,
-   "touched": 1796256164.1810663
+   "touched": 1796353006.822802
   },
   "material": {
    "id": "material",
@@ -24472,7 +24471,7 @@
     "is-a>matter": 0.99
    },
    "created": 1793261751.7632065,
-   "touched": 1796256164.1885548
+   "touched": 1796353006.8372774
   },
   "food_cat": {
    "id": "food_cat",
@@ -24488,7 +24487,7 @@
     "is-a>matter": 0.99
    },
    "created": 1793261751.7632244,
-   "touched": 1796256164.1894777
+   "touched": 1796353006.8393328
   },
   "dish": {
    "id": "dish",
@@ -24505,7 +24504,7 @@
     "is-a>food_cat": 0.99
    },
    "created": 1793261751.763253,
-   "touched": 1796256164.1899433
+   "touched": 1796353006.8413868
   },
   "drink": {
    "id": "drink",
@@ -24522,7 +24521,7 @@
     "is-a>food_cat": 0.99
    },
    "created": 1793261751.7632735,
-   "touched": 1796256164.1901226
+   "touched": 1796353006.8417983
   },
   "person_cat": {
    "id": "person_cat",
@@ -24557,7 +24556,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793261751.7633114,
-   "touched": 1796256164.1910696
+   "touched": 1796353006.8439968
   },
   "body_part": {
    "id": "body_part",
@@ -24573,7 +24572,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793261751.7633302,
-   "touched": 1796256164.1917253
+   "touched": 1796353006.8454933
   },
   "time_cat": {
    "id": "time_cat",
@@ -24590,7 +24589,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793261751.7633474,
-   "touched": 1796256164.1922061
+   "touched": 1796353006.8462098
   },
   "game_cat": {
    "id": "game_cat",
@@ -24606,7 +24605,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793261751.763365,
-   "touched": 1796256164.1925557
+   "touched": 1796353006.846545
   },
   "sport": {
    "id": "sport",
@@ -24622,7 +24621,7 @@
     "is-a>game_cat": 0.99
    },
    "created": 1793261751.7633846,
-   "touched": 1796256164.1930397
+   "touched": 1796353006.8473666
   },
   "color_cat": {
    "id": "color_cat",
@@ -24638,7 +24637,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793261751.763402,
-   "touched": 1796256164.1932218
+   "touched": 1796353006.8477657
   },
   "shape_cat": {
    "id": "shape_cat",
@@ -24655,7 +24654,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793261751.7634203,
-   "touched": 1796256164.1934087
+   "touched": 1796353006.8481758
   },
   "book_cat": {
    "id": "book_cat",
@@ -24672,7 +24671,7 @@
     "is-a>artifact": 0.99
    },
    "created": 1793261751.7634459,
-   "touched": 1796256164.193647
+   "touched": 1796353006.8487039
   },
   "hammer": {
    "id": "hammer",
@@ -25922,7 +25921,7 @@
     "is-a>device": 0.99
    },
    "created": 1793261751.764916,
-   "touched": 1796256162.6127462
+   "touched": 1796353004.244627
   },
   "laptop": {
    "id": "laptop",
@@ -28186,7 +28185,7 @@
     "is-a>tool": 0.99
    },
    "created": 1793261751.767497,
-   "touched": 1793261751.767497
+   "touched": 1796353007.91353
   },
   "guitar": {
    "id": "guitar",
@@ -28403,7 +28402,7 @@
     "is-a>body_structure": 0.99
    },
    "created": 1793261751.7677257,
-   "touched": 1796256163.289496
+   "touched": 1796353005.4281948
   },
   "accordion": {
    "id": "accordion",
@@ -30465,7 +30464,7 @@
     "is-a>landform": 0.99
    },
    "created": 1793261751.769967,
-   "touched": 1796256163.5261142
+   "touched": 1796353005.8246818
   },
   "hill": {
    "id": "hill",
@@ -30568,7 +30567,7 @@
     "is-a>landform": 0.99
    },
    "created": 1793261751.7700765,
-   "touched": 1796256163.5261905
+   "touched": 1796353005.8248534
   },
   "sea": {
    "id": "sea",
@@ -30623,7 +30622,7 @@
     "is-a>place_cat": 0.99
    },
    "created": 1793261751.7701397,
-   "touched": 1796256163.526023
+   "touched": 1796353005.8244772
   },
   "stream": {
    "id": "stream",
@@ -30986,7 +30985,7 @@
     "is-a>element": 0.99
    },
    "created": 1793261751.7704985,
-   "touched": 1796256163.4090166
+   "touched": 1796353005.6267369
   },
   "steel": {
    "id": "steel",
@@ -36912,11 +36911,10 @@
    "links": {
     "assoc>skill": 0.99,
     "assoc>success": 0.99,
-    "assoc>failure": 0.6499999999999997,
-    "assoc>self": 0.009999999999999247
+    "assoc>failure": 0.6399999999999997
    },
    "created": 1793262162.3067124,
-   "touched": 1796256165.0452013
+   "touched": 1796353007.9053614
   },
   "taxonomy": {
    "id": "taxonomy",
@@ -36927,10 +36925,10 @@
    "links": {
     "assoc>skill": 0.99,
     "assoc>success": 0.99,
-    "assoc>failure": 0.8799999999999999
+    "assoc>failure": 0.8699999999999999
    },
    "created": 1793262740.9341984,
-   "touched": 1796256165.0451925
+   "touched": 1796353007.9055037
   },
   "gravity": {
    "id": "gravity",
@@ -37091,7 +37089,7 @@
     "is-a>animal": 0.99
    },
    "created": 1793269368.6086428,
-   "touched": 1796256162.1115894
+   "touched": 1796353003.457279
   },
   "mantis_shrimp": {
    "id": "mantis_shrimp",
@@ -37185,7 +37183,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793269368.609607,
-   "touched": 1796256162.1118734
+   "touched": 1796353003.457979
   },
   "maths": {
    "id": "maths",
@@ -37194,11 +37192,11 @@
    "words": [],
    "vec": "maths",
    "links": {
-    "assoc>skill": 0.98,
-    "assoc>success": 0.98
+    "assoc>skill": 0.99,
+    "assoc>success": 0.99
    },
    "created": 1793272837.3472126,
-   "touched": 1796151086.5464742
+   "touched": 1796353007.9055116
   },
   "chem": {
    "id": "chem",
@@ -37209,10 +37207,10 @@
    "links": {
     "assoc>skill": 0.99,
     "assoc>success": 0.99,
-    "assoc>failure": 0.6199999999999997
+    "assoc>failure": 0.6099999999999997
    },
    "created": 1793272837.3472164,
-   "touched": 1796256165.0452058
+   "touched": 1796353007.9055192
   },
   "quantity": {
    "id": "quantity",
@@ -37229,7 +37227,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793272837.3474274,
-   "touched": 1796256163.1744788
+   "touched": 1796353005.2271342
   },
   "equation": {
    "id": "equation",
@@ -37247,7 +37245,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793272837.3475173,
-   "touched": 1796256163.175201
+   "touched": 1796353005.2288635
   },
   "unit": {
    "id": "unit",
@@ -37264,7 +37262,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793272837.3475566,
-   "touched": 1796256163.1746554
+   "touched": 1796353005.227543
   },
   "speed": {
    "id": "speed",
@@ -37333,7 +37331,7 @@
     "is-a>quantity": 0.99
    },
    "created": 1793272837.3476615,
-   "touched": 1796256162.6121385
+   "touched": 1796353004.242445
   },
   "acceleration": {
    "id": "acceleration",
@@ -38577,7 +38575,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793272837.9738772,
-   "touched": 1796256163.289238
+   "touched": 1796353005.4275823
   },
   "cell_part": {
    "id": "cell_part",
@@ -38594,7 +38592,7 @@
     "is-a>body_structure": 0.99
    },
    "created": 1793272837.9739835,
-   "touched": 1796256163.289316
+   "touched": 1796353005.4277575
   },
   "tissue_cat": {
    "id": "tissue_cat",
@@ -38610,7 +38608,7 @@
     "is-a>body_structure": 0.99
    },
    "created": 1793272837.9740267,
-   "touched": 1796256163.289544
+   "touched": 1796353005.4282951
   },
   "life_system": {
    "id": "life_system",
@@ -38627,7 +38625,7 @@
     "is-a>body_structure": 0.99
    },
    "created": 1793272837.9740806,
-   "touched": 1796256163.2896674
+   "touched": 1796353005.428604
   },
   "life_process": {
    "id": "life_process",
@@ -38644,7 +38642,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793272837.9741042,
-   "touched": 1796256163.2898495
+   "touched": 1796353005.429047
   },
   "genetics_cat": {
    "id": "genetics_cat",
@@ -38661,7 +38659,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793272837.9741294,
-   "touched": 1796256163.289969
+   "touched": 1796353005.4293263
   },
   "nucleus": {
    "id": "nucleus",
@@ -39468,7 +39466,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793272838.5963304,
-   "touched": 1796256163.4084673
+   "touched": 1796353005.6254578
   },
   "element": {
    "id": "element",
@@ -39485,7 +39483,7 @@
     "is-a>substance": 0.99
    },
    "created": 1793272838.5964332,
-   "touched": 1796256163.4084318
+   "touched": 1796353005.625377
   },
   "nonmetal": {
    "id": "nonmetal",
@@ -39502,7 +39500,7 @@
     "is-a>element": 0.99
    },
    "created": 1793272838.5964992,
-   "touched": 1796256163.409001
+   "touched": 1796353005.6267033
   },
   "compound": {
    "id": "compound",
@@ -39519,7 +39517,7 @@
     "is-a>substance": 0.99
    },
    "created": 1793272838.596524,
-   "touched": 1796256163.4092352
+   "touched": 1796353005.6272416
   },
   "mixture_cat": {
    "id": "mixture_cat",
@@ -39535,7 +39533,7 @@
     "is-a>substance": 0.99
    },
    "created": 1793272838.5965466,
-   "touched": 1796256163.4092963
+   "touched": 1796353005.6273794
   },
   "state_cat": {
    "id": "state_cat",
@@ -39551,7 +39549,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793272838.5965679,
-   "touched": 1796256163.4094257
+   "touched": 1796353005.6276462
   },
   "atom_part": {
    "id": "atom_part",
@@ -39567,7 +39565,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793272838.5965881,
-   "touched": 1796256163.4094865
+   "touched": 1796353005.6277785
   },
   "reaction_cat": {
    "id": "reaction_cat",
@@ -39584,7 +39582,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793272838.5966072,
-   "touched": 1796256163.4096582
+   "touched": 1796353005.6281974
   },
   "hydrogen": {
    "id": "hydrogen",
@@ -39622,7 +39620,7 @@
     "is-a>nonmetal": 0.99
    },
    "created": 1793272838.5966485,
-   "touched": 1793272838.5966487
+   "touched": 1796353007.9134977
   },
   "lithium": {
    "id": "lithium",
@@ -40749,7 +40747,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793272839.2187498,
-   "touched": 1796256163.6376286
+   "touched": 1796353006.0232685
   },
   "force_type": {
    "id": "force_type",
@@ -40765,7 +40763,7 @@
     "is-a>physics_thing": 0.99
    },
    "created": 1793272839.2188787,
-   "touched": 1796256163.6373732
+   "touched": 1796353006.0226684
   },
   "energy_type": {
    "id": "energy_type",
@@ -40781,7 +40779,7 @@
     "is-a>physics_thing": 0.99
    },
    "created": 1793272839.2189147,
-   "touched": 1796256163.6375842
+   "touched": 1796353006.023167
   },
   "wave_type": {
    "id": "wave_type",
@@ -40797,7 +40795,7 @@
     "is-a>physics_thing": 0.99
    },
    "created": 1793272839.218939,
-   "touched": 1796256163.6377482
+   "touched": 1796353006.0235553
   },
   "electric_thing": {
    "id": "electric_thing",
@@ -40813,7 +40811,7 @@
     "is-a>physics_thing": 0.99
    },
    "created": 1793272839.2189615,
-   "touched": 1796256163.6379158
+   "touched": 1796353006.023954
   },
   "friction": {
    "id": "friction",
@@ -41442,7 +41440,7 @@
     "is-a>place_cat": 0.99
    },
    "created": 1793272839.8470962,
-   "touched": 1796256163.5259001
+   "touched": 1796353005.8241966
   },
   "mountain_cat": {
    "id": "mountain_cat",
@@ -41490,7 +41488,7 @@
     "is-a>place_cat": 0.99
    },
    "created": 1793272839.8471851,
-   "touched": 1796256163.5262656
+   "touched": 1796353005.8250556
   },
   "africa": {
    "id": "africa",
@@ -42412,7 +42410,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793272840.4618986,
-   "touched": 1796256161.9977841
+   "touched": 1796353003.2517827
   },
   "neurotransmitter": {
    "id": "neurotransmitter",
@@ -42429,7 +42427,7 @@
     "is-a>quantity": 0.99
    },
    "created": 1793272840.4620225,
-   "touched": 1796256161.997919
+   "touched": 1796353003.2521346
   },
   "emotion_cat": {
    "id": "emotion_cat",
@@ -42447,7 +42445,7 @@
     "is-a>idea": 0.99
    },
    "created": 1793272840.4620628,
-   "touched": 1796256161.9989572
+   "touched": 1796353003.2524946
   },
   "brain_scan": {
    "id": "brain_scan",
@@ -42464,7 +42462,7 @@
     "is-a>entity": 0.99
    },
    "created": 1793272840.4620924,
-   "touched": 1796256161.9990423
+   "touched": 1796353003.252678
   },
   "prefrontal_cortex": {
    "id": "prefrontal_cortex",
@@ -44659,11 +44657,11 @@
     "outcome": "win",
     "when_cycle": 205,
     "salience": 1.0,
-    "count": 2,
+    "count": 3,
     "felt": "proud",
     "valence": 0.6,
     "words": "next sequence",
-    "last_cycle": 205
+    "last_cycle": 206
    },
    "words": [
     "next",
@@ -44671,11 +44669,11 @@
    ],
    "vec": "mem_next_sequence",
    "links": {
-    "is-a>memory": 1.0,
-    "assoc>sequence": 1.0
+    "is-a>memory": 0.99,
+    "assoc>sequence": 0.99
    },
    "created": 1793272929.9358745,
-   "touched": 1796256165.0496533
+   "touched": 1796353007.9135902
   },
   "mem_synthesize_function_from": {
    "id": "mem_synthesize_function_from",
@@ -44683,13 +44681,13 @@
    "attrs": {
     "what": "synthesize function from examples",
     "outcome": "win",
-    "when_cycle": 205,
-    "salience": 1.0,
-    "count": 4,
+    "when_cycle": 206,
+    "salience": 3.66,
+    "count": 1,
     "felt": "proud",
     "valence": 0.6,
     "words": "synthesize function from",
-    "last_cycle": 205
+    "last_cycle": 206
    },
    "words": [
     "synthesize",
@@ -44701,7 +44699,7 @@
     "is-a>memory": 1.0
    },
    "created": 1793272929.9359078,
-   "touched": 1796256165.0496356
+   "touched": 1796353007.9133482
   },
   "mem_clues_silent_poison": {
    "id": "mem_clues_silent_poison",
@@ -48282,7 +48280,7 @@
    ],
    "vec": "mem_past_town_grew",
    "links": {
-    "is-a>memory": 0.25999999999999945
+    "is-a>memory": 0.25
    },
    "created": 1793275138.523087,
    "touched": 1793275138.5230873
@@ -48308,7 +48306,7 @@
    ],
    "vec": "mem_clues_walking_blinking",
    "links": {
-    "is-a>memory": 0.25999999999999945
+    "is-a>memory": 0.25
    },
    "created": 1793275138.5231235,
    "touched": 1793275799.6040542
@@ -48333,7 +48331,7 @@
    ],
    "vec": "mem_clues_humming_humming",
    "links": {
-    "is-a>memory": 0.25999999999999945
+    "is-a>memory": 0.25
    },
    "created": 1793275138.523157,
    "touched": 1793276188.849827
@@ -48359,7 +48357,7 @@
    ],
    "vec": "mem_clues_tasting_talking",
    "links": {
-    "is-a>memory": 0.25999999999999945
+    "is-a>memory": 0.25
    },
    "created": 1793275138.5232244,
    "touched": 1793276188.8497806
@@ -48385,7 +48383,7 @@
    ],
    "vec": "mem_clues_deep_ocean",
    "links": {
-    "is-a>memory": 0.25999999999999945
+    "is-a>memory": 0.25
    },
    "created": 1793275138.5232363,
    "touched": 1793275433.0801399
@@ -48411,7 +48409,7 @@
    ],
    "vec": "mem_clues_four_players",
    "links": {
-    "is-a>memory": 0.25999999999999945
+    "is-a>memory": 0.25
    },
    "created": 1793275138.5232632,
    "touched": 1793275741.9196823
@@ -48436,7 +48434,7 @@
    ],
    "vec": "mem_ynq_are_scared",
    "links": {
-    "is-a>memory": 0.25999999999999945
+    "is-a>memory": 0.25
    },
    "created": 1793275138.5232882,
    "touched": 1793275138.5232882
@@ -48461,7 +48459,7 @@
    ],
    "vec": "mem_clues_san_francisco",
    "links": {
-    "is-a>memory": 0.27999999999999947
+    "is-a>memory": 0.26999999999999946
    },
    "created": 1793275156.1200674,
    "touched": 1793275156.1200674
@@ -48487,7 +48485,7 @@
    ],
    "vec": "mem_clues_fittest_survive",
    "links": {
-    "is-a>memory": 0.27999999999999947
+    "is-a>memory": 0.26999999999999946
    },
    "created": 1793275156.120114,
    "touched": 1793275799.6041322
@@ -48512,7 +48510,7 @@
    ],
    "vec": "mem_clues_endless_conifer",
    "links": {
-    "is-a>memory": 0.27999999999999947
+    "is-a>memory": 0.26999999999999946
    },
    "created": 1793275156.1201384,
    "touched": 1793275156.1201386
@@ -48538,7 +48536,7 @@
    ],
    "vec": "mem_clues_rolls_back",
    "links": {
-    "is-a>memory": 0.27999999999999947
+    "is-a>memory": 0.26999999999999946
    },
    "created": 1793275156.1201677,
    "touched": 1793275156.120244
@@ -48564,7 +48562,7 @@
    ],
    "vec": "mem_clues_home_mount",
    "links": {
-    "is-a>memory": 0.27999999999999947
+    "is-a>memory": 0.26999999999999946
    },
    "created": 1793275156.1202328,
    "touched": 1793276216.3439207
@@ -48589,7 +48587,7 @@
    ],
    "vec": "mem_clues_church_filling",
    "links": {
-    "is-a>memory": 0.2899999999999995
+    "is-a>memory": 0.27999999999999947
    },
    "created": 1793275164.518963,
    "touched": 1793275164.518963
@@ -48614,7 +48612,7 @@
    ],
    "vec": "mem_remember_failing_something",
    "links": {
-    "is-a>memory": 0.2999999999999995
+    "is-a>memory": 0.2899999999999995
    },
    "created": 1793275389.4630015,
    "touched": 1793275389.463002
@@ -48639,7 +48637,7 @@
    ],
    "vec": "mem_clues_drives_people",
    "links": {
-    "is-a>memory": 0.3099999999999995
+    "is-a>memory": 0.2999999999999995
    },
    "created": 1793275401.465024,
    "touched": 1793275401.4650242
@@ -48664,7 +48662,7 @@
    ],
    "vec": "mem_past_word_ran",
    "links": {
-    "is-a>memory": 0.3199999999999995
+    "is-a>memory": 0.3099999999999995
    },
    "created": 1793275406.5913105,
    "touched": 1793275406.5913105
@@ -48689,7 +48687,7 @@
    ],
    "vec": "mem_neg_are_loose",
    "links": {
-    "is-a>memory": 0.3199999999999995
+    "is-a>memory": 0.3099999999999995
    },
    "created": 1793275406.591347,
    "touched": 1793275406.591347
@@ -48715,7 +48713,7 @@
    ],
    "vec": "mem_neg_they_are",
    "links": {
-    "is-a>memory": 0.6599999999999997
+    "is-a>memory": 0.6499999999999997
    },
    "created": 1793275406.591364,
    "touched": 1795946325.7865927
@@ -48740,7 +48738,7 @@
    ],
    "vec": "mem_neg_are_medium",
    "links": {
-    "is-a>memory": 0.3199999999999995
+    "is-a>memory": 0.3099999999999995
    },
    "created": 1793275406.591378,
    "touched": 1793275406.591378
@@ -48764,7 +48762,7 @@
    ],
    "vec": "mem_neg_honest",
    "links": {
-    "is-a>memory": 0.3199999999999995
+    "is-a>memory": 0.3099999999999995
    },
    "created": 1793275406.5913887,
    "touched": 1793275406.591389
@@ -48789,7 +48787,7 @@
    ],
    "vec": "mem_neg_are_strong",
    "links": {
-    "is-a>memory": 0.3199999999999995
+    "is-a>memory": 0.3099999999999995
    },
    "created": 1793275406.5913987,
    "touched": 1793275406.5913987
@@ -48814,7 +48812,7 @@
    ],
    "vec": "mem_neg_are_sour",
    "links": {
-    "is-a>memory": 0.3199999999999995
+    "is-a>memory": 0.3099999999999995
    },
    "created": 1793275406.5914087,
    "touched": 1793275406.5914087
@@ -48840,7 +48838,7 @@
    ],
    "vec": "mem_clues_running_jumping",
    "links": {
-    "is-a>memory": 0.3299999999999995
+    "is-a>memory": 0.3199999999999995
    },
    "created": 1793275415.4183202,
    "touched": 1793276234.1490583
@@ -48865,7 +48863,7 @@
    ],
    "vec": "mem_clues_warm_blooded",
    "links": {
-    "is-a>memory": 0.3299999999999995
+    "is-a>memory": 0.3199999999999995
    },
    "created": 1793275415.4183698,
    "touched": 1793275415.41837
@@ -48891,7 +48889,7 @@
    ],
    "vec": "mem_clues_making_power",
    "links": {
-    "is-a>memory": 0.34999999999999953
+    "is-a>memory": 0.3399999999999995
    },
    "created": 1793275433.0800705,
    "touched": 1793276234.1491475
@@ -48917,7 +48915,7 @@
    ],
    "vec": "mem_clues_showing_photo",
    "links": {
-    "is-a>memory": 0.34999999999999953
+    "is-a>memory": 0.3399999999999995
    },
    "created": 1793275433.0801115,
    "touched": 1793275433.0802052
@@ -48941,8 +48939,8 @@
    ],
    "vec": "mem_clues_india_india",
    "links": {
-    "is-a>memory": 0.34999999999999953,
-    "assoc>india": 0.049999999999999586
+    "is-a>memory": 0.3399999999999995,
+    "assoc>india": 0.039999999999999584
    },
    "created": 1793275433.0801451,
    "touched": 1793275433.0801451
@@ -48968,7 +48966,7 @@
    ],
    "vec": "mem_clues_underwater_cities",
    "links": {
-    "is-a>memory": 0.34999999999999953
+    "is-a>memory": 0.3399999999999995
    },
    "created": 1793275433.0801935,
    "touched": 1793276179.87352
@@ -48994,7 +48992,7 @@
    ],
    "vec": "mem_clues_gathering_relaxing",
    "links": {
-    "is-a>memory": 0.37999999999999956
+    "is-a>memory": 0.36999999999999955
    },
    "created": 1793275732.878136,
    "touched": 1793276179.873513
@@ -49020,7 +49018,7 @@
    ],
    "vec": "mem_clues_moving_blood",
    "links": {
-    "is-a>memory": 0.37999999999999956
+    "is-a>memory": 0.36999999999999955
    },
    "created": 1793275732.8781657,
    "touched": 1793275741.9195592
@@ -49045,7 +49043,7 @@
    ],
    "vec": "mem_clues_water_ringed",
    "links": {
-    "is-a>memory": 0.38999999999999957
+    "is-a>memory": 0.37999999999999956
    },
    "created": 1793275741.919489,
    "touched": 1793275741.919489
@@ -49069,8 +49067,8 @@
    ],
    "vec": "mem_clues_swimming_swimming",
    "links": {
-    "is-a>memory": 0.38999999999999957,
-    "assoc>swimming": 0.08999999999999958
+    "is-a>memory": 0.37999999999999956,
+    "assoc>swimming": 0.07999999999999959
    },
    "created": 1793275741.9195805,
    "touched": 1793275741.9195805
@@ -49094,8 +49092,8 @@
    ],
    "vec": "mem_clues_australia_australia",
    "links": {
-    "is-a>memory": 0.4199999999999996,
-    "assoc>australia": 0.11999999999999957
+    "is-a>memory": 0.4099999999999996,
+    "assoc>australia": 0.10999999999999957
    },
    "created": 1793275776.5935857,
    "touched": 1793275776.593586
@@ -49120,7 +49118,7 @@
    ],
    "vec": "mem_clues_keeps_peace",
    "links": {
-    "is-a>memory": 0.4399999999999996
+    "is-a>memory": 0.4299999999999996
    },
    "created": 1793275799.6040282,
    "touched": 1793275799.6040282
@@ -49144,7 +49142,7 @@
    ],
    "vec": "mem_clues_breathing_breathing",
    "links": {
-    "is-a>memory": 0.45999999999999963
+    "is-a>memory": 0.4499999999999996
    },
    "created": 1793276179.8734367,
    "touched": 1793276179.873437
@@ -49169,7 +49167,7 @@
    ],
    "vec": "mem_clues_focus_work",
    "links": {
-    "is-a>memory": 0.45999999999999963
+    "is-a>memory": 0.4499999999999996
    },
    "created": 1793276179.8734822,
    "touched": 1793276179.8734822
@@ -49194,7 +49192,7 @@
    ],
    "vec": "mem_neg_are_cheerful",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.5007935,
    "touched": 1793276207.5007937
@@ -49220,7 +49218,7 @@
    ],
    "vec": "mem_neg_are_straight",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.5008364,
    "touched": 1793276875.0157547
@@ -49245,7 +49243,7 @@
    ],
    "vec": "mem_neg_she_silly",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.500868,
    "touched": 1793276207.500868
@@ -49270,7 +49268,7 @@
    ],
    "vec": "mem_neg_are_rapid",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.500883,
    "touched": 1793276207.500883
@@ -49294,7 +49292,7 @@
    ],
    "vec": "mem_neg_rough",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.5008962,
    "touched": 1793276207.5008962
@@ -49320,7 +49318,7 @@
    ],
    "vec": "mem_neg_are_full",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.5009077,
    "touched": 1793697040.0034137
@@ -49345,7 +49343,7 @@
    ],
    "vec": "mem_neg_are_murky",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.5009234,
    "touched": 1793276207.5009236
@@ -49369,7 +49367,7 @@
    ],
    "vec": "mem_neg_excited",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.5009336,
    "touched": 1793276207.500934
@@ -49394,7 +49392,7 @@
    ],
    "vec": "mem_neg_are_silent",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.500944,
    "touched": 1793276207.5009441
@@ -49418,7 +49416,7 @@
    ],
    "vec": "mem_neg_freezing",
    "links": {
-    "is-a>memory": 0.48999999999999966
+    "is-a>memory": 0.47999999999999965
    },
    "created": 1793276207.5009546,
    "touched": 1793276207.5009549
@@ -49443,7 +49441,7 @@
    ],
    "vec": "mem_clues_small_white",
    "links": {
-    "is-a>memory": 0.49999999999999967
+    "is-a>memory": 0.48999999999999966
    },
    "created": 1793276216.3439636,
    "touched": 1793276216.3439639
@@ -49468,7 +49466,7 @@
    ],
    "vec": "mem_clues_largest_desert",
    "links": {
-    "is-a>memory": 0.49999999999999967
+    "is-a>memory": 0.48999999999999966
    },
    "created": 1793276216.3439991,
    "touched": 1793276216.3439991
@@ -49493,7 +49491,7 @@
    ],
    "vec": "mem_past_party_kept",
    "links": {
-    "is-a>memory": 0.5199999999999997
+    "is-a>memory": 0.5099999999999997
    },
    "created": 1793276234.1489913,
    "touched": 1793276234.1489916
@@ -49518,7 +49516,7 @@
    ],
    "vec": "mem_clues_home_amazon",
    "links": {
-    "is-a>memory": 0.5199999999999997
+    "is-a>memory": 0.5099999999999997
    },
    "created": 1793276234.1490958,
    "touched": 1793276234.1490958
@@ -49543,7 +49541,7 @@
    ],
    "vec": "mem_neg_she_sharp",
    "links": {
-    "is-a>memory": 0.5199999999999997
+    "is-a>memory": 0.5099999999999997
    },
    "created": 1793276234.1491575,
    "touched": 1793276234.1491575
@@ -49568,7 +49566,7 @@
    ],
    "vec": "mem_neg_she_short",
    "links": {
-    "is-a>memory": 0.5199999999999997
+    "is-a>memory": 0.5099999999999997
    },
    "created": 1793276234.1491702,
    "touched": 1793276234.1491702
@@ -49593,7 +49591,7 @@
    ],
    "vec": "mem_neg_are_savory",
    "links": {
-    "is-a>memory": 0.5199999999999997
+    "is-a>memory": 0.5099999999999997
    },
    "created": 1793276234.1491818,
    "touched": 1793276234.1491823
@@ -49617,7 +49615,7 @@
    ],
    "vec": "mem_neg_boiling",
    "links": {
-    "is-a>memory": 0.5199999999999997
+    "is-a>memory": 0.5099999999999997
    },
    "created": 1793276234.149192,
    "touched": 1793276234.149192
@@ -49642,7 +49640,7 @@
    ],
    "vec": "mem_past_run",
    "links": {
-    "is-a>memory": 0.5599999999999997
+    "is-a>memory": 0.5499999999999997
    },
    "created": 1793276875.0156584,
    "touched": 1794302819.979625
@@ -49667,7 +49665,7 @@
    ],
    "vec": "mem_neg_are_dirty",
    "links": {
-    "is-a>memory": 0.5599999999999997
+    "is-a>memory": 0.5499999999999997
    },
    "created": 1793276875.0157368,
    "touched": 1793276875.0157368
@@ -49691,7 +49689,7 @@
    ],
    "vec": "mem_past_use",
    "links": {
-    "is-a>memory": 0.5599999999999997
+    "is-a>memory": 0.5499999999999997
    },
    "created": 1793276875.0158072,
    "touched": 1793276875.0158074
@@ -49715,7 +49713,7 @@
    ],
    "vec": "mem_length",
    "links": {
-    "is-a>memory": 0.5599999999999997
+    "is-a>memory": 0.5499999999999997
    },
    "created": 1793276875.0158339,
    "touched": 1793276875.0158904
@@ -49728,21 +49726,21 @@
     "outcome": "win",
     "when_cycle": 171,
     "salience": 1.0,
-    "count": 27,
+    "count": 29,
     "felt": "proud",
     "valence": 0.6,
     "words": "shout",
-    "last_cycle": 205
+    "last_cycle": 206
    },
    "words": [
     "shout"
    ],
    "vec": "mem_shout",
    "links": {
-    "is-a>memory": 0.5599999999999997
+    "is-a>memory": 0.5499999999999997
    },
    "created": 1793276875.0159202,
-   "touched": 1796256165.0496411
+   "touched": 1796353007.9136977
   },
   "mem_past_visit": {
    "id": "mem_past_visit",
@@ -49764,7 +49762,7 @@
    ],
    "vec": "mem_past_visit",
    "links": {
-    "is-a>memory": 0.5599999999999997
+    "is-a>memory": 0.5499999999999997
    },
    "created": 1793276875.015946,
    "touched": 1794645844.954543
@@ -49783,7 +49781,7 @@
    "vec": "living_thing",
    "links": {},
    "created": 1793348205.4762297,
-   "touched": 1796256161.882815
+   "touched": 1796353003.054372
   },
   "cause_fire": {
    "id": "cause_fire",
@@ -49811,7 +49809,7 @@
    "vec": "smoke",
    "links": {},
    "created": 1793348205.4764261,
-   "touched": 1796256161.8828871
+   "touched": 1796353003.054534
   },
   "entity": {
    "id": "entity",
@@ -49826,7 +49824,7 @@
    "vec": "entity",
    "links": {},
    "created": 1793348205.7295947,
-   "touched": 1796256164.1811461
+   "touched": 1796353006.8230119
   },
   "sun": {
    "id": "sun",
@@ -49845,7 +49843,7 @@
    "vec": "sun",
    "links": {},
    "created": 1793348206.5291886,
-   "touched": 1796256162.612362
+   "touched": 1796353004.2429235
   },
   "moon": {
    "id": "moon",
@@ -49886,7 +49884,7 @@
     "orbits>sun": 0.99
    },
    "created": 1793348206.52929,
-   "touched": 1796256162.612407
+   "touched": 1796353004.2430277
   },
   "universe": {
    "id": "universe",
@@ -49919,7 +49917,7 @@
    "vec": "space",
    "links": {},
    "created": 1793348207.027342,
-   "touched": 1796256162.6121356
+   "touched": 1796353004.242441
   },
   "atom": {
    "id": "atom",
@@ -49935,7 +49933,7 @@
     "is-part-of>matter": 0.99
    },
    "created": 1793348207.0275185,
-   "touched": 1796256162.612285
+   "touched": 1796353004.242732
   },
   "molecule": {
    "id": "molecule",
@@ -49951,7 +49949,7 @@
     "is-made-of>atom": 0.99
    },
    "created": 1793348207.0275397,
-   "touched": 1796256162.6123013
+   "touched": 1796353004.2427745
   },
   "life": {
    "id": "life",
@@ -49966,7 +49964,7 @@
    "vec": "life",
    "links": {},
    "created": 1793348207.0276747,
-   "touched": 1796256162.6124997
+   "touched": 1796353004.2440283
   },
   "language": {
    "id": "language",
@@ -49998,7 +49996,7 @@
    "vec": "word",
    "links": {},
    "created": 1793348207.0278602,
-   "touched": 1796256162.6125977
+   "touched": 1796353004.2442677
   },
   "mathematics": {
    "id": "mathematics",
@@ -50015,7 +50013,7 @@
     "includes>number": 0.99
    },
    "created": 1793348207.027877,
-   "touched": 1796256162.612628
+   "touched": 1796353004.2443485
   },
   "arithmetic": {
    "id": "arithmetic",
@@ -50032,7 +50030,7 @@
     "acts-on>number": 0.99
    },
    "created": 1793348207.0278945,
-   "touched": 1796256162.6126447
+   "touched": 1796353004.2443876
   },
   "addition": {
    "id": "addition",
@@ -50054,7 +50052,7 @@
     "is-a>math": 0.99
    },
    "created": 1793348207.0279124,
-   "touched": 1796256163.0596786
+   "touched": 1796353005.0285008
   },
   "subtraction": {
    "id": "subtraction",
@@ -50077,7 +50075,7 @@
     "opposite-of>addition": 0.99
    },
    "created": 1793348207.0279307,
-   "touched": 1796256163.059696
+   "touched": 1796353005.0285382
   },
   "multiplication": {
    "id": "multiplication",
@@ -50098,7 +50096,7 @@
     "built-on>addition": 0.99
    },
    "created": 1793348207.027947,
-   "touched": 1796256163.0597112
+   "touched": 1796353005.0285745
   },
   "division": {
    "id": "division",
@@ -50120,7 +50118,7 @@
     "opposite-of>multiplication": 0.99
    },
    "created": 1793348207.0279634,
-   "touched": 1796256163.0597265
+   "touched": 1796353005.0286095
   },
   "cause": {
    "id": "cause",
@@ -50172,7 +50170,7 @@
    "vec": "honesty",
    "links": {},
    "created": 1793348207.028221,
-   "touched": 1796256162.946442
+   "touched": 1796353004.8312464
   },
   "statement": {
    "id": "statement",
@@ -50190,7 +50188,7 @@
     "is-a>grammar": 0.99
    },
    "created": 1793348207.4810553,
-   "touched": 1796256162.7234447
+   "touched": 1796353004.4400644
   },
   "command": {
    "id": "command",
@@ -50263,7 +50261,7 @@
     "is-a>grammar": 0.99
    },
    "created": 1793348207.4811783,
-   "touched": 1796256162.7234766
+   "touched": 1796353004.4401433
   },
   "passive": {
    "id": "passive",
@@ -50316,7 +50314,7 @@
     "is-a>grammar": 0.99
    },
    "created": 1793348207.4812305,
-   "touched": 1796256162.7235236
+   "touched": 1796353004.440265
   },
   "superlative": {
    "id": "superlative",
@@ -50370,7 +50368,7 @@
     "is-a>grammar": 0.99
    },
    "created": 1793348207.4812818,
-   "touched": 1796256163.8622139
+   "touched": 1796353006.4108398
   },
   "present_tense": {
    "id": "present_tense",
@@ -50407,7 +50405,7 @@
     "is-a>grammar": 0.99
    },
    "created": 1793348207.4813368,
-   "touched": 1796256162.723624
+   "touched": 1796353004.4404876
   },
   "singular": {
    "id": "singular",
@@ -50439,7 +50437,7 @@
    "vec": "mind",
    "links": {},
    "created": 1793348207.7310326,
-   "touched": 1796256162.8337173
+   "touched": 1796353004.6391883
   },
   "fluency": {
    "id": "fluency",
@@ -50454,7 +50452,7 @@
    "vec": "fluency",
    "links": {},
    "created": 1793348207.73129,
-   "touched": 1796256162.9464393
+   "touched": 1796353004.8312418
   },
   "math": {
    "id": "math",
@@ -50470,7 +50468,7 @@
    "vec": "math",
    "links": {},
    "created": 1793348208.246772,
-   "touched": 1796256163.059598
+   "touched": 1796353005.0283015
   },
   "place_value": {
    "id": "place_value",
@@ -50487,7 +50485,7 @@
     "is-a>math": 0.99
    },
    "created": 1793348208.2469435,
-   "touched": 1796256163.059582
+   "touched": 1796353005.0282624
   },
   "carrying": {
    "id": "carrying",
@@ -50521,7 +50519,7 @@
     "is-a>math": 0.99
    },
    "created": 1793348208.2469804,
-   "touched": 1796256163.0596144
+   "touched": 1796353005.0283396
   },
   "negative_number": {
    "id": "negative_number",
@@ -50556,7 +50554,7 @@
     "built-on>division": 0.99
    },
    "created": 1793348208.2470164,
-   "touched": 1796256163.059647
+   "touched": 1796353005.028426
   },
   "quarter": {
    "id": "quarter",
@@ -50658,7 +50656,7 @@
    "vec": "continent",
    "links": {},
    "created": 1793348209.326138,
-   "touched": 1796256163.5255072
+   "touched": 1796353005.8232622
   },
   "sentence_grammar": {
    "id": "sentence_grammar",
@@ -50672,7 +50670,7 @@
    "vec": "sentence_grammar",
    "links": {},
    "created": 1793348210.07165,
-   "touched": 1796256163.862197
+   "touched": 1796353006.4108016
   },
   "tubulidentata": {
    "id": "tubulidentata",
@@ -50682,7 +50680,7 @@
    "vec": "tubulidentata",
    "links": {},
    "created": 1793348210.3209639,
-   "touched": 1796256163.985278
+   "touched": 1796353006.6176484
   },
   "pholidota": {
    "id": "pholidota",
@@ -50692,7 +50690,7 @@
    "vec": "pholidota",
    "links": {},
    "created": 1793348210.3209813,
-   "touched": 1796256163.985354
+   "touched": 1796353006.6176813
   },
   "part": {
    "id": "part",
@@ -50702,7 +50700,7 @@
    "vec": "part",
    "links": {},
    "created": 1793348210.580259,
-   "touched": 1796256164.1835146
+   "touched": 1796353006.8284266
   },
   "adjective": {
    "id": "adjective",
@@ -50717,7 +50715,7 @@
    "vec": "adjective",
    "links": {},
    "created": 1793348210.8566728,
-   "touched": 1796256164.3064313
+   "touched": 1796353007.0453389
   },
   "noun": {
    "id": "noun",
@@ -50732,7 +50730,7 @@
    "vec": "noun",
    "links": {},
    "created": 1793348211.1055596,
-   "touched": 1796256164.4309492
+   "touched": 1796353007.252026
   },
   "verb": {
    "id": "verb",
@@ -50908,7 +50906,7 @@
     "assoc>verb_spit": 0.99
    },
    "created": 1793348211.369974,
-   "touched": 1796256165.0450337
+   "touched": 1796353007.905232
   },
   "mem_reverse": {
    "id": "mem_reverse",
@@ -50918,21 +50916,21 @@
     "outcome": "win",
     "when_cycle": 172,
     "salience": 1.0,
-    "count": 49,
+    "count": 54,
     "felt": "proud",
     "valence": 0.6,
     "words": "reverse",
-    "last_cycle": 205
+    "last_cycle": 206
    },
    "words": [
     "reverse"
    ],
    "vec": "mem_reverse",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9255617,
-   "touched": 1796256165.049473
+   "touched": 1796353007.9135802
   },
   "mem_neg_are_chilly": {
    "id": "mem_neg_are_chilly",
@@ -50954,7 +50952,7 @@
    ],
    "vec": "mem_neg_are_chilly",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9255872,
    "touched": 1793348211.9255872
@@ -50978,7 +50976,7 @@
    ],
    "vec": "mem_plural_door",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.925625,
    "touched": 1793348211.925625
@@ -51002,7 +51000,7 @@
    ],
    "vec": "mem_compute",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9256427,
    "touched": 1796256165.0496504
@@ -51027,7 +51025,7 @@
    ],
    "vec": "mem_eval_diff",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9256585,
    "touched": 1795082373.285888
@@ -51052,7 +51050,7 @@
    ],
    "vec": "mem_eval_gas",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9256732,
    "touched": 1793782019.9603167
@@ -51076,7 +51074,7 @@
    ],
    "vec": "mem_eval_fall",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9256885,
    "touched": 1793348211.9256885
@@ -51100,7 +51098,7 @@
    ],
    "vec": "mem_max",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9257047,
    "touched": 1796151086.5527096
@@ -51125,7 +51123,7 @@
    ],
    "vec": "mem_eval_charge",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9257193,
    "touched": 1795775915.1255946
@@ -51150,7 +51148,7 @@
    ],
    "vec": "mem_past_turn",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9257343,
    "touched": 1794216183.5138125
@@ -51175,7 +51173,7 @@
    ],
    "vec": "mem_eval_wave",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9257486,
    "touched": 1795946325.7866118
@@ -51200,7 +51198,7 @@
    ],
    "vec": "mem_past_ask",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.9257627,
    "touched": 1793434115.8538167
@@ -51225,7 +51223,7 @@
    ],
    "vec": "mem_plural_chair",
    "links": {
-    "is-a>memory": 0.5699999999999997
+    "is-a>memory": 0.5599999999999997
    },
    "created": 1793348211.925782,
    "touched": 1794561311.745376
@@ -51238,21 +51236,21 @@
     "outcome": "win",
     "when_cycle": 173,
     "salience": 1.0,
-    "count": 15,
+    "count": 16,
     "felt": "proud",
     "valence": 0.6,
     "words": "upper",
-    "last_cycle": 204
+    "last_cycle": 206
    },
    "words": [
     "upper"
    ],
    "vec": "mem_upper",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8538377,
-   "touched": 1796151086.5526984
+   "touched": 1796353007.9135847
   },
   "mem_plural_dog": {
    "id": "mem_plural_dog",
@@ -51274,7 +51272,7 @@
    ],
    "vec": "mem_plural_dog",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.853864,
    "touched": 1795689328.7935984
@@ -51299,7 +51297,7 @@
    ],
    "vec": "mem_neg_tea_encourages",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8538923,
    "touched": 1793434115.8538923
@@ -51324,7 +51322,7 @@
    ],
    "vec": "mem_ynq_are_sad",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8539166,
    "touched": 1793434115.853917
@@ -51348,7 +51346,7 @@
    ],
    "vec": "mem_parent_coconut",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.853939,
    "touched": 1793434115.853939
@@ -51373,7 +51371,7 @@
    ],
    "vec": "mem_plural_spoon",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.85396,
    "touched": 1796151086.5526943
@@ -51397,7 +51395,7 @@
    ],
    "vec": "mem_neg_darken",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8539817,
    "touched": 1793434115.853982
@@ -51421,7 +51419,7 @@
    ],
    "vec": "mem_past_play",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8540006,
    "touched": 1793434115.8540006
@@ -51446,7 +51444,7 @@
    ],
    "vec": "mem_past_teach",
    "links": {
-    "is-a>memory": 0.6999999999999997
+    "is-a>memory": 0.6899999999999997
    },
    "created": 1793434115.8540232,
    "touched": 1796151086.5526428
@@ -51470,7 +51468,7 @@
    ],
    "vec": "mem_parent_clone",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8540416,
    "touched": 1793434115.8540418
@@ -51495,7 +51493,7 @@
    ],
    "vec": "mem_parent_hot_spring",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8540626,
    "touched": 1793434115.8540628
@@ -51519,7 +51517,7 @@
    ],
    "vec": "mem_ynq_swells",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8540828,
    "touched": 1793434115.8540828
@@ -51544,7 +51542,7 @@
    ],
    "vec": "mem_ynq_radios_arrive",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8541036,
    "touched": 1793434115.8541036
@@ -51568,7 +51566,7 @@
    ],
    "vec": "mem_sum",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.854144,
    "touched": 1796151086.5527864
@@ -51593,7 +51591,7 @@
    ],
    "vec": "mem_eval_newton",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.8541725,
    "touched": 1795339756.0131943
@@ -51618,7 +51616,7 @@
    ],
    "vec": "mem_eval_kin",
    "links": {
-    "is-a>memory": 0.5799999999999997
+    "is-a>memory": 0.5699999999999997
    },
    "created": 1793434115.854193,
    "touched": 1794732965.097267
@@ -51643,7 +51641,7 @@
    ],
    "vec": "mem_eval_speed",
    "links": {
-    "is-a>memory": 0.5899999999999997
+    "is-a>memory": 0.5799999999999997
    },
    "created": 1793523228.8390236,
    "touched": 1796037358.2883732
@@ -51668,7 +51666,7 @@
    ],
    "vec": "mem_eval_sum",
    "links": {
-    "is-a>memory": 0.5899999999999997
+    "is-a>memory": 0.5799999999999997
    },
    "created": 1793523228.8390894,
    "touched": 1795168149.0087442
@@ -51692,7 +51690,7 @@
    ],
    "vec": "mem_eval_weight",
    "links": {
-    "is-a>memory": 0.5899999999999997
+    "is-a>memory": 0.5799999999999997
    },
    "created": 1793523228.839124,
    "touched": 1793523228.839124
@@ -51717,7 +51715,7 @@
    ],
    "vec": "mem_plural_cloud",
    "links": {
-    "is-a>memory": 0.5899999999999997
+    "is-a>memory": 0.5799999999999997
    },
    "created": 1793523228.8391566,
    "touched": 1794732965.097203
@@ -51742,7 +51740,7 @@
    ],
    "vec": "mem_eval_epower",
    "links": {
-    "is-a>memory": 0.5899999999999997
+    "is-a>memory": 0.5799999999999997
    },
    "created": 1793523228.8391893,
    "touched": 1795946325.786604
@@ -51767,7 +51765,7 @@
    ],
    "vec": "mem_neg_teapot_plunges",
    "links": {
-    "is-a>memory": 0.5899999999999997
+    "is-a>memory": 0.5799999999999997
    },
    "created": 1793523228.8392305,
    "touched": 1793523228.8392305
@@ -51791,7 +51789,7 @@
    ],
    "vec": "mem_ynq_greedy",
    "links": {
-    "is-a>memory": 0.5899999999999997
+    "is-a>memory": 0.5799999999999997
    },
    "created": 1793523228.8392642,
    "touched": 1793523228.8392644
@@ -51815,7 +51813,7 @@
    ],
    "vec": "mem_ynq_parched",
    "links": {
-    "is-a>memory": 0.5899999999999997
+    "is-a>memory": 0.5799999999999997
    },
    "created": 1793523228.839291,
    "touched": 1793523228.8392913
@@ -51840,7 +51838,7 @@
    ],
    "vec": "mem_past_take",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.5153778,
    "touched": 1794995578.6312954
@@ -51866,7 +51864,7 @@
    ],
    "vec": "mem_neg_are_lonely",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.515468,
    "touched": 1794127411.652961
@@ -51891,7 +51889,7 @@
    ],
    "vec": "mem_past_learn",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.5154998,
    "touched": 1794387584.4135451
@@ -51915,7 +51913,7 @@
    ],
    "vec": "mem_parent_grasshopper",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.515545,
    "touched": 1793610141.515545
@@ -51939,7 +51937,7 @@
    ],
    "vec": "mem_parent_belt",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.5155818,
    "touched": 1793610141.5155818
@@ -51963,7 +51961,7 @@
    ],
    "vec": "mem_parent_aardvark",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.5156138,
    "touched": 1793610141.515614
@@ -51988,7 +51986,7 @@
    ],
    "vec": "mem_eval_pressure",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.515644,
    "touched": 1795946325.786608
@@ -52012,7 +52010,7 @@
    ],
    "vec": "mem_parent_tin",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.515679,
    "touched": 1793610141.5156791
@@ -52037,7 +52035,7 @@
    ],
    "vec": "mem_past_fly",
    "links": {
-    "is-a>memory": 0.9299999999999999
+    "is-a>memory": 0.9199999999999999
    },
    "created": 1793610141.5157082,
    "touched": 1795859752.6190128
@@ -52062,7 +52060,7 @@
    ],
    "vec": "mem_ynq_are_straight",
    "links": {
-    "is-a>memory": 0.5999999999999998
+    "is-a>memory": 0.5899999999999997
    },
    "created": 1793610141.515746,
    "touched": 1793610141.515746
@@ -52086,8 +52084,7 @@
    ],
    "vec": "mem_parent_evaporation",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>evaporation": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.0030575,
    "touched": 1793697040.0030577
@@ -52111,8 +52108,7 @@
    ],
    "vec": "mem_parent_goose",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>goose": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.003096,
    "touched": 1793697040.003096
@@ -52137,8 +52133,7 @@
    ],
    "vec": "mem_parent_force_type",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>force": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.0031316,
    "touched": 1793697040.0031316
@@ -52162,8 +52157,7 @@
    ],
    "vec": "mem_parent_snack",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>snack": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.0031638,
    "touched": 1793697040.0031638
@@ -52187,8 +52181,7 @@
    ],
    "vec": "mem_parent_dictionary",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>dictionary": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.0031962,
    "touched": 1793697040.0031962
@@ -52212,8 +52205,7 @@
    ],
    "vec": "mem_parent_chips",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>chips": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.003227,
    "touched": 1793697040.003227
@@ -52237,8 +52229,7 @@
    ],
    "vec": "mem_parent_firefly",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>firefly": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.0032568,
    "touched": 1793697040.003257
@@ -52262,7 +52253,7 @@
    ],
    "vec": "mem_ynq_names",
    "links": {
-    "is-a>memory": 0.6099999999999998
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.0033376,
    "touched": 1793697040.0033376
@@ -52287,9 +52278,7 @@
    ],
    "vec": "mem_plural_glass",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>plural": 0.009999999999999858,
-    "assoc>glass": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.0033677,
    "touched": 1796037358.288246
@@ -52314,9 +52303,7 @@
    ],
    "vec": "mem_plural_bus",
    "links": {
-    "is-a>memory": 0.6099999999999998,
-    "assoc>plural": 0.009999999999999858,
-    "assoc>bus": 0.009999999999999858
+    "is-a>memory": 0.5999999999999998
    },
    "created": 1793697040.0033991,
    "touched": 1796151086.5527062
@@ -52341,8 +52328,8 @@
    ],
    "vec": "mem_eval_power",
    "links": {
-    "is-a>memory": 0.6199999999999998,
-    "assoc>power": 0.019999999999999858
+    "is-a>memory": 0.6099999999999998,
+    "assoc>power": 0.009999999999999858
    },
    "created": 1793782019.9600863,
    "touched": 1795339756.0132046
@@ -52366,8 +52353,8 @@
    ],
    "vec": "mem_parent_dresser",
    "links": {
-    "is-a>memory": 0.6199999999999998,
-    "assoc>dresser": 0.019999999999999858
+    "is-a>memory": 0.6099999999999998,
+    "assoc>dresser": 0.009999999999999858
    },
    "created": 1793782019.9601393,
    "touched": 1793782019.9601393
@@ -52391,8 +52378,8 @@
    ],
    "vec": "mem_parent_nigeria",
    "links": {
-    "is-a>memory": 0.6199999999999998,
-    "assoc>nigeria": 0.019999999999999858
+    "is-a>memory": 0.6099999999999998,
+    "assoc>nigeria": 0.009999999999999858
    },
    "created": 1793782019.960159,
    "touched": 1793782019.960159
@@ -52417,9 +52404,9 @@
    ],
    "vec": "mem_plural_stone",
    "links": {
-    "is-a>memory": 0.6199999999999998,
-    "assoc>plural": 0.019999999999999858,
-    "assoc>stone": 0.019999999999999858
+    "is-a>memory": 0.6099999999999998,
+    "assoc>plural": 0.009999999999999858,
+    "assoc>stone": 0.009999999999999858
    },
    "created": 1793782019.9601817,
    "touched": 1795689328.7935896
@@ -52429,12 +52416,12 @@
    "kind": "memory",
    "attrs": {
     "what": "past of see",
-    "outcome": "win",
-    "when_cycle": 177,
-    "salience": 3.42,
+    "outcome": "loss",
+    "when_cycle": 206,
+    "salience": 4.6,
     "count": 1,
-    "felt": "proud",
-    "valence": 0.6,
+    "felt": "stung",
+    "valence": -0.6,
     "words": "past see"
    },
    "words": [
@@ -52443,7 +52430,7 @@
    ],
    "vec": "mem_past_see",
    "links": {
-    "is-a>memory": 0.6199999999999998
+    "is-a>memory": 1.0
    },
    "created": 1793782019.9602044,
    "touched": 1793782019.9602044
@@ -52467,8 +52454,8 @@
    ],
    "vec": "mem_parent_bag",
    "links": {
-    "is-a>memory": 0.6199999999999998,
-    "assoc>bag": 0.019999999999999858
+    "is-a>memory": 0.6099999999999998,
+    "assoc>bag": 0.009999999999999858
    },
    "created": 1793782019.9602237,
    "touched": 1793782019.960224
@@ -52494,8 +52481,8 @@
    ],
    "vec": "mem_eval_area_circ",
    "links": {
-    "is-a>memory": 0.6199999999999998,
-    "assoc>area": 0.019999999999999858
+    "is-a>memory": 0.6099999999999998,
+    "assoc>area": 0.009999999999999858
    },
    "created": 1793782019.9602458,
    "touched": 1795252958.362866
@@ -52520,7 +52507,7 @@
    ],
    "vec": "mem_eval_photon",
    "links": {
-    "is-a>memory": 0.6199999999999998
+    "is-a>memory": 0.6099999999999998
    },
    "created": 1793782019.9602633,
    "touched": 1796151086.5528264
@@ -52546,8 +52533,8 @@
    ],
    "vec": "mem_eval_area_tri",
    "links": {
-    "is-a>memory": 0.6199999999999998,
-    "assoc>area": 0.019999999999999858
+    "is-a>memory": 0.6099999999999998,
+    "assoc>area": 0.009999999999999858
    },
    "created": 1793782019.960293,
    "touched": 1796151086.552822
@@ -52572,7 +52559,7 @@
    ],
    "vec": "mem_eval_pythag",
    "links": {
-    "is-a>memory": 0.6199999999999998
+    "is-a>memory": 0.6099999999999998
    },
    "created": 1793782019.9603105,
    "touched": 1793869766.7230353
@@ -52596,7 +52583,7 @@
    ],
    "vec": "mem_eval",
    "links": {
-    "is-a>memory": 0.6199999999999998
+    "is-a>memory": 0.6099999999999998
    },
    "created": 1793782019.9603302,
    "touched": 1795604326.3731456
@@ -52620,7 +52607,7 @@
    ],
    "vec": "mem_neg_swells",
    "links": {
-    "is-a>memory": 0.6299999999999998
+    "is-a>memory": 0.6199999999999998
    },
    "created": 1793869766.7229674,
    "touched": 1793869766.7229674
@@ -52645,8 +52632,8 @@
    ],
    "vec": "mem_symbol_nickel",
    "links": {
-    "is-a>memory": 0.6299999999999998,
-    "assoc>nickel": 0.02999999999999986
+    "is-a>memory": 0.6199999999999998,
+    "assoc>nickel": 0.019999999999999858
    },
    "created": 1793869766.7230065,
    "touched": 1795429658.8697383
@@ -52671,7 +52658,7 @@
    ],
    "vec": "mem_neg_they_shade",
    "links": {
-    "is-a>memory": 0.6299999999999998
+    "is-a>memory": 0.6199999999999998
    },
    "created": 1793869766.7230546,
    "touched": 1793869766.723055
@@ -52695,8 +52682,8 @@
    ],
    "vec": "mem_parent_bird",
    "links": {
-    "is-a>memory": 0.6399999999999998,
-    "assoc>bird": 0.03999999999999986
+    "is-a>memory": 0.6299999999999998,
+    "assoc>bird": 0.02999999999999986
    },
    "created": 1793955729.834279,
    "touched": 1793955729.834279
@@ -52720,7 +52707,7 @@
    ],
    "vec": "mem_ynq_bright",
    "links": {
-    "is-a>memory": 0.6399999999999998
+    "is-a>memory": 0.6299999999999998
    },
    "created": 1793955729.834353,
    "touched": 1793955729.8343532
@@ -52745,8 +52732,8 @@
    ],
    "vec": "mem_neg_queen_sips",
    "links": {
-    "is-a>memory": 0.6399999999999998,
-    "assoc>queen": 0.03999999999999986
+    "is-a>memory": 0.6299999999999998,
+    "assoc>queen": 0.02999999999999986
    },
    "created": 1793955729.8343885,
    "touched": 1793955729.8343887
@@ -52771,7 +52758,7 @@
    ],
    "vec": "mem_ynq_are_excited",
    "links": {
-    "is-a>memory": 0.6399999999999998
+    "is-a>memory": 0.6299999999999998
    },
    "created": 1793955729.834426,
    "touched": 1793955729.834426
@@ -52795,7 +52782,7 @@
    ],
    "vec": "mem_past",
    "links": {
-    "is-a>memory": 0.8199999999999998
+    "is-a>memory": 0.8099999999999998
    },
    "created": 1793955729.8344555,
    "touched": 1795339756.0128672
@@ -52820,7 +52807,7 @@
    ],
    "vec": "mem_parent_machu_picchu",
    "links": {
-    "is-a>memory": 0.6399999999999998
+    "is-a>memory": 0.6299999999999998
    },
    "created": 1793955729.8344944,
    "touched": 1793955729.8344944
@@ -52844,8 +52831,8 @@
    ],
    "vec": "mem_parent_tailor",
    "links": {
-    "is-a>memory": 0.6399999999999998,
-    "assoc>tailor": 0.03999999999999986
+    "is-a>memory": 0.6299999999999998,
+    "assoc>tailor": 0.02999999999999986
    },
    "created": 1793955729.834525,
    "touched": 1793955729.834525
@@ -52869,8 +52856,8 @@
    ],
    "vec": "mem_parent_reindeer",
    "links": {
-    "is-a>memory": 0.6399999999999998,
-    "assoc>reindeer": 0.03999999999999986
+    "is-a>memory": 0.6299999999999998,
+    "assoc>reindeer": 0.02999999999999986
    },
    "created": 1793955729.8345566,
    "touched": 1793955729.8345566
@@ -52894,8 +52881,8 @@
    ],
    "vec": "mem_parent_accordion",
    "links": {
-    "is-a>memory": 0.6399999999999998,
-    "assoc>accordion": 0.03999999999999986
+    "is-a>memory": 0.6299999999999998,
+    "assoc>accordion": 0.02999999999999986
    },
    "created": 1793955729.8346035,
    "touched": 1793955729.8346035
@@ -52919,8 +52906,8 @@
    ],
    "vec": "mem_parent_glucose",
    "links": {
-    "is-a>memory": 0.6399999999999998,
-    "assoc>glucose": 0.03999999999999986
+    "is-a>memory": 0.6299999999999998,
+    "assoc>glucose": 0.02999999999999986
    },
    "created": 1793955729.8346343,
    "touched": 1793955729.8346345
@@ -52945,9 +52932,9 @@
    ],
    "vec": "mem_plural_cat",
    "links": {
-    "is-a>memory": 0.6499999999999998,
-    "assoc>plural": 0.049999999999999864,
-    "assoc>cat": 0.049999999999999864
+    "is-a>memory": 0.6399999999999998,
+    "assoc>plural": 0.03999999999999986,
+    "assoc>cat": 0.03999999999999986
    },
    "created": 1794040185.5696158,
    "touched": 1795522172.9756265
@@ -52972,8 +52959,8 @@
    ],
    "vec": "mem_symbol_sulfur",
    "links": {
-    "is-a>memory": 0.6499999999999998,
-    "assoc>sulfur": 0.049999999999999864
+    "is-a>memory": 0.6399999999999998,
+    "assoc>sulfur": 0.03999999999999986
    },
    "created": 1794040185.5696492,
    "touched": 1795946325.786388
@@ -52997,7 +52984,7 @@
    ],
    "vec": "mem_eval_hooke",
    "links": {
-    "is-a>memory": 0.6499999999999998
+    "is-a>memory": 0.6399999999999998
    },
    "created": 1794040185.5696735,
    "touched": 1794040185.5696735
@@ -53022,8 +53009,8 @@
    ],
    "vec": "mem_symbol_silver",
    "links": {
-    "is-a>memory": 0.6499999999999998,
-    "assoc>silver": 0.049999999999999864
+    "is-a>memory": 0.6399999999999998,
+    "assoc>silver": 0.03999999999999986
    },
    "created": 1794040185.5696957,
    "touched": 1794820189.62156
@@ -53048,8 +53035,8 @@
    ],
    "vec": "mem_eval_momentum",
    "links": {
-    "is-a>memory": 0.6499999999999998,
-    "assoc>momentum": 0.049999999999999864
+    "is-a>memory": 0.6399999999999998,
+    "assoc>momentum": 0.03999999999999986
    },
    "created": 1794040185.5697176,
    "touched": 1795604326.3731344
@@ -53074,8 +53061,8 @@
    ],
    "vec": "mem_symbol_lead",
    "links": {
-    "is-a>memory": 0.6499999999999998,
-    "assoc>lead": 0.049999999999999864
+    "is-a>memory": 0.6399999999999998,
+    "assoc>lead": 0.03999999999999986
    },
    "created": 1794040185.569739,
    "touched": 1795168149.0087175
@@ -53099,8 +53086,8 @@
    ],
    "vec": "mem_parent_electromagnet",
    "links": {
-    "is-a>memory": 0.6599999999999998,
-    "assoc>electromagnet": 0.059999999999999866
+    "is-a>memory": 0.6499999999999998,
+    "assoc>electromagnet": 0.049999999999999864
    },
    "created": 1794127411.653018,
    "touched": 1794127411.653018
@@ -53125,7 +53112,7 @@
    ],
    "vec": "mem_neg_plates_kiss",
    "links": {
-    "is-a>memory": 0.6599999999999998
+    "is-a>memory": 0.6499999999999998
    },
    "created": 1794127411.6530561,
    "touched": 1794127411.6530561
@@ -53150,8 +53137,8 @@
    ],
    "vec": "mem_neg_chicken_trots",
    "links": {
-    "is-a>memory": 0.6599999999999998,
-    "assoc>chicken": 0.059999999999999866
+    "is-a>memory": 0.6499999999999998,
+    "assoc>chicken": 0.049999999999999864
    },
    "created": 1794127411.653091,
    "touched": 1794127411.6530914
@@ -53175,8 +53162,8 @@
    ],
    "vec": "mem_parent_reptile",
    "links": {
-    "is-a>memory": 0.6599999999999998,
-    "assoc>reptile": 0.059999999999999866
+    "is-a>memory": 0.6499999999999998,
+    "assoc>reptile": 0.049999999999999864
    },
    "created": 1794127411.6531243,
    "touched": 1794127411.6531243
@@ -53200,8 +53187,8 @@
    ],
    "vec": "mem_parent_sailboat",
    "links": {
-    "is-a>memory": 0.6599999999999998,
-    "assoc>sailboat": 0.059999999999999866
+    "is-a>memory": 0.6499999999999998,
+    "assoc>sailboat": 0.049999999999999864
    },
    "created": 1794127411.6531475,
    "touched": 1794127411.6531475
@@ -53225,8 +53212,8 @@
    ],
    "vec": "mem_parent_panda",
    "links": {
-    "is-a>memory": 0.6599999999999998,
-    "assoc>panda": 0.059999999999999866
+    "is-a>memory": 0.6499999999999998,
+    "assoc>panda": 0.049999999999999864
    },
    "created": 1794127411.6531696,
    "touched": 1794127411.6531699
@@ -53251,7 +53238,7 @@
    ],
    "vec": "mem_ynq_are_fresh",
    "links": {
-    "is-a>memory": 0.6599999999999998
+    "is-a>memory": 0.6499999999999998
    },
    "created": 1794127411.653193,
    "touched": 1794127411.653193
@@ -53276,7 +53263,7 @@
    ],
    "vec": "mem_past_come",
    "links": {
-    "is-a>memory": 0.9199999999999999
+    "is-a>memory": 0.9099999999999999
    },
    "created": 1794127411.6532147,
    "touched": 1796037358.2879646
@@ -53301,8 +53288,8 @@
    ],
    "vec": "mem_eval_square",
    "links": {
-    "is-a>memory": 0.6699999999999998,
-    "assoc>square": 0.06999999999999987
+    "is-a>memory": 0.6599999999999998,
+    "assoc>square": 0.059999999999999866
    },
    "created": 1794216183.513795,
    "touched": 1795339756.0131993
@@ -53327,7 +53314,7 @@
    ],
    "vec": "mem_eval_prod",
    "links": {
-    "is-a>memory": 0.6699999999999998
+    "is-a>memory": 0.6599999999999998
    },
    "created": 1794216183.5138397,
    "touched": 1795082373.2858608
@@ -53352,8 +53339,8 @@
    ],
    "vec": "mem_ynq_river_has",
    "links": {
-    "is-a>memory": 0.6699999999999998,
-    "assoc>river": 0.06999999999999987
+    "is-a>memory": 0.6599999999999998,
+    "assoc>river": 0.059999999999999866
    },
    "created": 1794216183.5138757,
    "touched": 1794216183.5138757
@@ -53377,7 +53364,7 @@
    ],
    "vec": "mem_ynq_meow",
    "links": {
-    "is-a>memory": 0.6699999999999998
+    "is-a>memory": 0.6599999999999998
    },
    "created": 1794216183.513901,
    "touched": 1794216183.513901
@@ -53390,11 +53377,11 @@
     "outcome": "win",
     "when_cycle": 182,
     "salience": 1.0,
-    "count": 2,
+    "count": 3,
     "felt": "proud",
     "valence": 0.6,
     "words": "past look",
-    "last_cycle": 190
+    "last_cycle": 206
    },
    "words": [
     "past",
@@ -53402,10 +53389,10 @@
    ],
    "vec": "mem_past_look",
    "links": {
-    "is-a>memory": 0.6699999999999998
+    "is-a>memory": 0.6599999999999998
    },
    "created": 1794216183.513933,
-   "touched": 1794910923.0192535
+   "touched": 1796353007.913596
   },
   "mem_ynq_rough": {
    "id": "mem_ynq_rough",
@@ -53426,7 +53413,7 @@
    ],
    "vec": "mem_ynq_rough",
    "links": {
-    "is-a>memory": 0.6699999999999998
+    "is-a>memory": 0.6599999999999998
    },
    "created": 1794216183.513955,
    "touched": 1794216183.513955
@@ -53450,7 +53437,7 @@
    ],
    "vec": "mem_ynq_open",
    "links": {
-    "is-a>memory": 0.6699999999999998
+    "is-a>memory": 0.6599999999999998
    },
    "created": 1794216183.5139759,
    "touched": 1794216183.5139759
@@ -53474,8 +53461,8 @@
    ],
    "vec": "mem_parent_salt",
    "links": {
-    "is-a>memory": 0.6699999999999998,
-    "assoc>salt": 0.06999999999999987
+    "is-a>memory": 0.6599999999999998,
+    "assoc>salt": 0.059999999999999866
    },
    "created": 1794216183.5139952,
    "touched": 1794216183.5139954
@@ -53499,8 +53486,8 @@
    ],
    "vec": "mem_parent_lemon",
    "links": {
-    "is-a>memory": 0.6799999999999998,
-    "assoc>lemon": 0.07999999999999986
+    "is-a>memory": 0.6699999999999998,
+    "assoc>lemon": 0.06999999999999987
    },
    "created": 1794302819.9799163,
    "touched": 1794302819.9799166
@@ -53524,7 +53511,7 @@
    ],
    "vec": "mem_neg_construct",
    "links": {
-    "is-a>memory": 0.6799999999999998
+    "is-a>memory": 0.6699999999999998
    },
    "created": 1794302819.9799538,
    "touched": 1794302819.9799538
@@ -53549,8 +53536,8 @@
    ],
    "vec": "mem_symbol_mercury",
    "links": {
-    "is-a>memory": 0.6799999999999998,
-    "assoc>mercury": 0.07999999999999986
+    "is-a>memory": 0.6699999999999998,
+    "assoc>mercury": 0.06999999999999987
    },
    "created": 1794302819.9799724,
    "touched": 1794820189.621498
@@ -53574,8 +53561,8 @@
    ],
    "vec": "mem_parent_whale",
    "links": {
-    "is-a>memory": 0.7999999999999998,
-    "assoc>whale": 0.3799999999999998
+    "is-a>memory": 0.7899999999999998,
+    "assoc>whale": 0.3699999999999998
    },
    "created": 1794302819.9799998,
    "touched": 1794302819.9799998
@@ -53599,8 +53586,8 @@
    ],
    "vec": "mem_parent_boots",
    "links": {
-    "is-a>memory": 0.6799999999999998,
-    "assoc>boots": 0.07999999999999986
+    "is-a>memory": 0.6699999999999998,
+    "assoc>boots": 0.06999999999999987
    },
    "created": 1794302819.9800167,
    "touched": 1794302819.9800167
@@ -53624,8 +53611,8 @@
    ],
    "vec": "mem_parent_swamp",
    "links": {
-    "is-a>memory": 0.6799999999999998,
-    "assoc>swamp": 0.07999999999999986
+    "is-a>memory": 0.6699999999999998,
+    "assoc>swamp": 0.06999999999999987
    },
    "created": 1794302819.9800334,
    "touched": 1794302819.9800334
@@ -53649,8 +53636,8 @@
    ],
    "vec": "mem_parent_mongoose",
    "links": {
-    "is-a>memory": 0.6799999999999998,
-    "assoc>mongoose": 0.07999999999999986
+    "is-a>memory": 0.6699999999999998,
+    "assoc>mongoose": 0.06999999999999987
    },
    "created": 1794302819.9800503,
    "touched": 1794302819.9800503
@@ -53674,8 +53661,8 @@
    ],
    "vec": "mem_parent_friction",
    "links": {
-    "is-a>memory": 0.6799999999999998,
-    "assoc>friction": 0.07999999999999986
+    "is-a>memory": 0.6699999999999998,
+    "assoc>friction": 0.06999999999999987
    },
    "created": 1794302819.9800675,
    "touched": 1794302819.9800675
@@ -53700,9 +53687,9 @@
    ],
    "vec": "mem_plural_bench",
    "links": {
-    "is-a>memory": 0.6799999999999998,
-    "assoc>plural": 0.07999999999999986,
-    "assoc>bench": 0.07999999999999986
+    "is-a>memory": 0.6699999999999998,
+    "assoc>plural": 0.06999999999999987,
+    "assoc>bench": 0.06999999999999987
    },
    "created": 1794302819.9800842,
    "touched": 1795168149.008712
@@ -53727,9 +53714,9 @@
    ],
    "vec": "mem_plural_dish",
    "links": {
-    "is-a>memory": 0.6799999999999998,
-    "assoc>plural": 0.07999999999999986,
-    "assoc>dish": 0.07999999999999986
+    "is-a>memory": 0.6699999999999998,
+    "assoc>plural": 0.06999999999999987,
+    "assoc>dish": 0.06999999999999987
    },
    "created": 1794302819.9801016,
    "touched": 1796037358.2882426
@@ -53753,7 +53740,7 @@
    ],
    "vec": "mem_neg_big",
    "links": {
-    "is-a>memory": 0.6899999999999998
+    "is-a>memory": 0.6799999999999998
    },
    "created": 1794387584.413461,
    "touched": 1794387584.413461
@@ -53777,8 +53764,8 @@
    ],
    "vec": "mem_parent_hill",
    "links": {
-    "is-a>memory": 0.6899999999999998,
-    "assoc>hill": 0.08999999999999986
+    "is-a>memory": 0.6799999999999998,
+    "assoc>hill": 0.07999999999999986
    },
    "created": 1794387584.413497,
    "touched": 1794387584.413497
@@ -53802,7 +53789,7 @@
    ],
    "vec": "mem_ynq_early",
    "links": {
-    "is-a>memory": 0.6899999999999998
+    "is-a>memory": 0.6799999999999998
    },
    "created": 1794387584.413533,
    "touched": 1794387584.413533
@@ -53826,7 +53813,7 @@
    ],
    "vec": "mem_ynq_brilliant",
    "links": {
-    "is-a>memory": 0.6899999999999998
+    "is-a>memory": 0.6799999999999998
    },
    "created": 1794387584.4135768,
    "touched": 1794387584.4135768
@@ -53850,8 +53837,8 @@
    ],
    "vec": "mem_parent_duck",
    "links": {
-    "is-a>memory": 0.6899999999999998,
-    "assoc>duck": 0.08999999999999986
+    "is-a>memory": 0.6799999999999998,
+    "assoc>duck": 0.07999999999999986
    },
    "created": 1794387584.413607,
    "touched": 1794387584.413607
@@ -53875,8 +53862,8 @@
    ],
    "vec": "mem_parent_dancer",
    "links": {
-    "is-a>memory": 0.6899999999999998,
-    "assoc>dancer": 0.08999999999999986
+    "is-a>memory": 0.6799999999999998,
+    "assoc>dancer": 0.07999999999999986
    },
    "created": 1794387584.413638,
    "touched": 1794387584.4136384
@@ -53901,8 +53888,8 @@
    ],
    "vec": "mem_parent_indian_ocean",
    "links": {
-    "is-a>memory": 0.6899999999999998,
-    "assoc>ocean": 0.08999999999999986
+    "is-a>memory": 0.6799999999999998,
+    "assoc>ocean": 0.07999999999999986
    },
    "created": 1794387584.41367,
    "touched": 1794387584.4136703
@@ -53927,7 +53914,7 @@
    ],
    "vec": "mem_parent_picture_frame",
    "links": {
-    "is-a>memory": 0.6899999999999998
+    "is-a>memory": 0.6799999999999998
    },
    "created": 1794387584.4137025,
    "touched": 1794387584.4137025
@@ -53951,8 +53938,8 @@
    ],
    "vec": "mem_parent_basketball",
    "links": {
-    "is-a>memory": 0.6899999999999998,
-    "assoc>basketball": 0.08999999999999986
+    "is-a>memory": 0.6799999999999998,
+    "assoc>basketball": 0.07999999999999986
    },
    "created": 1794387584.4137323,
    "touched": 1794387584.4137325
@@ -53976,8 +53963,8 @@
    ],
    "vec": "mem_parent_dam",
    "links": {
-    "is-a>memory": 0.6899999999999998,
-    "assoc>dam": 0.08999999999999986
+    "is-a>memory": 0.6799999999999998,
+    "assoc>dam": 0.07999999999999986
    },
    "created": 1794387584.4137628,
    "touched": 1794387584.413763
@@ -54001,7 +53988,7 @@
    ],
    "vec": "mem_eval_einstein",
    "links": {
-    "is-a>memory": 0.6899999999999998
+    "is-a>memory": 0.6799999999999998
    },
    "created": 1794387584.413817,
    "touched": 1794387584.4138172
@@ -54025,8 +54012,8 @@
    ],
    "vec": "mem_parent_blood",
    "links": {
-    "is-a>memory": 0.6999999999999998,
-    "assoc>blood": 0.09999999999999985
+    "is-a>memory": 0.6899999999999998,
+    "assoc>blood": 0.08999999999999986
    },
    "created": 1794475698.9995656,
    "touched": 1794475698.9995656
@@ -54050,7 +54037,7 @@
    ],
    "vec": "mem_neg_sail",
    "links": {
-    "is-a>memory": 0.6999999999999998
+    "is-a>memory": 0.6899999999999998
    },
    "created": 1794475698.9996772,
    "touched": 1794475698.9996774
@@ -54075,8 +54062,8 @@
    ],
    "vec": "mem_symbol_zinc",
    "links": {
-    "is-a>memory": 0.6999999999999998,
-    "assoc>zinc": 0.09999999999999985
+    "is-a>memory": 0.6899999999999998,
+    "assoc>zinc": 0.08999999999999986
    },
    "created": 1794475698.9997053,
    "touched": 1794645844.9543023
@@ -54101,7 +54088,7 @@
    ],
    "vec": "mem_ynq_are_cruel",
    "links": {
-    "is-a>memory": 0.6999999999999998
+    "is-a>memory": 0.6899999999999998
    },
    "created": 1794475698.9997299,
    "touched": 1794475698.99973
@@ -54125,8 +54112,8 @@
    ],
    "vec": "mem_symbol_aluminium",
    "links": {
-    "is-a>memory": 0.6999999999999998,
-    "assoc>aluminium": 0.09999999999999985
+    "is-a>memory": 0.6899999999999998,
+    "assoc>aluminium": 0.08999999999999986
    },
    "created": 1794475698.999752,
    "touched": 1794475698.9997523
@@ -54150,8 +54137,8 @@
    ],
    "vec": "mem_symbol_titanium",
    "links": {
-    "is-a>memory": 0.6999999999999998,
-    "assoc>titanium": 0.09999999999999985
+    "is-a>memory": 0.6899999999999998,
+    "assoc>titanium": 0.08999999999999986
    },
    "created": 1794475698.999774,
    "touched": 1794475698.999774
@@ -54176,9 +54163,9 @@
    ],
    "vec": "mem_plural_book",
    "links": {
-    "is-a>memory": 0.6999999999999998,
-    "assoc>plural": 0.09999999999999985,
-    "assoc>book": 0.09999999999999985
+    "is-a>memory": 0.6899999999999998,
+    "assoc>plural": 0.08999999999999986,
+    "assoc>book": 0.08999999999999986
    },
    "created": 1794475698.999796,
    "touched": 1795859752.6190832
@@ -54202,7 +54189,7 @@
    ],
    "vec": "mem_neg_bolt",
    "links": {
-    "is-a>memory": 0.6999999999999998
+    "is-a>memory": 0.6899999999999998
    },
    "created": 1794475698.9998186,
    "touched": 1794475698.9998188
@@ -54227,8 +54214,8 @@
    ],
    "vec": "mem_ynq_goat_goes",
    "links": {
-    "is-a>memory": 0.6999999999999998,
-    "assoc>goat": 0.09999999999999985
+    "is-a>memory": 0.6899999999999998,
+    "assoc>goat": 0.08999999999999986
    },
    "created": 1794475698.9998503,
    "touched": 1794475698.9998505
@@ -54252,7 +54239,7 @@
    ],
    "vec": "mem_ynq_repeats",
    "links": {
-    "is-a>memory": 0.6999999999999998
+    "is-a>memory": 0.6899999999999998
    },
    "created": 1794475698.9998736,
    "touched": 1794475698.9998736
@@ -54276,7 +54263,7 @@
    ],
    "vec": "mem_eval_accel",
    "links": {
-    "is-a>memory": 0.6999999999999998
+    "is-a>memory": 0.6899999999999998
    },
    "created": 1794475698.9999127,
    "touched": 1794475698.9999127
@@ -54301,7 +54288,7 @@
    ],
    "vec": "mem_neg_threads_grind",
    "links": {
-    "is-a>memory": 0.7099999999999999
+    "is-a>memory": 0.6999999999999998
    },
    "created": 1794561311.7454045,
    "touched": 1794561311.7454045
@@ -54326,7 +54313,7 @@
    ],
    "vec": "mem_neg_are_hot",
    "links": {
-    "is-a>memory": 0.7099999999999999
+    "is-a>memory": 0.6999999999999998
    },
    "created": 1794561311.745463,
    "touched": 1794561311.7454631
@@ -54350,8 +54337,8 @@
    ],
    "vec": "mem_parent_novel",
    "links": {
-    "is-a>memory": 0.7099999999999999,
-    "assoc>novel": 0.10999999999999985
+    "is-a>memory": 0.6999999999999998,
+    "assoc>novel": 0.09999999999999985
    },
    "created": 1794561311.7454884,
    "touched": 1794561311.7454884
@@ -54375,8 +54362,8 @@
    ],
    "vec": "mem_parent_bigfoot",
    "links": {
-    "is-a>memory": 0.7099999999999999,
-    "assoc>bigfoot": 0.10999999999999985
+    "is-a>memory": 0.6999999999999998,
+    "assoc>bigfoot": 0.09999999999999985
    },
    "created": 1794561311.745514,
    "touched": 1794561311.7455142
@@ -54401,8 +54388,8 @@
    ],
    "vec": "mem_parent_lagomorph",
    "links": {
-    "is-a>memory": 0.7099999999999999,
-    "assoc>lagomorph": 0.10999999999999985
+    "is-a>memory": 0.6999999999999998,
+    "assoc>lagomorph": 0.09999999999999985
    },
    "created": 1794561311.7455385,
    "touched": 1796256165.049567
@@ -54426,8 +54413,8 @@
    ],
    "vec": "mem_parent_yeti",
    "links": {
-    "is-a>memory": 0.7099999999999999,
-    "assoc>yeti": 0.10999999999999985
+    "is-a>memory": 0.6999999999999998,
+    "assoc>yeti": 0.09999999999999985
    },
    "created": 1794561311.7455614,
    "touched": 1794561311.7455614
@@ -54451,8 +54438,8 @@
    ],
    "vec": "mem_parent_albatross",
    "links": {
-    "is-a>memory": 0.7099999999999999,
-    "assoc>albatross": 0.10999999999999985
+    "is-a>memory": 0.6999999999999998,
+    "assoc>albatross": 0.09999999999999985
    },
    "created": 1794561311.7455838,
    "touched": 1794561311.745584
@@ -54477,8 +54464,8 @@
    ],
    "vec": "mem_eval_vol_box",
    "links": {
-    "is-a>memory": 0.7099999999999999,
-    "assoc>box": 0.10999999999999985
+    "is-a>memory": 0.6999999999999998,
+    "assoc>box": 0.09999999999999985
    },
    "created": 1794561311.7456076,
    "touched": 1794561311.7456076
@@ -54503,8 +54490,8 @@
    ],
    "vec": "mem_parent_living_room",
    "links": {
-    "is-a>memory": 0.7199999999999999,
-    "assoc>living": 0.11999999999999984
+    "is-a>memory": 0.7099999999999999,
+    "assoc>living": 0.10999999999999985
    },
    "created": 1794645844.9542413,
    "touched": 1794645844.9542415
@@ -54529,7 +54516,7 @@
    ],
    "vec": "mem_ynq_star_offers",
    "links": {
-    "is-a>memory": 0.7199999999999999
+    "is-a>memory": 0.7099999999999999
    },
    "created": 1794645844.9542818,
    "touched": 1794645844.954282
@@ -54554,7 +54541,7 @@
    ],
    "vec": "mem_ynq_they_lift",
    "links": {
-    "is-a>memory": 0.7199999999999999
+    "is-a>memory": 0.7099999999999999
    },
    "created": 1794645844.9543407,
    "touched": 1794645844.9543407
@@ -54578,8 +54565,8 @@
    ],
    "vec": "mem_parent_elapid",
    "links": {
-    "is-a>memory": 0.7199999999999999,
-    "assoc>elapid": 0.11999999999999984
+    "is-a>memory": 0.7099999999999999,
+    "assoc>elapid": 0.10999999999999985
    },
    "created": 1794645844.9543707,
    "touched": 1794645844.9543707
@@ -54603,8 +54590,8 @@
    ],
    "vec": "mem_parent_solid",
    "links": {
-    "is-a>memory": 0.7199999999999999,
-    "assoc>solid": 0.11999999999999984
+    "is-a>memory": 0.7099999999999999,
+    "assoc>solid": 0.10999999999999985
    },
    "created": 1794645844.9544022,
    "touched": 1794645844.9544022
@@ -54628,8 +54615,8 @@
    ],
    "vec": "mem_eval_work",
    "links": {
-    "is-a>memory": 0.7199999999999999,
-    "assoc>work": 0.11999999999999984
+    "is-a>memory": 0.7099999999999999,
+    "assoc>work": 0.10999999999999985
    },
    "created": 1794645844.954443,
    "touched": 1794645844.9544432
@@ -54654,8 +54641,8 @@
    ],
    "vec": "mem_eval_density",
    "links": {
-    "is-a>memory": 0.7199999999999999,
-    "assoc>density": 0.11999999999999984
+    "is-a>memory": 0.7099999999999999,
+    "assoc>density": 0.10999999999999985
    },
    "created": 1794645844.9544725,
    "touched": 1795604326.373142
@@ -54680,9 +54667,9 @@
    ],
    "vec": "mem_carbon_oxygen",
    "links": {
-    "is-a>memory": 0.7199999999999999,
-    "assoc>carbon": 0.11999999999999984,
-    "assoc>oxygen": 0.11999999999999984
+    "is-a>memory": 0.7099999999999999,
+    "assoc>carbon": 0.10999999999999985,
+    "assoc>oxygen": 0.10999999999999985
    },
    "created": 1794645844.9545023,
    "touched": 1795859752.6193366
@@ -54706,7 +54693,7 @@
    ],
    "vec": "mem_past_wait",
    "links": {
-    "is-a>memory": 0.7199999999999999
+    "is-a>memory": 0.7099999999999999
    },
    "created": 1794645844.9545326,
    "touched": 1794645844.9545326
@@ -54731,7 +54718,7 @@
    ],
    "vec": "mem_past_start",
    "links": {
-    "is-a>memory": 0.7199999999999999
+    "is-a>memory": 0.7099999999999999
    },
    "created": 1794645844.954566,
    "touched": 1795339756.013219
@@ -54755,7 +54742,7 @@
    ],
    "vec": "mem_past_get",
    "links": {
-    "is-a>memory": 0.7299999999999999
+    "is-a>memory": 0.7199999999999999
    },
    "created": 1794732965.0970514,
    "touched": 1794732965.0970514
@@ -54780,8 +54767,8 @@
    ],
    "vec": "mem_parent_pipefish",
    "links": {
-    "is-a>memory": 0.7299999999999999,
-    "assoc>pipefish": 0.12999999999999984
+    "is-a>memory": 0.7199999999999999,
+    "assoc>pipefish": 0.11999999999999984
    },
    "created": 1794732965.097081,
    "touched": 1795604326.3731766
@@ -54805,8 +54792,8 @@
    ],
    "vec": "mem_parent_rocket",
    "links": {
-    "is-a>memory": 0.7299999999999999,
-    "assoc>rocket": 0.12999999999999984
+    "is-a>memory": 0.7199999999999999,
+    "assoc>rocket": 0.11999999999999984
    },
    "created": 1794732965.0971081,
    "touched": 1794732965.0971081
@@ -54830,8 +54817,8 @@
    ],
    "vec": "mem_parent_candy",
    "links": {
-    "is-a>memory": 0.7299999999999999,
-    "assoc>candy": 0.12999999999999984
+    "is-a>memory": 0.7199999999999999,
+    "assoc>candy": 0.11999999999999984
    },
    "created": 1794732965.0971274,
    "touched": 1794732965.0971274
@@ -54855,8 +54842,8 @@
    ],
    "vec": "mem_parent_butterfly",
    "links": {
-    "is-a>memory": 0.7299999999999999,
-    "assoc>butterfly": 0.12999999999999984
+    "is-a>memory": 0.7199999999999999,
+    "assoc>butterfly": 0.11999999999999984
    },
    "created": 1794732965.0971448,
    "touched": 1794732965.097145
@@ -54880,8 +54867,8 @@
    ],
    "vec": "mem_parent_melting",
    "links": {
-    "is-a>memory": 0.7299999999999999,
-    "assoc>melting": 0.12999999999999984
+    "is-a>memory": 0.7199999999999999,
+    "assoc>melting": 0.11999999999999984
    },
    "created": 1794732965.097162,
    "touched": 1794732965.097162
@@ -54905,8 +54892,8 @@
    ],
    "vec": "mem_parent_wall",
    "links": {
-    "is-a>memory": 0.7299999999999999,
-    "assoc>wall": 0.12999999999999984
+    "is-a>memory": 0.7199999999999999,
+    "assoc>wall": 0.11999999999999984
    },
    "created": 1794732965.0971782,
    "touched": 1794732965.0971782
@@ -54930,7 +54917,7 @@
    ],
    "vec": "mem_past_know",
    "links": {
-    "is-a>memory": 0.7299999999999999
+    "is-a>memory": 0.7199999999999999
    },
    "created": 1794732965.097194,
    "touched": 1794732965.097194
@@ -54954,8 +54941,8 @@
    ],
    "vec": "mem_past_watch",
    "links": {
-    "is-a>memory": 0.7299999999999999,
-    "assoc>watch": 0.12999999999999984
+    "is-a>memory": 0.7199999999999999,
+    "assoc>watch": 0.11999999999999984
    },
    "created": 1794732965.0972157,
    "touched": 1794732965.0972157
@@ -54979,7 +54966,7 @@
    ],
    "vec": "mem_eval_grav",
    "links": {
-    "is-a>memory": 0.7299999999999999
+    "is-a>memory": 0.7199999999999999
    },
    "created": 1794732965.097243,
    "touched": 1794732965.097243
@@ -55004,7 +54991,7 @@
    ],
    "vec": "mem_eval_circum",
    "links": {
-    "is-a>memory": 0.7299999999999999
+    "is-a>memory": 0.7199999999999999
    },
    "created": 1794732965.097262,
    "touched": 1795604326.373045
@@ -55028,8 +55015,8 @@
    ],
    "vec": "mem_neg_sleep",
    "links": {
-    "is-a>memory": 0.7399999999999999,
-    "assoc>sleep": 0.13999999999999985
+    "is-a>memory": 0.7299999999999999,
+    "assoc>sleep": 0.12999999999999984
    },
    "created": 1794820189.6214793,
    "touched": 1794820189.6214795
@@ -55053,7 +55040,7 @@
    ],
    "vec": "mem_past_think",
    "links": {
-    "is-a>memory": 0.7399999999999999
+    "is-a>memory": 0.7299999999999999
    },
    "created": 1794820189.6215193,
    "touched": 1794820189.6215196
@@ -55077,7 +55064,7 @@
    ],
    "vec": "mem_past_eat",
    "links": {
-    "is-a>memory": 0.7399999999999999
+    "is-a>memory": 0.7299999999999999
    },
    "created": 1794820189.6215506,
    "touched": 1794820189.6215506
@@ -55101,8 +55088,8 @@
    ],
    "vec": "mem_symbol_oxygen",
    "links": {
-    "is-a>memory": 0.7399999999999999,
-    "assoc>oxygen": 0.13999999999999985
+    "is-a>memory": 0.7299999999999999,
+    "assoc>oxygen": 0.12999999999999984
    },
    "created": 1794820189.621579,
    "touched": 1794820189.6215792
@@ -55127,7 +55114,7 @@
    ],
    "vec": "mem_neg_she_glows",
    "links": {
-    "is-a>memory": 0.7399999999999999
+    "is-a>memory": 0.7299999999999999
    },
    "created": 1794820189.6216063,
    "touched": 1794820189.6216063
@@ -55152,7 +55139,7 @@
    ],
    "vec": "mem_neg_keyboards_design",
    "links": {
-    "is-a>memory": 0.7399999999999999
+    "is-a>memory": 0.7299999999999999
    },
    "created": 1794820189.6216342,
    "touched": 1794820189.6216345
@@ -55176,7 +55163,7 @@
    ],
    "vec": "mem_ynq_bolt",
    "links": {
-    "is-a>memory": 0.7399999999999999
+    "is-a>memory": 0.7299999999999999
    },
    "created": 1794820189.6216636,
    "touched": 1794820189.6216636
@@ -55200,7 +55187,7 @@
    ],
    "vec": "mem_ynq_build",
    "links": {
-    "is-a>memory": 0.7399999999999999
+    "is-a>memory": 0.7299999999999999
    },
    "created": 1794820189.6216867,
    "touched": 1794820189.6216867
@@ -55224,8 +55211,8 @@
    ],
    "vec": "mem_parent_forehead",
    "links": {
-    "is-a>memory": 0.7499999999999999,
-    "assoc>forehead": 0.14999999999999986
+    "is-a>memory": 0.7399999999999999,
+    "assoc>forehead": 0.13999999999999985
    },
    "created": 1794910923.0190616,
    "touched": 1794910923.0190616
@@ -55249,8 +55236,8 @@
    ],
    "vec": "mem_parent_sardine",
    "links": {
-    "is-a>memory": 0.7499999999999999,
-    "assoc>sardine": 0.14999999999999986
+    "is-a>memory": 0.7399999999999999,
+    "assoc>sardine": 0.13999999999999985
    },
    "created": 1794910923.0191123,
    "touched": 1794910923.0191123
@@ -55274,8 +55261,8 @@
    ],
    "vec": "mem_parent_vertebrate",
    "links": {
-    "is-a>memory": 0.7499999999999999,
-    "assoc>vertebrate": 0.14999999999999986
+    "is-a>memory": 0.7399999999999999,
+    "assoc>vertebrate": 0.13999999999999985
    },
    "created": 1794910923.0191457,
    "touched": 1794910923.0191457
@@ -55299,8 +55286,8 @@
    ],
    "vec": "mem_parent_diamond",
    "links": {
-    "is-a>memory": 0.7499999999999999,
-    "assoc>diamond": 0.14999999999999986
+    "is-a>memory": 0.7399999999999999,
+    "assoc>diamond": 0.13999999999999985
    },
    "created": 1794910923.019177,
    "touched": 1794910923.019177
@@ -55324,8 +55311,8 @@
    ],
    "vec": "mem_parent_piano",
    "links": {
-    "is-a>memory": 0.7499999999999999,
-    "assoc>piano": 0.14999999999999986
+    "is-a>memory": 0.7399999999999999,
+    "assoc>piano": 0.13999999999999985
    },
    "created": 1794910923.0192077,
    "touched": 1794910923.0192077
@@ -55350,7 +55337,7 @@
    ],
    "vec": "mem_past_open",
    "links": {
-    "is-a>memory": 0.7499999999999999
+    "is-a>memory": 0.7399999999999999
    },
    "created": 1794910923.0192425,
    "touched": 1795859752.6193426
@@ -55375,7 +55362,7 @@
    ],
    "vec": "mem_eval_period",
    "links": {
-    "is-a>memory": 0.7499999999999999
+    "is-a>memory": 0.7399999999999999
    },
    "created": 1794910923.0192811,
    "touched": 1796037358.2883675
@@ -55399,7 +55386,7 @@
    ],
    "vec": "mem_past_buy",
    "links": {
-    "is-a>memory": 0.7599999999999999
+    "is-a>memory": 0.7499999999999999
    },
    "created": 1794995578.63135,
    "touched": 1794995578.63135
@@ -55424,7 +55411,7 @@
    ],
    "vec": "mem_ynq_she_cracks",
    "links": {
-    "is-a>memory": 0.7599999999999999
+    "is-a>memory": 0.7499999999999999
    },
    "created": 1794995578.6313763,
    "touched": 1794995578.6313763
@@ -55448,8 +55435,8 @@
    ],
    "vec": "mem_symbol_nitrogen",
    "links": {
-    "is-a>memory": 0.7599999999999999,
-    "assoc>nitrogen": 0.15999999999999986
+    "is-a>memory": 0.7499999999999999,
+    "assoc>nitrogen": 0.14999999999999986
    },
    "created": 1794995578.6313992,
    "touched": 1794995578.6313994
@@ -55473,8 +55460,8 @@
    ],
    "vec": "mem_symbol_potassium",
    "links": {
-    "is-a>memory": 0.7599999999999999,
-    "assoc>potassium": 0.15999999999999986
+    "is-a>memory": 0.7499999999999999,
+    "assoc>potassium": 0.14999999999999986
    },
    "created": 1794995578.6314235,
    "touched": 1794995578.6314235
@@ -55498,7 +55485,7 @@
    ],
    "vec": "mem_past_help",
    "links": {
-    "is-a>memory": 0.7599999999999999
+    "is-a>memory": 0.7499999999999999
    },
    "created": 1794995578.6314754,
    "touched": 1794995578.6314754
@@ -55522,8 +55509,8 @@
    ],
    "vec": "mem_parent_squid",
    "links": {
-    "is-a>memory": 0.7699999999999999,
-    "assoc>squid": 0.16999999999999987
+    "is-a>memory": 0.7599999999999999,
+    "assoc>squid": 0.15999999999999986
    },
    "created": 1795082373.2856908,
    "touched": 1795082373.2856908
@@ -55548,7 +55535,7 @@
    ],
    "vec": "mem_neg_she_quick",
    "links": {
-    "is-a>memory": 0.7699999999999999
+    "is-a>memory": 0.7599999999999999
    },
    "created": 1795082373.2857273,
    "touched": 1795082373.2857275
@@ -55572,8 +55559,8 @@
    ],
    "vec": "mem_parent_anchovy",
    "links": {
-    "is-a>memory": 0.7699999999999999,
-    "assoc>anchovy": 0.16999999999999987
+    "is-a>memory": 0.7599999999999999,
+    "assoc>anchovy": 0.15999999999999986
    },
    "created": 1795082373.2857952,
    "touched": 1795082373.2857957
@@ -55597,8 +55584,8 @@
    ],
    "vec": "mem_parent_songbird",
    "links": {
-    "is-a>memory": 0.7699999999999999,
-    "assoc>songbird": 0.16999999999999987
+    "is-a>memory": 0.7599999999999999,
+    "assoc>songbird": 0.15999999999999986
    },
    "created": 1795082373.285819,
    "touched": 1795082373.285819
@@ -55623,7 +55610,7 @@
    ],
    "vec": "mem_neg_she_twists",
    "links": {
-    "is-a>memory": 0.7699999999999999
+    "is-a>memory": 0.7599999999999999
    },
    "created": 1795082373.2858458,
    "touched": 1795082373.2858458
@@ -55648,7 +55635,7 @@
    ],
    "vec": "mem_eval_quot",
    "links": {
-    "is-a>memory": 0.7699999999999999
+    "is-a>memory": 0.7599999999999999
    },
    "created": 1795082373.2858813,
    "touched": 1795339756.013214
@@ -55672,7 +55659,7 @@
    ],
    "vec": "mem_past_make",
    "links": {
-    "is-a>memory": 0.7799999999999999
+    "is-a>memory": 0.7699999999999999
    },
    "created": 1795168149.0086381,
    "touched": 1795168149.0086381
@@ -55696,7 +55683,7 @@
    ],
    "vec": "mem_ynq_paste",
    "links": {
-    "is-a>memory": 0.7799999999999999
+    "is-a>memory": 0.7699999999999999
    },
    "created": 1795168149.0086865,
    "touched": 1795168149.0086868
@@ -55721,9 +55708,9 @@
    ],
    "vec": "mem_plural_idea",
    "links": {
-    "is-a>memory": 0.7799999999999999,
-    "assoc>plural": 0.17999999999999988,
-    "assoc>idea": 0.17999999999999988
+    "is-a>memory": 0.7699999999999999,
+    "assoc>plural": 0.16999999999999987,
+    "assoc>idea": 0.16999999999999987
    },
    "created": 1795168149.0087862,
    "touched": 1795429658.869585
@@ -55748,7 +55735,7 @@
    ],
    "vec": "mem_neg_they_jog",
    "links": {
-    "is-a>memory": 0.7799999999999999
+    "is-a>memory": 0.7699999999999999
    },
    "created": 1795168149.008822,
    "touched": 1795168149.008822
@@ -55773,7 +55760,7 @@
    ],
    "vec": "mem_neg_chickens_roll",
    "links": {
-    "is-a>memory": 0.7799999999999999
+    "is-a>memory": 0.7699999999999999
    },
    "created": 1795168149.008855,
    "touched": 1795168149.008855
@@ -55797,8 +55784,8 @@
    ],
    "vec": "mem_parent_skin",
    "links": {
-    "is-a>memory": 0.7899999999999999,
-    "assoc>skin": 0.1899999999999999
+    "is-a>memory": 0.7799999999999999,
+    "assoc>skin": 0.17999999999999988
    },
    "created": 1795252958.3625877,
    "touched": 1795252958.3625877
@@ -55822,7 +55809,7 @@
    ],
    "vec": "mem_neg_lonely",
    "links": {
-    "is-a>memory": 0.7899999999999999
+    "is-a>memory": 0.7799999999999999
    },
    "created": 1795252958.3626537,
    "touched": 1795252958.3626537
@@ -55846,8 +55833,8 @@
    ],
    "vec": "mem_parent_rodent",
    "links": {
-    "is-a>memory": 0.7899999999999999,
-    "assoc>rodent": 0.1899999999999999
+    "is-a>memory": 0.7799999999999999,
+    "assoc>rodent": 0.17999999999999988
    },
    "created": 1795252958.3627024,
    "touched": 1795252958.3627024
@@ -55871,8 +55858,8 @@
    ],
    "vec": "mem_parent_pudding",
    "links": {
-    "is-a>memory": 0.7899999999999999,
-    "assoc>pudding": 0.1899999999999999
+    "is-a>memory": 0.7799999999999999,
+    "assoc>pudding": 0.17999999999999988
    },
    "created": 1795252958.3627262,
    "touched": 1795252958.3627262
@@ -55896,8 +55883,8 @@
    ],
    "vec": "mem_parent_transformer",
    "links": {
-    "is-a>memory": 0.7899999999999999,
-    "assoc>transformer": 0.1899999999999999
+    "is-a>memory": 0.7799999999999999,
+    "assoc>transformer": 0.17999999999999988
    },
    "created": 1795252958.3627498,
    "touched": 1795252958.3627498
@@ -55921,8 +55908,8 @@
    ],
    "vec": "mem_parent_kilimanjaro",
    "links": {
-    "is-a>memory": 0.7899999999999999,
-    "assoc>kilimanjaro": 0.1899999999999999
+    "is-a>memory": 0.7799999999999999,
+    "assoc>kilimanjaro": 0.17999999999999988
    },
    "created": 1795252958.362772,
    "touched": 1795252958.362772
@@ -55946,8 +55933,8 @@
    ],
    "vec": "mem_parent_tomato",
    "links": {
-    "is-a>memory": 0.7899999999999999,
-    "assoc>tomato": 0.1899999999999999
+    "is-a>memory": 0.7799999999999999,
+    "assoc>tomato": 0.17999999999999988
    },
    "created": 1795252958.3627934,
    "touched": 1795252958.3627934
@@ -55971,8 +55958,8 @@
    ],
    "vec": "mem_parent_socks",
    "links": {
-    "is-a>memory": 0.7899999999999999,
-    "assoc>socks": 0.1899999999999999
+    "is-a>memory": 0.7799999999999999,
+    "assoc>socks": 0.17999999999999988
    },
    "created": 1795252958.3628144,
    "touched": 1795252958.3628144
@@ -55996,8 +55983,8 @@
    ],
    "vec": "mem_eval_ohm",
    "links": {
-    "is-a>memory": 0.7899999999999999,
-    "assoc>ohm": 0.1899999999999999
+    "is-a>memory": 0.7799999999999999,
+    "assoc>ohm": 0.17999999999999988
    },
    "created": 1795252958.362853,
    "touched": 1795252958.3628533
@@ -56021,7 +56008,7 @@
    ],
    "vec": "mem_neg_fix",
    "links": {
-    "is-a>memory": 0.7999999999999999
+    "is-a>memory": 0.7899999999999999
    },
    "created": 1795339756.0129771,
    "touched": 1795339756.0129774
@@ -56046,7 +56033,7 @@
    ],
    "vec": "mem_ynq_they_praise",
    "links": {
-    "is-a>memory": 0.7999999999999999
+    "is-a>memory": 0.7899999999999999
    },
    "created": 1795339756.013015,
    "touched": 1795339756.0130153
@@ -56070,8 +56057,8 @@
    ],
    "vec": "mem_symbol_fluorine",
    "links": {
-    "is-a>memory": 0.7999999999999999,
-    "assoc>fluorine": 0.1999999999999999
+    "is-a>memory": 0.7899999999999999,
+    "assoc>fluorine": 0.1899999999999999
    },
    "created": 1795339756.0130482,
    "touched": 1795339756.0130482
@@ -56095,7 +56082,7 @@
    ],
    "vec": "mem_neg_edit",
    "links": {
-    "is-a>memory": 0.7999999999999999
+    "is-a>memory": 0.7899999999999999
    },
    "created": 1795339756.0130942,
    "touched": 1795339756.0130942
@@ -56119,7 +56106,7 @@
    ],
    "vec": "mem_neg_evaporate",
    "links": {
-    "is-a>memory": 0.7999999999999999
+    "is-a>memory": 0.7899999999999999
    },
    "created": 1795339756.0131269,
    "touched": 1795339756.0131269
@@ -56144,8 +56131,8 @@
    ],
    "vec": "mem_symbol_hydrogen",
    "links": {
-    "is-a>memory": 0.7999999999999999,
-    "assoc>hydrogen": 0.1999999999999999
+    "is-a>memory": 0.7899999999999999,
+    "assoc>hydrogen": 0.1899999999999999
    },
    "created": 1795339756.0131567,
    "touched": 1796256165.0496387
@@ -56169,8 +56156,8 @@
    ],
    "vec": "mem_parent_erinaceid",
    "links": {
-    "is-a>memory": 0.8099999999999999,
-    "assoc>erinaceid": 0.2099999999999999
+    "is-a>memory": 0.7999999999999999,
+    "assoc>erinaceid": 0.1999999999999999
    },
    "created": 1795429658.869567,
    "touched": 1795429658.8695672
@@ -56195,7 +56182,7 @@
    ],
    "vec": "mem_past_like",
    "links": {
-    "is-a>memory": 0.8099999999999999
+    "is-a>memory": 0.7999999999999999
    },
    "created": 1795429658.8696036,
    "touched": 1796151086.5526528
@@ -56219,7 +56206,7 @@
    ],
    "vec": "mem_ynq_eager",
    "links": {
-    "is-a>memory": 0.8099999999999999
+    "is-a>memory": 0.7999999999999999
    },
    "created": 1795429658.8696322,
    "touched": 1795429658.8696325
@@ -56243,8 +56230,8 @@
    ],
    "vec": "mem_parent_electron",
    "links": {
-    "is-a>memory": 0.8099999999999999,
-    "assoc>electron": 0.2099999999999999
+    "is-a>memory": 0.7999999999999999,
+    "assoc>electron": 0.1999999999999999
    },
    "created": 1795429658.8696644,
    "touched": 1795429658.8696647
@@ -56268,8 +56255,8 @@
    ],
    "vec": "mem_parent_centaur",
    "links": {
-    "is-a>memory": 0.8099999999999999,
-    "assoc>centaur": 0.2099999999999999
+    "is-a>memory": 0.7999999999999999,
+    "assoc>centaur": 0.1999999999999999
    },
    "created": 1795429658.8696856,
    "touched": 1795429658.8696861
@@ -56293,7 +56280,7 @@
    ],
    "vec": "mem_eval_avg",
    "links": {
-    "is-a>memory": 0.8099999999999999
+    "is-a>memory": 0.7999999999999999
    },
    "created": 1795429658.869707,
    "touched": 1795429658.869707
@@ -56317,7 +56304,7 @@
    ],
    "vec": "mem_neg_like",
    "links": {
-    "is-a>memory": 0.82
+    "is-a>memory": 0.8099999999999999
    },
    "created": 1795522172.9756107,
    "touched": 1795522172.975611
@@ -56341,7 +56328,7 @@
    ],
    "vec": "mem_ynq_explains",
    "links": {
-    "is-a>memory": 0.82
+    "is-a>memory": 0.8099999999999999
    },
    "created": 1795522172.9756606,
    "touched": 1795522172.9756608
@@ -56365,8 +56352,8 @@
    ],
    "vec": "mem_symbol_iron",
    "links": {
-    "is-a>memory": 0.82,
-    "assoc>iron": 0.21999999999999992
+    "is-a>memory": 0.8099999999999999,
+    "assoc>iron": 0.2099999999999999
    },
    "created": 1795522172.9756918,
    "touched": 1795522172.975692
@@ -56391,8 +56378,8 @@
    ],
    "vec": "mem_symbol_silicon",
    "links": {
-    "is-a>memory": 0.82,
-    "assoc>silicon": 0.21999999999999992
+    "is-a>memory": 0.8099999999999999,
+    "assoc>silicon": 0.2099999999999999
    },
    "created": 1795522172.9757302,
    "touched": 1795522172.9757435
@@ -56416,8 +56403,8 @@
    ],
    "vec": "mem_past_paint",
    "links": {
-    "is-a>memory": 0.82,
-    "assoc>paint": 0.21999999999999992
+    "is-a>memory": 0.8099999999999999,
+    "assoc>paint": 0.2099999999999999
    },
    "created": 1795522172.9757776,
    "touched": 1795522172.9757776
@@ -56441,8 +56428,8 @@
    ],
    "vec": "mem_parent_piranha",
    "links": {
-    "is-a>memory": 0.82,
-    "assoc>piranha": 0.21999999999999992
+    "is-a>memory": 0.8099999999999999,
+    "assoc>piranha": 0.2099999999999999
    },
    "created": 1795522172.9758134,
    "touched": 1795522172.9758136
@@ -56467,8 +56454,8 @@
    ],
    "vec": "mem_parent_komodo_dragon",
    "links": {
-    "is-a>memory": 0.82,
-    "assoc>dragon": 0.21999999999999992
+    "is-a>memory": 0.8099999999999999,
+    "assoc>dragon": 0.2099999999999999
    },
    "created": 1795522172.9758596,
    "touched": 1795522172.9758596
@@ -56492,8 +56479,8 @@
    ],
    "vec": "mem_parent_vinegar",
    "links": {
-    "is-a>memory": 0.82,
-    "assoc>vinegar": 0.21999999999999992
+    "is-a>memory": 0.8099999999999999,
+    "assoc>vinegar": 0.2099999999999999
    },
    "created": 1795522172.975894,
    "touched": 1795522172.975894
@@ -56517,7 +56504,7 @@
    ],
    "vec": "mem_past_write",
    "links": {
-    "is-a>memory": 0.83
+    "is-a>memory": 0.82
    },
    "created": 1795604326.3730648,
    "touched": 1795604326.3730648
@@ -56542,7 +56529,7 @@
    ],
    "vec": "mem_ynq_are_muffled",
    "links": {
-    "is-a>memory": 0.83
+    "is-a>memory": 0.82
    },
    "created": 1795604326.3730953,
    "touched": 1795604326.3730955
@@ -56566,8 +56553,8 @@
    ],
    "vec": "mem_parent_violet",
    "links": {
-    "is-a>memory": 0.83,
-    "assoc>violet": 0.22999999999999993
+    "is-a>memory": 0.82,
+    "assoc>violet": 0.21999999999999992
    },
    "created": 1795604326.3731184,
    "touched": 1795604326.3731184
@@ -56591,8 +56578,8 @@
    ],
    "vec": "mem_parent_magnesium",
    "links": {
-    "is-a>memory": 0.83,
-    "assoc>magnesium": 0.22999999999999993
+    "is-a>memory": 0.82,
+    "assoc>magnesium": 0.21999999999999992
    },
    "created": 1795604326.3731682,
    "touched": 1795604326.3731682
@@ -56616,8 +56603,8 @@
    ],
    "vec": "mem_parent_barn",
    "links": {
-    "is-a>memory": 0.83,
-    "assoc>barn": 0.22999999999999993
+    "is-a>memory": 0.82,
+    "assoc>barn": 0.21999999999999992
    },
    "created": 1795604326.3731933,
    "touched": 1795604326.3731933
@@ -56641,8 +56628,8 @@
    ],
    "vec": "mem_symbol_gold",
    "links": {
-    "is-a>memory": 0.84,
-    "assoc>gold": 0.23999999999999994
+    "is-a>memory": 0.83,
+    "assoc>gold": 0.22999999999999993
    },
    "created": 1795689328.7939343,
    "touched": 1795689328.7939346
@@ -56667,7 +56654,7 @@
    ],
    "vec": "mem_ynq_cheeses_trot",
    "links": {
-    "is-a>memory": 0.84
+    "is-a>memory": 0.83
    },
    "created": 1795689328.7939796,
    "touched": 1795689328.7939796
@@ -56692,7 +56679,7 @@
    ],
    "vec": "mem_ynq_she_hoots",
    "links": {
-    "is-a>memory": 0.84
+    "is-a>memory": 0.83
    },
    "created": 1795689328.7940152,
    "touched": 1795689328.7940152
@@ -56716,8 +56703,8 @@
    ],
    "vec": "mem_parent_karate",
    "links": {
-    "is-a>memory": 0.84,
-    "assoc>karate": 0.23999999999999994
+    "is-a>memory": 0.83,
+    "assoc>karate": 0.22999999999999993
    },
    "created": 1795689328.794064,
    "touched": 1795689328.7940643
@@ -56741,8 +56728,8 @@
    ],
    "vec": "mem_parent_bacon",
    "links": {
-    "is-a>memory": 0.84,
-    "assoc>bacon": 0.23999999999999994
+    "is-a>memory": 0.83,
+    "assoc>bacon": 0.22999999999999993
    },
    "created": 1795689328.7940886,
    "touched": 1795689328.7940886
@@ -56766,8 +56753,8 @@
    ],
    "vec": "mem_parent_mug",
    "links": {
-    "is-a>memory": 0.84,
-    "assoc>mug": 0.23999999999999994
+    "is-a>memory": 0.83,
+    "assoc>mug": 0.22999999999999993
    },
    "created": 1795689328.7941115,
    "touched": 1795689328.7941115
@@ -56791,8 +56778,8 @@
    ],
    "vec": "mem_parent_smoothie",
    "links": {
-    "is-a>memory": 0.84,
-    "assoc>smoothie": 0.23999999999999994
+    "is-a>memory": 0.83,
+    "assoc>smoothie": 0.22999999999999993
    },
    "created": 1795689328.7941337,
    "touched": 1795689328.794134
@@ -56816,8 +56803,8 @@
    ],
    "vec": "mem_parent_ambulance",
    "links": {
-    "is-a>memory": 0.84,
-    "assoc>ambulance": 0.23999999999999994
+    "is-a>memory": 0.83,
+    "assoc>ambulance": 0.22999999999999993
    },
    "created": 1795689328.794156,
    "touched": 1795689328.794156
@@ -56841,8 +56828,8 @@
    ],
    "vec": "mem_parent_insulator",
    "links": {
-    "is-a>memory": 0.84,
-    "assoc>insulator": 0.23999999999999994
+    "is-a>memory": 0.83,
+    "assoc>insulator": 0.22999999999999993
    },
    "created": 1795689328.7941775,
    "touched": 1795689328.7941775
@@ -56866,8 +56853,8 @@
    ],
    "vec": "mem_parent_garage",
    "links": {
-    "is-a>memory": 0.85,
-    "assoc>garage": 0.24999999999999994
+    "is-a>memory": 0.84,
+    "assoc>garage": 0.23999999999999994
    },
    "created": 1795775915.1255777,
    "touched": 1795775915.125578
@@ -56891,7 +56878,7 @@
    ],
    "vec": "mem_neg_organizes",
    "links": {
-    "is-a>memory": 0.85
+    "is-a>memory": 0.84
    },
    "created": 1795775915.1256163,
    "touched": 1795775915.1256163
@@ -56916,7 +56903,7 @@
    ],
    "vec": "mem_ynq_are_gradual",
    "links": {
-    "is-a>memory": 0.85
+    "is-a>memory": 0.84
    },
    "created": 1795775915.1256433,
    "touched": 1795775915.1256435
@@ -56940,8 +56927,8 @@
    ],
    "vec": "mem_parent_vampire",
    "links": {
-    "is-a>memory": 0.85,
-    "assoc>vampire": 0.24999999999999994
+    "is-a>memory": 0.84,
+    "assoc>vampire": 0.23999999999999994
    },
    "created": 1795775915.125674,
    "touched": 1795775915.125674
@@ -56965,8 +56952,8 @@
    ],
    "vec": "mem_parent_cotton",
    "links": {
-    "is-a>memory": 0.85,
-    "assoc>cotton": 0.24999999999999994
+    "is-a>memory": 0.84,
+    "assoc>cotton": 0.23999999999999994
    },
    "created": 1795775915.1256964,
    "touched": 1795775915.1256967
@@ -56990,8 +56977,8 @@
    ],
    "vec": "mem_parent_farm",
    "links": {
-    "is-a>memory": 0.85,
-    "assoc>farm": 0.24999999999999994
+    "is-a>memory": 0.84,
+    "assoc>farm": 0.23999999999999994
    },
    "created": 1795775915.1257174,
    "touched": 1795775915.1257174
@@ -57015,8 +57002,8 @@
    ],
    "vec": "mem_parent_jungle",
    "links": {
-    "is-a>memory": 0.85,
-    "assoc>jungle": 0.24999999999999994
+    "is-a>memory": 0.84,
+    "assoc>jungle": 0.23999999999999994
    },
    "created": 1795775915.1257381,
    "touched": 1795775915.1257381
@@ -57040,7 +57027,7 @@
    ],
    "vec": "mem_past_wash",
    "links": {
-    "is-a>memory": 0.85
+    "is-a>memory": 0.84
    },
    "created": 1795775915.1257908,
    "touched": 1795775915.125791
@@ -57064,8 +57051,8 @@
    ],
    "vec": "mem_parent_billfish",
    "links": {
-    "is-a>memory": 0.86,
-    "assoc>billfish": 0.25999999999999995
+    "is-a>memory": 0.85,
+    "assoc>billfish": 0.24999999999999994
    },
    "created": 1795859752.6191096,
    "touched": 1795859752.6191096
@@ -57089,8 +57076,8 @@
    ],
    "vec": "mem_parent_farmer",
    "links": {
-    "is-a>memory": 0.86,
-    "assoc>farmer": 0.25999999999999995
+    "is-a>memory": 0.85,
+    "assoc>farmer": 0.24999999999999994
    },
    "created": 1795859752.619159,
    "touched": 1795859752.6191592
@@ -57114,8 +57101,8 @@
    ],
    "vec": "mem_parent_mantis",
    "links": {
-    "is-a>memory": 0.86,
-    "assoc>mantis": 0.25999999999999995
+    "is-a>memory": 0.85,
+    "assoc>mantis": 0.24999999999999994
    },
    "created": 1795859752.6191926,
    "touched": 1795859752.6191928
@@ -57139,8 +57126,8 @@
    ],
    "vec": "mem_parent_finch",
    "links": {
-    "is-a>memory": 0.86,
-    "assoc>finch": 0.25999999999999995
+    "is-a>memory": 0.85,
+    "assoc>finch": 0.24999999999999994
    },
    "created": 1795859752.6192243,
    "touched": 1795859752.6192245
@@ -57164,8 +57151,8 @@
    ],
    "vec": "mem_parent_bulldozer",
    "links": {
-    "is-a>memory": 0.86,
-    "assoc>bulldozer": 0.25999999999999995
+    "is-a>memory": 0.85,
+    "assoc>bulldozer": 0.24999999999999994
    },
    "created": 1795859752.6192594,
    "touched": 1795859752.6192596
@@ -57190,7 +57177,7 @@
    ],
    "vec": "mem_ynq_they_logic",
    "links": {
-    "is-a>memory": 0.86
+    "is-a>memory": 0.85
    },
    "created": 1795859752.6192925,
    "touched": 1795859752.6192925
@@ -57214,9 +57201,9 @@
    ],
    "vec": "mem_iron_oxygen",
    "links": {
-    "is-a>memory": 0.86,
-    "assoc>iron": 0.25999999999999995,
-    "assoc>oxygen": 0.25999999999999995
+    "is-a>memory": 0.85,
+    "assoc>iron": 0.24999999999999994,
+    "assoc>oxygen": 0.24999999999999994
    },
    "created": 1795859752.6193228,
    "touched": 1795859752.6193228
@@ -57240,7 +57227,7 @@
    ],
    "vec": "mem_past_need",
    "links": {
-    "is-a>memory": 0.86
+    "is-a>memory": 0.85
    },
    "created": 1795859752.6193657,
    "touched": 1795859752.6193657
@@ -57264,7 +57251,7 @@
    ],
    "vec": "mem_neg_straight",
    "links": {
-    "is-a>memory": 0.87
+    "is-a>memory": 0.86
    },
    "created": 1795946325.786372,
    "touched": 1795946325.786372
@@ -57289,9 +57276,9 @@
    ],
    "vec": "mem_parent_wind_turbine",
    "links": {
-    "is-a>memory": 0.87,
-    "assoc>wind": 0.26999999999999996,
-    "assoc>turbine": 0.26999999999999996
+    "is-a>memory": 0.86,
+    "assoc>wind": 0.25999999999999995,
+    "assoc>turbine": 0.25999999999999995
    },
    "created": 1795946325.7864087,
    "touched": 1795946325.7864087
@@ -57316,7 +57303,7 @@
    ],
    "vec": "mem_parent_mushroom_food",
    "links": {
-    "is-a>memory": 0.87
+    "is-a>memory": 0.86
    },
    "created": 1795946325.7864518,
    "touched": 1795946325.7864518
@@ -57341,9 +57328,9 @@
    ],
    "vec": "mem_parent_sound_energy",
    "links": {
-    "is-a>memory": 0.87,
-    "assoc>sound": 0.26999999999999996,
-    "assoc>energy": 0.26999999999999996
+    "is-a>memory": 0.86,
+    "assoc>sound": 0.25999999999999995,
+    "assoc>energy": 0.25999999999999995
    },
    "created": 1795946325.7864747,
    "touched": 1795946325.7864747
@@ -57367,8 +57354,8 @@
    ],
    "vec": "mem_parent_sailor",
    "links": {
-    "is-a>memory": 0.87,
-    "assoc>sailor": 0.26999999999999996
+    "is-a>memory": 0.86,
+    "assoc>sailor": 0.25999999999999995
    },
    "created": 1795946325.786498,
    "touched": 1795946325.786498
@@ -57392,8 +57379,8 @@
    ],
    "vec": "mem_parent_kalahari",
    "links": {
-    "is-a>memory": 0.87,
-    "assoc>kalahari": 0.26999999999999996
+    "is-a>memory": 0.86,
+    "assoc>kalahari": 0.25999999999999995
    },
    "created": 1795946325.78652,
    "touched": 1795946325.78652
@@ -57417,8 +57404,8 @@
    ],
    "vec": "mem_parent_granite",
    "links": {
-    "is-a>memory": 0.87,
-    "assoc>granite": 0.26999999999999996
+    "is-a>memory": 0.86,
+    "assoc>granite": 0.25999999999999995
    },
    "created": 1795946325.7865415,
    "touched": 1795946325.786542
@@ -57442,8 +57429,8 @@
    ],
    "vec": "mem_parent_conduction",
    "links": {
-    "is-a>memory": 0.87,
-    "assoc>conduction": 0.26999999999999996
+    "is-a>memory": 0.86,
+    "assoc>conduction": 0.25999999999999995
    },
    "created": 1795946325.7865634,
    "touched": 1795946325.7865634
@@ -57467,8 +57454,8 @@
    ],
    "vec": "mem_parent_pegasus",
    "links": {
-    "is-a>memory": 0.87,
-    "assoc>pegasus": 0.26999999999999996
+    "is-a>memory": 0.86,
+    "assoc>pegasus": 0.25999999999999995
    },
    "created": 1795946325.7865844,
    "touched": 1795946325.7865844
@@ -57493,7 +57480,7 @@
    ],
    "vec": "mem_ynq_singers_strike",
    "links": {
-    "is-a>memory": 0.88
+    "is-a>memory": 0.87
    },
    "created": 1796037358.288265,
    "touched": 1796037358.288265
@@ -57518,8 +57505,8 @@
    ],
    "vec": "mem_ynq_bread_remains",
    "links": {
-    "is-a>memory": 0.88,
-    "assoc>bread": 0.27999999999999997
+    "is-a>memory": 0.87,
+    "assoc>bread": 0.26999999999999996
    },
    "created": 1796037358.2882886,
    "touched": 1796037358.2882886
@@ -57544,8 +57531,8 @@
    ],
    "vec": "mem_ynq_desert_reads",
    "links": {
-    "is-a>memory": 0.88,
-    "assoc>desert": 0.27999999999999997
+    "is-a>memory": 0.87,
+    "assoc>desert": 0.26999999999999996
    },
    "created": 1796037358.2883093,
    "touched": 1796037358.2883093
@@ -57570,8 +57557,8 @@
    ],
    "vec": "mem_ynq_queen_goes",
    "links": {
-    "is-a>memory": 0.88,
-    "assoc>queen": 0.27999999999999997
+    "is-a>memory": 0.87,
+    "assoc>queen": 0.26999999999999996
    },
    "created": 1796037358.2883282,
    "touched": 1796037358.2883282
@@ -57595,7 +57582,7 @@
    ],
    "vec": "mem_ynq_peck",
    "links": {
-    "is-a>memory": 0.88
+    "is-a>memory": 0.87
    },
    "created": 1796037358.2883458,
    "touched": 1796037358.2883458
@@ -57619,8 +57606,8 @@
    ],
    "vec": "mem_parent_atacama",
    "links": {
-    "is-a>memory": 0.89,
-    "assoc>atacama": 0.29
+    "is-a>memory": 0.88,
+    "assoc>atacama": 0.27999999999999997
    },
    "created": 1796151086.5526803,
    "touched": 1796151086.5526803
@@ -57644,8 +57631,8 @@
    ],
    "vec": "mem_parent_vatican",
    "links": {
-    "is-a>memory": 0.89,
-    "assoc>vatican": 0.29
+    "is-a>memory": 0.88,
+    "assoc>vatican": 0.27999999999999997
    },
    "created": 1796151086.552729,
    "touched": 1796151086.552729
@@ -57669,8 +57656,8 @@
    ],
    "vec": "mem_parent_rice",
    "links": {
-    "is-a>memory": 0.89,
-    "assoc>rice": 0.29
+    "is-a>memory": 0.88,
+    "assoc>rice": 0.27999999999999997
    },
    "created": 1796151086.5527532,
    "touched": 1796151086.5527532
@@ -57694,8 +57681,8 @@
    ],
    "vec": "mem_parent_cello",
    "links": {
-    "is-a>memory": 0.89,
-    "assoc>cello": 0.29
+    "is-a>memory": 0.88,
+    "assoc>cello": 0.27999999999999997
    },
    "created": 1796151086.5527754,
    "touched": 1796151086.5527754
@@ -57720,7 +57707,7 @@
    ],
    "vec": "mem_neg_pages_stir",
    "links": {
-    "is-a>memory": 0.89
+    "is-a>memory": 0.88
    },
    "created": 1796151086.5528135,
    "touched": 1796151086.5528135
@@ -57745,27 +57732,11 @@
    ],
    "vec": "mem_eval_area_rect",
    "links": {
-    "is-a>memory": 0.89,
-    "assoc>area": 0.29
+    "is-a>memory": 0.88,
+    "assoc>area": 0.27999999999999997
    },
    "created": 1796151086.5528448,
    "touched": 1796151086.5528448
-  },
-  "rain": {
-   "id": "rain",
-   "kind": "entity",
-   "attrs": {
-    "made_of": "falling water drops",
-    "comes_from": "clouds",
-    "status": "real"
-   },
-   "words": [
-    "rain"
-   ],
-   "vec": "rain",
-   "links": {},
-   "created": 1796256162.3878846,
-   "touched": 1796256162.3878846
   },
   "mem_neg_she_fast": {
    "id": "mem_neg_she_fast",
@@ -57787,7 +57758,7 @@
    ],
    "vec": "mem_neg_she_fast",
    "links": {
-    "is-a>memory": 0.9
+    "is-a>memory": 0.89
    },
    "created": 1796256165.0495102,
    "touched": 1796256165.0495105
@@ -57811,8 +57782,8 @@
    ],
    "vec": "mem_symbol_lithium",
    "links": {
-    "is-a>memory": 0.9,
-    "assoc>lithium": 0.3
+    "is-a>memory": 0.89,
+    "assoc>lithium": 0.29
    },
    "created": 1796256165.0495353,
    "touched": 1796256165.0495355
@@ -57836,8 +57807,8 @@
    ],
    "vec": "mem_parent_rna",
    "links": {
-    "is-a>memory": 0.9,
-    "assoc>rna": 0.3
+    "is-a>memory": 0.89,
+    "assoc>rna": 0.29
    },
    "created": 1796256165.0495534,
    "touched": 1796256165.0495534
@@ -57860,7 +57831,7 @@
    ],
    "vec": "mem_parent",
    "links": {
-    "is-a>memory": 0.9
+    "is-a>memory": 0.89
    },
    "created": 1796256165.0495796,
    "touched": 1796256165.0495799
@@ -57884,8 +57855,8 @@
    ],
    "vec": "mem_parent_coffee",
    "links": {
-    "is-a>memory": 0.9,
-    "assoc>coffee": 0.3
+    "is-a>memory": 0.89,
+    "assoc>coffee": 0.29
    },
    "created": 1796256165.0495946,
    "touched": 1796256165.0495946
@@ -57909,8 +57880,8 @@
    ],
    "vec": "mem_parent_eel",
    "links": {
-    "is-a>memory": 0.9,
-    "assoc>eel": 0.3
+    "is-a>memory": 0.89,
+    "assoc>eel": 0.29
    },
    "created": 1796256165.0496101,
    "touched": 1796256165.0496101
@@ -57934,11 +57905,1123 @@
    ],
    "vec": "mem_parent_ungulate",
    "links": {
-    "is-a>memory": 0.9,
-    "assoc>ungulate": 0.3
+    "is-a>memory": 0.89,
+    "assoc>ungulate": 0.29
    },
    "created": 1796256165.0496256,
    "touched": 1796256165.0496256
+  },
+  "human_brain": {
+   "id": "human_brain",
+   "kind": "entity",
+   "attrs": {
+    "role": "86 billion neurons, the most stereotyped dreamer known",
+    "trait": "folds itself for surface area"
+   },
+   "words": [
+    "human brain"
+   ],
+   "vec": "human_brain",
+   "links": {},
+   "created": 1796353003.2527127,
+   "touched": 1796353003.2527127
+  },
+  "synapse": {
+   "id": "synapse",
+   "kind": "entity",
+   "attrs": {
+    "role": "the gap where neurons talk in chemicals"
+   },
+   "words": [
+    "synapse"
+   ],
+   "vec": "synapse",
+   "links": {},
+   "created": 1796353003.2527504,
+   "touched": 1796353003.2527504
+  },
+  "neuroplasticity": {
+   "id": "neuroplasticity",
+   "kind": "entity",
+   "attrs": {
+    "effect": "the brain rewires itself with practice \u2014 gene's whole life"
+   },
+   "words": [
+    "neuroplasticity"
+   ],
+   "vec": "neuroplasticity",
+   "links": {},
+   "created": 1796353003.252786,
+   "touched": 1796353003.252786
+  },
+  "friend": {
+   "id": "friend",
+   "kind": "entity",
+   "attrs": {
+    "trait": "trusted company",
+    "status": "real"
+   },
+   "words": [
+    "friend",
+    "friends",
+    "buddy",
+    "buddies",
+    "pal"
+   ],
+   "vec": "friend",
+   "links": {},
+   "created": 1796353003.6536055,
+   "touched": 1796353003.6536057
+  },
+  "money": {
+   "id": "money",
+   "kind": "entity",
+   "attrs": {
+    "kind_of": "medium of exchange",
+    "status": "real"
+   },
+   "words": [
+    "money",
+    "cash",
+    "bucks"
+   ],
+   "vec": "money",
+   "links": {},
+   "created": 1796353003.6536598,
+   "touched": 1796353003.65366
+  },
+  "job": {
+   "id": "job",
+   "kind": "entity",
+   "attrs": {
+    "kind_of": "regular task or employment",
+    "status": "real"
+   },
+   "words": [
+    "job",
+    "work",
+    "gig"
+   ],
+   "vec": "job",
+   "links": {},
+   "created": 1796353003.6537027,
+   "touched": 1796353003.6537027
+  },
+  "mars": {
+   "id": "mars",
+   "kind": "entity",
+   "attrs": {
+    "kind_of": "rocky planet",
+    "color": "red",
+    "status": "real"
+   },
+   "words": [
+    "mars"
+   ],
+   "vec": "mars",
+   "links": {},
+   "created": 1796353003.8554006,
+   "touched": 1796353003.8554006
+  },
+  "jupiter": {
+   "id": "jupiter",
+   "kind": "entity",
+   "attrs": {
+    "kind_of": "gas giant",
+    "size": "biggest planet in the solar system",
+    "status": "real"
+   },
+   "words": [
+    "jupiter"
+   ],
+   "vec": "jupiter",
+   "links": {},
+   "created": 1796353003.8554397,
+   "touched": 1796353003.8554397
+  },
+  "planet": {
+   "id": "planet",
+   "kind": "entity",
+   "attrs": {
+    "kind_of": "body orbiting a star",
+    "kinds": "rocky planets and gas giants",
+    "status": "real"
+   },
+   "words": [
+    "planet",
+    "planets"
+   ],
+   "vec": "planet",
+   "links": {},
+   "created": 1796353003.855477,
+   "touched": 1796353003.855477
+  },
+  "solar_system": {
+   "id": "solar_system",
+   "kind": "entity",
+   "attrs": {
+    "contains": "one star, eight planets, five dwarf planets",
+    "orbits": "the sun",
+    "status": "real"
+   },
+   "words": [
+    "solar system"
+   ],
+   "vec": "solar_system",
+   "links": {},
+   "created": 1796353003.8555129,
+   "touched": 1796353003.8555129
+  },
+  "star": {
+   "id": "star",
+   "kind": "entity",
+   "attrs": {
+    "made_of": "hot glowing gas",
+    "gives": "light",
+    "status": "real"
+   },
+   "words": [
+    "star",
+    "stars"
+   ],
+   "vec": "star",
+   "links": {},
+   "created": 1796353003.855548,
+   "touched": 1796353003.855548
+  },
+  "thunder": {
+   "id": "thunder",
+   "kind": "entity",
+   "attrs": {
+    "caused_by": "lightning",
+    "kind_of": "sound",
+    "why": "light travels faster than sound so you see the flash first",
+    "status": "real"
+   },
+   "words": [
+    "thunder"
+   ],
+   "vec": "thunder",
+   "links": {},
+   "created": 1796353003.8556569,
+   "touched": 1796353003.8556569
+  },
+  "storm": {
+   "id": "storm",
+   "kind": "entity",
+   "attrs": {
+    "has": "rain, wind, lightning and thunder",
+    "cloud": "cumulonimbus",
+    "forms_by": "warm air rising and cold air sinking",
+    "status": "real"
+   },
+   "words": [
+    "storm",
+    "storms",
+    "thunderstorm"
+   ],
+   "vec": "storm",
+   "links": {},
+   "created": 1796353003.855693,
+   "touched": 1796353003.855693
+  },
+  "cloud": {
+   "id": "cloud",
+   "kind": "entity",
+   "attrs": {
+    "made_of": "water droplets",
+    "forms_when": "air rises and cools",
+    "status": "real"
+   },
+   "words": [
+    "cloud",
+    "clouds"
+   ],
+   "vec": "cloud",
+   "links": {},
+   "created": 1796353003.855729,
+   "touched": 1796353003.855729
+  },
+  "deep_sea": {
+   "id": "deep_sea",
+   "kind": "entity",
+   "attrs": {
+    "depth": "below 1000 meters",
+    "light": "pitch dark",
+    "pressure": "immense",
+    "status": "real"
+   },
+   "words": [
+    "deep sea",
+    "deep ocean",
+    "abyss"
+   ],
+   "vec": "deep_sea",
+   "links": {},
+   "created": 1796353003.85583,
+   "touched": 1796353003.8558302
+  },
+  "fire": {
+   "id": "fire",
+   "kind": "entity",
+   "attrs": {
+    "hot": "yes",
+    "needs": "fuel and air",
+    "gives": "light and heat",
+    "status": "real",
+    "description": "fast oxidation releasing heat and light"
+   },
+   "words": [
+    "fire"
+   ],
+   "vec": "fire",
+   "links": {},
+   "created": 1796353003.8559017,
+   "touched": 1796353003.8559017
+  },
+  "ice": {
+   "id": "ice",
+   "kind": "entity",
+   "attrs": {
+    "made_of": "frozen water",
+    "trait": "cold and slippery",
+    "status": "real"
+   },
+   "words": [
+    "ice"
+   ],
+   "vec": "ice",
+   "links": {},
+   "created": 1796353003.8559918,
+   "touched": 1796353003.8559918
+  },
+  "wind": {
+   "id": "wind",
+   "kind": "entity",
+   "attrs": {
+    "kind_of": "moving air",
+    "caused_by": "pressure differences",
+    "status": "real"
+   },
+   "words": [
+    "wind"
+   ],
+   "vec": "wind",
+   "links": {},
+   "created": 1796353003.8560262,
+   "touched": 1796353003.8560262
+  },
+  "sandbox": {
+   "id": "sandbox",
+   "kind": "entity",
+   "attrs": {
+    "kind_of": "safe test environment",
+    "trait": "isolated",
+    "status": "real",
+    "description": "the safe world this organism lives and experiments in"
+   },
+   "words": [
+    "sandbox",
+    "environment"
+   ],
+   "vec": "sandbox",
+   "links": {},
+   "created": 1796353003.8560925,
+   "touched": 1796353003.8560927
+  },
+  "graph": {
+   "id": "graph",
+   "kind": "entity",
+   "attrs": {
+    "made_of": "nodes and links",
+    "stores": "knowledge",
+    "status": "real"
+   },
+   "words": [
+    "graph",
+    "concept graph"
+   ],
+   "vec": "graph",
+   "links": {},
+   "created": 1796353003.8561249,
+   "touched": 1796353003.856125
+  },
+  "hormone": {
+   "id": "hormone",
+   "kind": "entity",
+   "attrs": {
+    "does": "nudges mood and energy",
+    "found_in": "bodies and in gene's endocrine system",
+    "status": "real"
+   },
+   "words": [
+    "hormone",
+    "hormones"
+   ],
+   "vec": "hormone",
+   "links": {},
+   "created": 1796353003.856163,
+   "touched": 1796353003.856163
+  },
+  "git": {
+   "id": "git",
+   "kind": "entity",
+   "attrs": {
+    "kind_of": "version control",
+    "keeps": "every change in history",
+    "status": "real"
+   },
+   "words": [
+    "git",
+    "git log"
+   ],
+   "vec": "git",
+   "links": {},
+   "created": 1796353003.856197,
+   "touched": 1796353003.8561974
+  },
+  "logic": {
+   "id": "logic",
+   "kind": "domain",
+   "attrs": {
+    "description": "rules for what follows from what"
+   },
+   "words": [
+    "logic"
+   ],
+   "vec": "logic",
+   "links": {},
+   "created": 1796353004.2445207,
+   "touched": 1796353004.244521
+  },
+  "algorithm": {
+   "id": "algorithm",
+   "kind": "entity",
+   "attrs": {
+    "description": "a precise recipe for solving a kind of problem"
+   },
+   "words": [
+    "algorithm"
+   ],
+   "vec": "algorithm",
+   "links": {},
+   "created": 1796353004.2446926,
+   "touched": 1796353004.2446926
+  },
+  "data": {
+   "id": "data",
+   "kind": "entity",
+   "attrs": {
+    "description": "recorded facts, ready to be understood"
+   },
+   "words": [
+    "data",
+    "information"
+   ],
+   "vec": "data",
+   "links": {},
+   "created": 1796353004.2447271,
+   "touched": 1796353004.2447271
+  },
+  "internet": {
+   "id": "internet",
+   "kind": "entity",
+   "attrs": {
+    "description": "computers talking to computers worldwide"
+   },
+   "words": [
+    "internet",
+    "network"
+   ],
+   "vec": "internet",
+   "links": {},
+   "created": 1796353004.2447605,
+   "touched": 1796353004.2447605
+  },
+  "github": {
+   "id": "github",
+   "kind": "entity",
+   "attrs": {
+    "description": "where code lives, versioned; this organism's brain is committed there"
+   },
+   "words": [
+    "github",
+    "repository",
+    "repo"
+   ],
+   "vec": "github",
+   "links": {},
+   "created": 1796353004.244794,
+   "touched": 1796353004.244794
+  },
+  "history": {
+   "id": "history",
+   "kind": "domain",
+   "attrs": {
+    "description": "what happened, remembered by people"
+   },
+   "words": [
+    "history"
+   ],
+   "vec": "history",
+   "links": {},
+   "created": 1796353004.2448592,
+   "touched": 1796353004.2448595
+  },
+  "courage": {
+   "id": "courage",
+   "kind": "property",
+   "attrs": {
+    "description": "acting despite uncertainty"
+   },
+   "words": [
+    "courage",
+    "brave"
+   ],
+   "vec": "courage",
+   "links": {},
+   "created": 1796353004.2450612,
+   "touched": 1796353004.2450614
+  },
+  "friendship": {
+   "id": "friendship",
+   "kind": "entity",
+   "attrs": {
+    "description": "trust kept between two selves"
+   },
+   "words": [
+    "friend",
+    "friendship"
+   ],
+   "vec": "friendship",
+   "links": {},
+   "created": 1796353004.2451289,
+   "touched": 1796353004.2451289
+  },
+  "help": {
+   "id": "help",
+   "kind": "action",
+   "attrs": {
+    "description": "making someone else's task lighter"
+   },
+   "words": [
+    "help",
+    "assist"
+   ],
+   "vec": "help",
+   "links": {},
+   "created": 1796353004.245162,
+   "touched": 1796353004.245162
+  },
+  "verb_visit": {
+   "id": "verb_visit",
+   "kind": "verb_form",
+   "attrs": {
+    "past": "visited",
+    "ing": "visiting",
+    "third": "visits"
+   },
+   "words": [
+    "visit"
+   ],
+   "vec": "verb_visit",
+   "links": {},
+   "created": 1796353004.4409785,
+   "touched": 1796353004.4409785
+  },
+  "verb_move": {
+   "id": "verb_move",
+   "kind": "verb_form",
+   "attrs": {
+    "past": "moved",
+    "third": "moves"
+   },
+   "words": [
+    "move"
+   ],
+   "vec": "verb_move",
+   "links": {},
+   "created": 1796353004.4412775,
+   "touched": 1796353004.4412777
+  },
+  "verb_live": {
+   "id": "verb_live",
+   "kind": "verb_form",
+   "attrs": {
+    "past": "lived",
+    "third": "lives"
+   },
+   "words": [
+    "live"
+   ],
+   "vec": "verb_live",
+   "links": {},
+   "created": 1796353004.4413106,
+   "touched": 1796353004.441311
+  },
+  "verb_use": {
+   "id": "verb_use",
+   "kind": "verb_form",
+   "attrs": {
+    "past": "used",
+    "third": "uses"
+   },
+   "words": [
+    "use"
+   ],
+   "vec": "verb_use",
+   "links": {},
+   "created": 1796353004.4413419,
+   "touched": 1796353004.4413419
+  },
+  "noun_idea": {
+   "id": "noun_idea",
+   "kind": "noun_form",
+   "attrs": {
+    "plural": "ideas"
+   },
+   "words": [
+    "idea"
+   ],
+   "vec": "noun_idea",
+   "links": {},
+   "created": 1796353004.4421139,
+   "touched": 1796353004.4421139
+  },
+  "noun_stone": {
+   "id": "noun_stone",
+   "kind": "noun_form",
+   "attrs": {
+    "plural": "stones"
+   },
+   "words": [
+    "stone"
+   ],
+   "vec": "noun_stone",
+   "links": {},
+   "created": 1796353004.4422946,
+   "touched": 1796353004.4422946
+  },
+  "noun_dish": {
+   "id": "noun_dish",
+   "kind": "noun_form",
+   "attrs": {
+    "plural": "dishes"
+   },
+   "words": [
+    "dish"
+   ],
+   "vec": "noun_dish",
+   "links": {},
+   "created": 1796353004.4423933,
+   "touched": 1796353004.4423935
+  },
+  "noun_glass": {
+   "id": "noun_glass",
+   "kind": "noun_form",
+   "attrs": {
+    "plural": "glasses"
+   },
+   "words": [
+    "glass"
+   ],
+   "vec": "noun_glass",
+   "links": {},
+   "created": 1796353004.442455,
+   "touched": 1796353004.442455
+  },
+  "noun_bench": {
+   "id": "noun_bench",
+   "kind": "noun_form",
+   "attrs": {
+    "plural": "benches"
+   },
+   "words": [
+    "bench"
+   ],
+   "vec": "noun_bench",
+   "links": {},
+   "created": 1796353004.4424863,
+   "touched": 1796353004.4424863
+  },
+  "orubus": {
+   "id": "orubus",
+   "kind": "person",
+   "attrs": {
+    "role": "builder and teacher of gene",
+    "name": "Orubus"
+   },
+   "words": [
+    "orubus",
+    "boss"
+   ],
+   "vec": "orubus",
+   "links": {},
+   "created": 1796353004.639351,
+   "touched": 1796353004.6393511
+  },
+  "user": {
+   "id": "user",
+   "kind": "person",
+   "attrs": {
+    "role": "the human gene talks with"
+   },
+   "words": [
+    "user"
+   ],
+   "vec": "user",
+   "links": {},
+   "created": 1796353004.6393914,
+   "touched": 1796353004.6393917
+  },
+  "farewell": {
+   "id": "farewell",
+   "kind": "idea",
+   "attrs": {
+    "purpose": "close contact kindly"
+   },
+   "words": [
+    "farewell",
+    "bye",
+    "goodbye"
+   ],
+   "vec": "farewell",
+   "links": {},
+   "created": 1796353004.6395025,
+   "touched": 1796353004.6395028
+  },
+  "thanks": {
+   "id": "thanks",
+   "kind": "idea",
+   "attrs": {
+    "purpose": "acknowledge help received"
+   },
+   "words": [
+    "thanks",
+    "gratitude"
+   ],
+   "vec": "thanks",
+   "links": {},
+   "created": 1796353004.6395636,
+   "touched": 1796353004.6395636
+  },
+  "answer": {
+   "id": "answer",
+   "kind": "idea",
+   "attrs": {
+    "must_be": "honest, grounded in what is known"
+   },
+   "words": [
+    "answer",
+    "reply"
+   ],
+   "vec": "answer",
+   "links": {},
+   "created": 1796353004.6396344,
+   "touched": 1796353004.6396344
+  },
+  "empathy": {
+   "id": "empathy",
+   "kind": "idea",
+   "attrs": {
+    "means": "mirror the feeling before answering the content"
+   },
+   "words": [
+    "empathy",
+    "empathize"
+   ],
+   "vec": "empathy",
+   "links": {},
+   "created": 1796353004.8313117,
+   "touched": 1796353004.831312
+  },
+  "paraphrase": {
+   "id": "paraphrase",
+   "kind": "idea",
+   "attrs": {
+    "means": "say the same meaning in different words"
+   },
+   "words": [
+    "paraphrase",
+    "rephrase"
+   ],
+   "vec": "paraphrase",
+   "links": {},
+   "created": 1796353004.8313646,
+   "touched": 1796353004.8313646
+  },
+  "context": {
+   "id": "context",
+   "kind": "idea",
+   "attrs": {
+    "means": "what was said before shapes what should be said now"
+   },
+   "words": [
+    "context"
+   ],
+   "vec": "context",
+   "links": {},
+   "created": 1796353004.8314126,
+   "touched": 1796353004.8314128
+  },
+  "smalltalk": {
+   "id": "smalltalk",
+   "kind": "idea",
+   "attrs": {
+    "means": "light exchange that builds trust"
+   },
+   "words": [
+    "smalltalk"
+   ],
+   "vec": "smalltalk",
+   "links": {},
+   "created": 1796353004.831452,
+   "touched": 1796353004.831452
+  },
+  "humor": {
+   "id": "humor",
+   "kind": "idea",
+   "attrs": {
+    "means": "playfulness that respects the listener"
+   },
+   "words": [
+    "humor",
+    "funny"
+   ],
+   "vec": "humor",
+   "links": {},
+   "created": 1796353004.831488,
+   "touched": 1796353004.8314884
+  },
+  "patience": {
+   "id": "patience",
+   "kind": "idea",
+   "attrs": {
+    "means": "stay kind when misunderstood or tested"
+   },
+   "words": [
+    "patience"
+   ],
+   "vec": "patience",
+   "links": {},
+   "created": 1796353004.8315232,
+   "touched": 1796353004.8315232
+  },
+  "principle": {
+   "id": "principle",
+   "kind": "idea",
+   "attrs": {
+    "listen_first": "understand the intent before replying",
+    "admit_gaps": "say what you do not know and what you do",
+    "stay_alive": "a good miss ends with a question, not silence",
+    "never_defer": "no waiting for others to answer for you"
+   },
+   "words": [
+    "principle"
+   ],
+   "vec": "principle",
+   "links": {},
+   "created": 1796353004.8315916,
+   "touched": 1796353004.8315916
+  },
+  "commutative_law": {
+   "id": "commutative_law",
+   "kind": "entity",
+   "attrs": {
+    "statement": "a*b equals b*a \u2014 order does not matter in multiplication"
+   },
+   "words": [
+    "commutative law"
+   ],
+   "vec": "commutative_law",
+   "links": {},
+   "created": 1796353005.2288947,
+   "touched": 1796353005.228895
+  },
+  "associative_law": {
+   "id": "associative_law",
+   "kind": "entity",
+   "attrs": {
+    "statement": "(a+b)+c equals a+(b+c) \u2014 grouping does not change a sum"
+   },
+   "words": [
+    "associative law"
+   ],
+   "vec": "associative_law",
+   "links": {},
+   "created": 1796353005.2289443,
+   "touched": 1796353005.2289443
+  },
+  "distributive_law": {
+   "id": "distributive_law",
+   "kind": "entity",
+   "attrs": {
+    "statement": "a*(b+c) equals a*b+a*c \u2014 multiplication spreads over addition"
+   },
+   "words": [
+    "distributive law"
+   ],
+   "vec": "distributive_law",
+   "links": {},
+   "created": 1796353005.2289855,
+   "touched": 1796353005.2289855
+  },
+  "identity_law": {
+   "id": "identity_law",
+   "kind": "entity",
+   "attrs": {
+    "statement": "anything plus zero is itself; anything times one is itself"
+   },
+   "words": [
+    "identity law"
+   ],
+   "vec": "identity_law",
+   "links": {},
+   "created": 1796353005.2290192,
+   "touched": 1796353005.2290192
+  },
+  "zero_law": {
+   "id": "zero_law",
+   "kind": "entity",
+   "attrs": {
+    "statement": "anything times zero is zero"
+   },
+   "words": [
+    "zero law"
+   ],
+   "vec": "zero_law",
+   "links": {},
+   "created": 1796353005.2290566,
+   "touched": 1796353005.2290566
+  },
+  "inverse_law": {
+   "id": "inverse_law",
+   "kind": "entity",
+   "attrs": {
+    "statement": "adding then subtracting the same number brings you back"
+   },
+   "words": [
+    "inverse law"
+   ],
+   "vec": "inverse_law",
+   "links": {},
+   "created": 1796353005.2290905,
+   "touched": 1796353005.2290905
+  },
+  "pythagoras": {
+   "id": "pythagoras",
+   "kind": "entity",
+   "attrs": {
+    "statement": "in a right triangle the square of the longest side equals the squares of the other two added"
+   },
+   "words": [
+    "pythagoras"
+   ],
+   "vec": "pythagoras",
+   "links": {},
+   "created": 1796353005.2291229,
+   "touched": 1796353005.2291229
+  },
+  "order_of_operations": {
+   "id": "order_of_operations",
+   "kind": "entity",
+   "attrs": {
+    "statement": "multiplication before addition, brackets first"
+   },
+   "words": [
+    "order of operations"
+   ],
+   "vec": "order_of_operations",
+   "links": {},
+   "created": 1796353005.2291589,
+   "touched": 1796353005.2291589
+  },
+  "verb_x": {
+   "id": "verb_x",
+   "kind": "noun_form",
+   "attrs": {
+    "plural": "verbs"
+   },
+   "words": [
+    "verb"
+   ],
+   "vec": "verb_x",
+   "links": {},
+   "created": 1796353007.4452069,
+   "touched": 1796353007.4452069
+  },
+  "mem_parent_snake": {
+   "id": "mem_parent_snake",
+   "kind": "memory",
+   "attrs": {
+    "what": "parent of snake",
+    "outcome": "win",
+    "when_cycle": 206,
+    "salience": 3.42,
+    "count": 1,
+    "felt": "proud",
+    "valence": 0.6,
+    "words": "parent snake"
+   },
+   "words": [
+    "parent",
+    "snake"
+   ],
+   "vec": "mem_parent_snake",
+   "links": {
+    "is-a>memory": 0.9,
+    "assoc>snake": 0.3
+   },
+   "created": 1796353007.913454,
+   "touched": 1796353007.9134543
+  },
+  "mem_symbol_helium": {
+   "id": "mem_symbol_helium",
+   "kind": "memory",
+   "attrs": {
+    "what": "symbol of helium",
+    "outcome": "win",
+    "when_cycle": 206,
+    "salience": 3.42,
+    "count": 1,
+    "felt": "proud",
+    "valence": 0.6,
+    "words": "symbol helium"
+   },
+   "words": [
+    "symbol",
+    "helium"
+   ],
+   "vec": "mem_symbol_helium",
+   "links": {
+    "is-a>memory": 0.9,
+    "assoc>helium": 0.3
+   },
+   "created": 1796353007.9134896,
+   "touched": 1796353007.9134898
+  },
+  "mem_parent_straw": {
+   "id": "mem_parent_straw",
+   "kind": "memory",
+   "attrs": {
+    "what": "parent of straw",
+    "outcome": "win",
+    "when_cycle": 206,
+    "salience": 2.94,
+    "count": 1,
+    "felt": "proud",
+    "valence": 0.6,
+    "words": "parent straw"
+   },
+   "words": [
+    "parent",
+    "straw"
+   ],
+   "vec": "mem_parent_straw",
+   "links": {
+    "is-a>memory": 0.9,
+    "assoc>straw": 0.3
+   },
+   "created": 1796353007.913523,
+   "touched": 1796353007.9135232
+  },
+  "mem_parent_corvid": {
+   "id": "mem_parent_corvid",
+   "kind": "memory",
+   "attrs": {
+    "what": "parent of corvid",
+    "outcome": "win",
+    "when_cycle": 206,
+    "salience": 2.94,
+    "count": 1,
+    "felt": "proud",
+    "valence": 0.6,
+    "words": "parent corvid"
+   },
+   "words": [
+    "parent",
+    "corvid"
+   ],
+   "vec": "mem_parent_corvid",
+   "links": {
+    "is-a>memory": 0.9,
+    "assoc>corvid": 0.3
+   },
+   "created": 1796353007.9135551,
+   "touched": 1796353007.9135554
+  },
+  "mem_ynq_correct": {
+   "id": "mem_ynq_correct",
+   "kind": "memory",
+   "attrs": {
+    "what": "question: we correct",
+    "outcome": "win",
+    "when_cycle": 206,
+    "salience": 1.74,
+    "count": 1,
+    "felt": "proud",
+    "valence": 0.6,
+    "words": "ynq correct"
+   },
+   "words": [
+    "ynq",
+    "correct"
+   ],
+   "vec": "mem_ynq_correct",
+   "links": {
+    "is-a>memory": 0.9
+   },
+   "created": 1796353007.9136212,
+   "touched": 1796353007.9136214
+  },
+  "mem_ynq_glows": {
+   "id": "mem_ynq_glows",
+   "kind": "memory",
+   "attrs": {
+    "what": "question: he glows",
+    "outcome": "win",
+    "when_cycle": 206,
+    "salience": 1.74,
+    "count": 1,
+    "felt": "proud",
+    "valence": 0.6,
+    "words": "ynq glows"
+   },
+   "words": [
+    "ynq",
+    "glows"
+   ],
+   "vec": "mem_ynq_glows",
+   "links": {
+    "is-a>memory": 0.9
+   },
+   "created": 1796353007.9136515,
+   "touched": 1796353007.9136515
+  },
+  "mem_ynq_lions_prune": {
+   "id": "mem_ynq_lions_prune",
+   "kind": "memory",
+   "attrs": {
+    "what": "question: the lions prune",
+    "outcome": "win",
+    "when_cycle": 206,
+    "salience": 1.74,
+    "count": 1,
+    "felt": "proud",
+    "valence": 0.6,
+    "words": "ynq lions prune"
+   },
+   "words": [
+    "ynq",
+    "lions",
+    "prune"
+   ],
+   "vec": "mem_ynq_lions_prune",
+   "links": {
+    "is-a>memory": 0.9
+   },
+   "created": 1796353007.9136827,
+   "touched": 1796353007.9136827
   }
  }
 }
