@@ -1,69 +1,54 @@
 {
- "attempts": 8366060,
- "solved": 826271,
+ "attempts": 8366638,
+ "solved": 826307,
  "by_domain": {
   "chat": {
    "tasks": 50370,
    "solved": 46325
   },
   "sequence": {
-   "tasks": 24355,
-   "solved": 14349
+   "tasks": 24360,
+   "solved": 14353
   },
   "list": {
-   "tasks": 24226,
-   "solved": 23462
+   "tasks": 24230,
+   "solved": 23466
   },
   "number": {
-   "tasks": 24070,
-   "solved": 24070
+   "tasks": 24075,
+   "solved": 24075
   },
   "string": {
-   "tasks": 24335,
-   "solved": 24335
+   "tasks": 24341,
+   "solved": 24341
   },
   "code": {
-   "tasks": 24252,
-   "solved": 11833
+   "tasks": 24257,
+   "solved": 11835
   },
   "grammar": {
-   "tasks": 103438,
-   "solved": 103095
+   "tasks": 103439,
+   "solved": 103096
   },
   "sentence": {
-   "tasks": 158642,
-   "solved": 158421
+   "tasks": 158645,
+   "solved": 158424
   },
   "taxonomy": {
-   "tasks": 211425,
-   "solved": 175219
+   "tasks": 211430,
+   "solved": 175224
   },
   "maths": {
-   "tasks": 165172,
-   "solved": 165171
+   "tasks": 165177,
+   "solved": 165176
   },
   "chem": {
-   "tasks": 86787,
-   "solved": 76496
+   "tasks": 86788,
+   "solved": 76497
   }
  },
- "cycles": 206,
+ "cycles": 207,
  "history": [
-  {
-   "cycle": 177,
-   "rates": {
-    "number": 1.0,
-    "maths": 1.0,
-    "code": 0.75,
-    "sentence": 1.0,
-    "list": 1.0,
-    "taxonomy": 1.0,
-    "string": 1.0,
-    "chem": 1.0,
-    "grammar": 1.0,
-    "sequence": 1.0
-   }
-  },
   {
    "cycle": 178,
    "rates": {
@@ -494,6 +479,21 @@
     "list": 1.0,
     "sequence": 1.0,
     "chem": 1.0
+   }
+  },
+  {
+   "cycle": 207,
+   "rates": {
+    "sentence": 1.0,
+    "number": 1.0,
+    "string": 1.0,
+    "maths": 1.0,
+    "code": 0.4,
+    "taxonomy": 1.0,
+    "grammar": 1.0,
+    "sequence": 0.8,
+    "chem": 1.0,
+    "list": 1.0
    }
   }
  ],
