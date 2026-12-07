@@ -1,133 +1,59 @@
 {
  "genes": [
   {
-   "id": "g00128",
-   "name": "parent_of",
+   "id": "g00120",
+   "name": "upper | concat(with='!')",
    "steps": [
     {
-     "op": "parent_of",
+     "op": "upper",
      "args": {}
+    },
+    {
+     "op": "concat",
+     "args": {
+      "with": "!"
+     }
     }
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1796551319.0928047
+   "born": 1796641784.433251
   },
   {
-   "id": "g00101",
-   "name": "concat(with='d')",
+   "id": "g00110",
+   "name": "concat(with='es')",
    "steps": [
     {
      "op": "concat",
      "args": {
-      "with": "d"
+      "with": "es"
      }
     }
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1796551319.0871677
+   "born": 1796641784.4310763
   },
   {
-   "id": "g00084",
-   "name": "words | insert_at(pos=2, with='not') | contract_not | join_words | wrap(pre='', suf='.')",
+   "id": "g00106",
+   "name": "words | aux_insert(family='do', pos=0) | verb_last_to(form='base') | join_words | wrap(pre='', suf='?')",
    "steps": [
     {
      "op": "words",
      "args": {}
     },
     {
-     "op": "insert_at",
+     "op": "aux_insert",
      "args": {
-      "pos": 2,
-      "with": "not"
+      "family": "do",
+      "pos": 0
      }
     },
     {
-     "op": "contract_not",
-     "args": {}
-    },
-    {
-     "op": "join_words",
-     "args": {}
-    },
-    {
-     "op": "wrap",
+     "op": "verb_last_to",
      "args": {
-      "pre": "",
-      "suf": "."
+      "form": "base"
      }
-    }
-   ],
-   "fitness": 1.0,
-   "uses": 1,
-   "born": 1796551319.0844018
-  },
-  {
-   "id": "g00066",
-   "name": "reverse",
-   "steps": [
-    {
-     "op": "reverse",
-     "args": {}
-    }
-   ],
-   "fitness": 1.0,
-   "uses": 1,
-   "born": 1796551319.0798655
-  },
-  {
-   "id": "g00045",
-   "name": "add(n=1)",
-   "steps": [
-    {
-     "op": "add",
-     "args": {
-      "n": 1
-     }
-    }
-   ],
-   "fitness": 1.0,
-   "uses": 1,
-   "born": 1796551319.0773082
-  },
-  {
-   "id": "g00036",
-   "name": "chem_react",
-   "steps": [
-    {
-     "op": "chem_react",
-     "args": {}
-    }
-   ],
-   "fitness": 1.0,
-   "uses": 1,
-   "born": 1796551319.0749016
-  },
-  {
-   "id": "g00024",
-   "name": "maths_eval",
-   "steps": [
-    {
-     "op": "maths_eval",
-     "args": {}
-    }
-   ],
-   "fitness": 1.0,
-   "uses": 1,
-   "born": 1795775914.9171314
-  },
-  {
-   "id": "g00024",
-   "name": "words | swap_first_two | join_words | wrap(pre='', suf='?')",
-   "steps": [
-    {
-     "op": "words",
-     "args": {}
-    },
-    {
-     "op": "swap_first_two",
-     "args": {}
     },
     {
      "op": "join_words",
@@ -143,46 +69,130 @@
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1796551319.0656095
+   "born": 1796641784.428738
   },
   {
-   "id": "g00008",
-   "name": "chem_symbol",
+   "id": "g00098",
+   "name": "sumv",
    "steps": [
     {
-     "op": "chem_symbol",
+     "op": "sumv",
      "args": {}
     }
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1796551319.0573335
+   "born": 1796641784.425489
   },
   {
-   "id": "g00005",
-   "name": "maxv",
+   "id": "g00009",
+   "name": "last | add(n=3)",
    "steps": [
     {
-     "op": "maxv",
+     "op": "last",
      "args": {}
+    },
+    {
+     "op": "add",
+     "args": {
+      "n": 3
+     }
     }
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1796551319.0558543
+   "born": 1796641784.407967
   },
   {
-   "id": "g00049",
-   "name": "upper",
+   "id": "g00429",
+   "name": "last | add(n=7)",
    "steps": [
     {
-     "op": "upper",
+     "op": "last",
      "args": {}
+    },
+    {
+     "op": "add",
+     "args": {
+      "n": 7
+     }
     }
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1796151086.3675253
+   "born": 1793276217.0064566
+  },
+  {
+   "id": "g00397",
+   "name": "last | add(n=8)",
+   "steps": [
+    {
+     "op": "last",
+     "args": {}
+    },
+    {
+     "op": "add",
+     "args": {
+      "n": 8
+     }
+    }
+   ],
+   "fitness": 1.0,
+   "uses": 1,
+   "born": 1793276217.0014215
+  },
+  {
+   "id": "g00375",
+   "name": "last | add(n=11)",
+   "steps": [
+    {
+     "op": "last",
+     "args": {}
+    },
+    {
+     "op": "add",
+     "args": {
+      "n": 11
+     }
+    }
+   ],
+   "fitness": 1.0,
+   "uses": 1,
+   "born": 1793276216.9985015
+  },
+  {
+   "id": "g00056",
+   "name": "concat(with='ed')",
+   "steps": [
+    {
+     "op": "concat",
+     "args": {
+      "with": "ed"
+     }
+    }
+   ],
+   "fitness": 1.0,
+   "uses": 1,
+   "born": 1794387584.1786823
+  },
+  {
+   "id": "g00059",
+   "name": "last | add(n=4)",
+   "steps": [
+    {
+     "op": "last",
+     "args": {}
+    },
+    {
+     "op": "add",
+     "args": {
+      "n": 4
+     }
+    }
+   ],
+   "fitness": 1.0,
+   "uses": 1,
+   "born": 1795775914.9220517
   },
   {
    "id": "g00090",
@@ -233,150 +243,56 @@
    "born": 1795775914.927423
   },
   {
-   "id": "g00059",
-   "name": "last | add(n=4)",
+   "id": "g00049",
+   "name": "upper",
    "steps": [
     {
-     "op": "last",
+     "op": "upper",
      "args": {}
-    },
-    {
-     "op": "add",
-     "args": {
-      "n": 4
-     }
     }
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1795775914.9220517
+   "born": 1796151086.3675253
   },
   {
-   "id": "g00056",
-   "name": "concat(with='ed')",
+   "id": "g00008",
+   "name": "chem_symbol",
    "steps": [
     {
-     "op": "concat",
-     "args": {
-      "with": "ed"
-     }
-    }
-   ],
-   "fitness": 1.0,
-   "uses": 1,
-   "born": 1794387584.1786823
-  },
-  {
-   "id": "g00375",
-   "name": "last | add(n=11)",
-   "steps": [
-    {
-     "op": "last",
+     "op": "chem_symbol",
      "args": {}
-    },
-    {
-     "op": "add",
-     "args": {
-      "n": 11
-     }
     }
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1793276216.9985015
+   "born": 1796551319.0573335
   },
   {
-   "id": "g00397",
-   "name": "last | add(n=8)",
+   "id": "g00024",
+   "name": "maths_eval",
    "steps": [
     {
-     "op": "last",
+     "op": "maths_eval",
      "args": {}
-    },
-    {
-     "op": "add",
-     "args": {
-      "n": 8
-     }
     }
    ],
    "fitness": 1.0,
    "uses": 1,
-   "born": 1793276217.0014215
+   "born": 1795775914.9171314
   },
   {
-   "id": "g00429",
-   "name": "last | add(n=7)",
-   "steps": [
-    {
-     "op": "last",
-     "args": {}
-    },
-    {
-     "op": "add",
-     "args": {
-      "n": 7
-     }
-    }
-   ],
-   "fitness": 1.0,
-   "uses": 1,
-   "born": 1793276217.0064566
-  },
-  {
-   "id": "g00003",
-   "name": "words | aux_insert(family='do', pos=-1) | insert_at(pos=-1, with='not') | verb_last_to(form='base') | prepend(with='[') | join_words | wrap(pre='', suf='.')",
+   "id": "g00024",
+   "name": "words | swap_first_two | join_words | wrap(pre='', suf='?')",
    "steps": [
     {
      "op": "words",
      "args": {}
     },
     {
-     "op": "aux_insert",
-     "args": {
-      "family": "do",
-      "pos": -1
-     }
-    },
-    {
-     "op": "insert_at",
-     "args": {
-      "pos": -1,
-      "with": "not"
-     }
-    },
-    {
-     "op": "verb_last_to",
-     "args": {
-      "form": "base"
-     }
-    },
-    {
-     "op": "prepend",
-     "args": {
-      "with": "["
-     }
-    },
-    {
-     "op": "join_words",
+     "op": "swap_first_two",
      "args": {}
     },
-    {
-     "op": "wrap",
-     "args": {
-      "pre": "",
-      "suf": "."
-     }
-    }
-   ],
-   "fitness": 0.0,
-   "uses": 0,
-   "born": 0.8398390731038918
-  },
-  {
-   "id": "g00004",
-   "name": "join_words | wrap(pre='', suf='?')",
-   "steps": [
     {
      "op": "join_words",
      "args": {}
@@ -389,99 +305,27 @@
      }
     }
    ],
-   "fitness": 0.0,
-   "uses": 0,
-   "born": 0.941595690683297
+   "fitness": 1.0,
+   "uses": 1,
+   "born": 1796551319.0656095
   },
   {
-   "id": "g00005",
-   "name": "item(i=2)",
+   "id": "g00036",
+   "name": "chem_react",
    "steps": [
     {
-     "op": "item",
-     "args": {
-      "i": 2
-     }
-    }
-   ],
-   "fitness": 0.0,
-   "uses": 0,
-   "born": 0.9086261435090066
-  },
-  {
-   "id": "g00006",
-   "name": "last | wrap(pre='', suf='.')",
-   "steps": [
-    {
-     "op": "last",
-     "args": {}
-    },
-    {
-     "op": "wrap",
-     "args": {
-      "pre": "",
-      "suf": "."
-     }
-    }
-   ],
-   "fitness": 0.0,
-   "uses": 0,
-   "born": 0.8796226348402076
-  },
-  {
-   "id": "g00007",
-   "name": "last",
-   "steps": [
-    {
-     "op": "last",
+     "op": "chem_react",
      "args": {}
     }
    ],
-   "fitness": 0.0,
-   "uses": 0,
-   "born": 0.5362401268411928
+   "fitness": 1.0,
+   "uses": 1,
+   "born": 1796551319.0749016
   },
   {
-   "id": "g00010",
-   "name": "maths_eval | upper",
+   "id": "g00045",
+   "name": "add(n=1)",
    "steps": [
-    {
-     "op": "maths_eval",
-     "args": {}
-    },
-    {
-     "op": "upper",
-     "args": {}
-    }
-   ],
-   "fitness": 0.0,
-   "uses": 0,
-   "born": 0.6325931092067821
-  },
-  {
-   "id": "g00013",
-   "name": "wrap(pre='(', suf='(')",
-   "steps": [
-    {
-     "op": "wrap",
-     "args": {
-      "pre": "(",
-      "suf": "("
-     }
-    }
-   ],
-   "fitness": 0.0,
-   "uses": 0,
-   "born": 0.25889587016628457
-  },
-  {
-   "id": "g00014",
-   "name": "maxv | add(n=1)",
-   "steps": [
-    {
-     "op": "maxv",
-     "args": {}
-    },
     {
      "op": "add",
      "args": {
@@ -489,31 +333,76 @@
      }
     }
    ],
-   "fitness": 0.0,
-   "uses": 0,
-   "born": 0.07815501072221809
+   "fitness": 1.0,
+   "uses": 1,
+   "born": 1796551319.0773082
   },
   {
-   "id": "g00015",
-   "name": "concat(with='_')",
+   "id": "g00002",
+   "name": "words",
    "steps": [
     {
-     "op": "concat",
+     "op": "words",
+     "args": {}
+    }
+   ],
+   "fitness": 0.0,
+   "uses": 0,
+   "born": 0.7966889178527167
+  },
+  {
+   "id": "g00003",
+   "name": "last | sort | add(n=4)",
+   "steps": [
+    {
+     "op": "last",
+     "args": {}
+    },
+    {
+     "op": "sort",
+     "args": {}
+    },
+    {
+     "op": "add",
      "args": {
-      "with": "_"
+      "n": 4
      }
     }
    ],
    "fitness": 0.0,
    "uses": 0,
-   "born": 0.8723466446617179
+   "born": 0.5337439152888971
   },
   {
-   "id": "g00016",
-   "name": "last | aux_insert(family='do', pos=-1) | insert_at(pos=-1, with='not') | verb_last_to(form='base') | contract_not | join_words | wrap(pre='', suf='.')",
+   "id": "g00004",
+   "name": "last | wrap(pre='*', suf='*')",
    "steps": [
     {
      "op": "last",
+     "args": {}
+    },
+    {
+     "op": "wrap",
+     "args": {
+      "pre": "*",
+      "suf": "*"
+     }
+    }
+   ],
+   "fitness": 0.0,
+   "uses": 0,
+   "born": 0.4779277364974851
+  },
+  {
+   "id": "g00005",
+   "name": "chem_symbol | words | aux_insert(family='do', pos=-1) | insert_at(pos=-1, with='not') | verb_last_to(form='base') | contract_not | join_words | wrap(pre='', suf='.')",
+   "steps": [
+    {
+     "op": "chem_symbol",
+     "args": {}
+    },
+    {
+     "op": "words",
      "args": {}
     },
     {
@@ -554,11 +443,75 @@
    ],
    "fitness": 0.0,
    "uses": 0,
-   "born": 0.24278194672175668
+   "born": 0.788443754507662
   },
   {
-   "id": "g00018",
-   "name": "last | add(n=0)",
+   "id": "g00006",
+   "name": "concat(with='[') | chem_symbol",
+   "steps": [
+    {
+     "op": "concat",
+     "args": {
+      "with": "["
+     }
+    },
+    {
+     "op": "chem_symbol",
+     "args": {}
+    }
+   ],
+   "fitness": 0.0,
+   "uses": 0,
+   "born": 0.3767205486025783
+  },
+  {
+   "id": "g00009",
+   "name": "words | aux_insert(family='do', pos=0) | verb_last_to(form='base') | join_words",
+   "steps": [
+    {
+     "op": "words",
+     "args": {}
+    },
+    {
+     "op": "aux_insert",
+     "args": {
+      "family": "do",
+      "pos": 0
+     }
+    },
+    {
+     "op": "verb_last_to",
+     "args": {
+      "form": "base"
+     }
+    },
+    {
+     "op": "join_words",
+     "args": {}
+    }
+   ],
+   "fitness": 0.0,
+   "uses": 0,
+   "born": 0.7125503980932858
+  },
+  {
+   "id": "g00010",
+   "name": "add(n=4)",
+   "steps": [
+    {
+     "op": "add",
+     "args": {
+      "n": 4
+     }
+    }
+   ],
+   "fitness": 0.0,
+   "uses": 0,
+   "born": 0.8819580482794149
+  },
+  {
+   "id": "g00012",
+   "name": "last | add(n=-6)",
    "steps": [
     {
      "op": "last",
@@ -567,13 +520,117 @@
     {
      "op": "add",
      "args": {
-      "n": 0
+      "n": -6
      }
     }
    ],
    "fitness": 0.0,
    "uses": 0,
-   "born": 0.0018443287471493486
+   "born": 0.2973760680104147
+  },
+  {
+   "id": "g00013",
+   "name": "join",
+   "steps": [
+    {
+     "op": "join",
+     "args": {}
+    }
+   ],
+   "fitness": 0.0,
+   "uses": 0,
+   "born": 0.4863360334446094
+  },
+  {
+   "id": "g00014",
+   "name": "words | aux_insert(family='do', pos=-1) | insert_at(pos=-1, with='not') | verb_last_to(form='base') | contract_not | join_words | wrap(pre='', suf='.') | aux_insert(family='do', pos=0) | verb_last_to(form='base') | join_words | wrap(pre='', suf='?')",
+   "steps": [
+    {
+     "op": "words",
+     "args": {}
+    },
+    {
+     "op": "aux_insert",
+     "args": {
+      "family": "do",
+      "pos": -1
+     }
+    },
+    {
+     "op": "insert_at",
+     "args": {
+      "pos": -1,
+      "with": "not"
+     }
+    },
+    {
+     "op": "verb_last_to",
+     "args": {
+      "form": "base"
+     }
+    },
+    {
+     "op": "contract_not",
+     "args": {}
+    },
+    {
+     "op": "join_words",
+     "args": {}
+    },
+    {
+     "op": "wrap",
+     "args": {
+      "pre": "",
+      "suf": "."
+     }
+    },
+    {
+     "op": "aux_insert",
+     "args": {
+      "family": "do",
+      "pos": 0
+     }
+    },
+    {
+     "op": "verb_last_to",
+     "args": {
+      "form": "base"
+     }
+    },
+    {
+     "op": "join_words",
+     "args": {}
+    },
+    {
+     "op": "wrap",
+     "args": {
+      "pre": "",
+      "suf": "?"
+     }
+    }
+   ],
+   "fitness": 0.0,
+   "uses": 0,
+   "born": 0.5247808099948619
+  },
+  {
+   "id": "g00016",
+   "name": "upper | concat(with='[')",
+   "steps": [
+    {
+     "op": "upper",
+     "args": {}
+    },
+    {
+     "op": "concat",
+     "args": {
+      "with": "["
+     }
+    }
+   ],
+   "fitness": 0.0,
+   "uses": 0,
+   "born": 0.898688856334807
   }
  ]
 }
