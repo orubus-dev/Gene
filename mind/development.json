@@ -1,19 +1,19 @@
 {
  "stage": "language",
  "wins": {
-  "string": 85,
-  "number": 85,
-  "code": 82,
-  "list": 85,
-  "sequence": 83,
+  "string": 86,
+  "number": 86,
+  "code": 83,
+  "list": 86,
+  "sequence": 84,
   "chat": 58,
-  "grammar": 80,
-  "sentence": 86,
-  "taxonomy": 99,
-  "maths": 89,
-  "chem": 71
+  "grammar": 81,
+  "sentence": 87,
+  "taxonomy": 100,
+  "maths": 90,
+  "chem": 72
  },
- "total_wins": 903,
+ "total_wins": 913,
  "milestones": [
   {
    "stage": "skills",
