@@ -16,10 +16,10 @@
   "sentence": 0.595,
   "taxonomy": 0.595,
   "list": 0.595,
-  "sequence": 0.574,
-  "grammar": 0.523,
+  "sequence": 0.581,
+  "grammar": 0.341,
   "brain": -0.197,
-  "code": -0.172
+  "code": 0.004
  },
  "skills": {
   "improvement": 0.595,
