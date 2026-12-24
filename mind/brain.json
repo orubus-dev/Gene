@@ -3,21 +3,21 @@
   "dopamine": 0.616485232,
   "serotonin": 0.698666968,
   "norepinephrine": 0.2500000000000001,
-  "cortisol": 0.12420829764620324,
+  "cortisol": 0.12469274613296266,
   "oxytocin": 0.25,
-  "acetylcholine": 0.3998375625443524,
+  "acetylcholine": 0.40153313224801035,
   "gaba": 0.4760434083130564,
   "endorphin": 0.54180405056,
-  "glutamate": 0.4213125446745374
+  "glutamate": 0.422523665891436
  },
  "activation": {
   "cortex": 0.6,
   "hippocampus": 0.6,
-  "thalamus": 2.2626702768837572e-13,
-  "wernicke": 2.2626702768837572e-13,
-  "broca": 2.2626702768837572e-13
+  "thalamus": 1.3576021661302543e-13,
+  "wernicke": 1.3576021661302543e-13,
+  "broca": 1.3576021661302543e-13
  },
- "ticks": 565882,
+ "ticks": 565922,
  "field_sum": 1125.518,
  "species": [
   "human_brain_scan",
