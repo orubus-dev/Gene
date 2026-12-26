@@ -15,11 +15,11 @@
   "chem": 0.595,
   "sentence": 0.595,
   "taxonomy": 0.595,
-  "sequence": 0.594,
-  "list": 0.515,
-  "grammar": 0.326,
+  "sequence": 0.595,
+  "list": 0.539,
+  "grammar": 0.378,
   "brain": -0.197,
-  "code": 0.117
+  "code": 0.138
  },
  "skills": {
   "improvement": 0.595,
