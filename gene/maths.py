@@ -94,7 +94,7 @@ class _Parser:
 
     def power(self):
         n = self.atom()
-        if self.peek() == "^":
+        if self.peek() in ("^", "**"):
             self.eat()
             n = ("^", n, self.factor())
         return n
@@ -106,9 +106,6 @@ class _Parser:
             n = self.expr()
             self.eat(")")
             return n
-        if t == "**":                      # python-ish exponent alias
-            self.eat()
-            return ("^", self.atom(), self.factor())
         if t is None:
             raise ValueError("unexpected end")
         if re.match(r"^\d", t):
@@ -202,12 +199,12 @@ def render(n, prec=0):
     if k == "var":
         return n[1]
     if k == "neg":
-        s = "-" + render(n[1], 1)
+        s = "-" + render(n[1], 2)
         return "(%s)" % s if prec > 1 else s
     if k == "sqrt":
         return "sqrt(%s)" % render(n[1], 0)
     if k in ("+", "-"):
-        a, b = render(n[1], 1), render(n[2], 1)
+        a, b = render(n[1], 1), render(n[2], 2 if k == "-" else 1)
         s = "%s%s%s" % (a, k, b)
         return "(%s)" % s if prec > 1 else s
     if k == "*":
@@ -219,7 +216,9 @@ def render(n, prec=0):
         s = "%s/%s" % (a, b)
         return "(%s)" % s if prec >= 2 else s
     if k == "^":
-        a, b = render(n[1], 3), render(n[2], 1)
+        # Powers associate to the right. A sum or product in the exponent
+        # must stay grouped, but another power can follow the caret directly.
+        a, b = render(n[1], 3), render(n[2], 1 if n[2][0] == "^" else 3)
         s = "%s^%s" % (a, b)
         return "(%s)" % s if prec >= 3 else s   # only left-nested ^ needs parens
     raise ValueError("bad node %r" % (n,))
