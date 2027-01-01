@@ -14,12 +14,12 @@
   "memory": 0.595,
   "chem": 0.595,
   "sentence": 0.595,
-  "taxonomy": 0.595,
   "sequence": 0.595,
-  "list": 0.593,
-  "grammar": 0.338,
+  "list": 0.595,
+  "taxonomy": 0.539,
+  "grammar": 0.445,
   "brain": -0.197,
-  "code": 0.009
+  "code": 0.08
  },
  "skills": {
   "improvement": 0.595,
